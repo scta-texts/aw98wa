@@ -86,8 +86,8 @@
           <lb ed="#S" n="69"/>et ita non solus spiritus sanctus quod ipse negat
         </p>
         <p xml:id="aw98wa-xg2390-d1e194">
-          <g ref="#pilcrow"/>Sed in oppositum arguitur per consti?om[?] 
-          <lb ed="#S" n="70"/>in 7 de s?o <title>trinitate</title> et fi[?] ca ubi videtur quod parvuli baptasati in baptismo re<lb ed="#S" break="no" n="71"/>cipiunt 
+          <g ref="#pilcrow"/>Sed in oppositum arguitur per constitutionem
+          <lb ed="#S" n="70"/>in 7 de summa trinitate et fi ca ubi videtur quod parvuli baptizati in baptismo re<lb ed="#S" break="no" n="71"/>cipiunt 
           gratiam informantem et virtutes sed gratia informans est caritas 
           <lb ed="#S" n="72"/>creata deus enim non est forma informans igitur recipiunt aliam 
           <lb ed="#S" n="73"/>caritatem a spiritu sancto
@@ -690,7 +690,10 @@
           <p xml:id="aw98wa-xg2390-d1e2025">
             <g ref="#pilcrow"/>Item <choice><orig>6o</orig><reg>sexto</reg></choice> <choice><orig>inpossibile</orig><reg>impossibile</reg></choice> est ad actum illum 
             <lb ed="#S" n="15"/>ex puris naturalibus <choice><orig>actingere</orig><reg>attingere</reg></choice> ex quo virtuaiter <choice><orig>inpletur</orig><reg>impletur</reg></choice>  vel <seg type="correction">actua<subst><add>liter</add><lb ed="#S" n="16"/><del rend="underline">dentaliteri</del></subst></seg> 
-            universa lex et prophetae et omne dei mandatum <add place="margin-bottom">quia impossible est mentem nam illa prophetare actu et voluntatem in omnia simul derigere <g ref="#dot"/> <g ref="#pilcrow"/>Item actus caritatis excedit facilem materiae habituine totam maxime quo ad hoc quod actus sit meritori igitur requirit aliquod principium quod excedat facultationem[?]m mere[?] hu?e[?] et non praecise scilicet factum igitur aliquod principium si naturale intrinsecum sine infusis[?] minor patet quia <choice><orig>sicud</orig><reg>sicut</reg></choice> motus naturalis est filius <choice><orig>neccessario</orig><reg>necessario</reg></choice> ab <choice><orig>alico</orig><reg>aliquo</reg></choice> principio intrinseco ita motus voluntarius est ab <choice><orig>alico</orig><reg>aliquo</reg></choice> principio intrinseco et per consequens si actus caritas esset totaliter ab exercitu mo?ce[?] non esset voluntarius et ita non meritorius</add>
+            universa lex et prophetae et omne dei mandatum <add place="margin-bottom">quia impossible est mentem nam illa prophetare actu et voluntatem in omnia simul derigere <g ref="#dot"/></add>
+          </p>
+          <p xml:id="aw98wa-xg2390-d1e2030">
+            <add place="margin-bottom"><g ref="#pilcrow"/>Item actus caritatis excedit facilem materiae habituine totam maxime quo ad hoc quod actus sit meritori igitur requirit aliquod principium quod excedat facultationem[?]m mere[?] hu?e[?] et non praecise scilicet factum igitur aliquod principium si naturale intrinsecum sine infusis[?] minor patet quia <choice><orig>sicud</orig><reg>sicut</reg></choice> motus naturalis est filius <choice><orig>neccessario</orig><reg>necessario</reg></choice> ab <choice><orig>alico</orig><reg>aliquo</reg></choice> principio intrinseco ita motus voluntarius est ab <choice><orig>alico</orig><reg>aliquo</reg></choice> principio intrinseco et per consequens si actus caritas esset totaliter ab exercitu mo?ce[?] non esset voluntarius et ita non meritorius</add>
           </p> 
           <p xml:id="aw98wa-xg2390-d1e2081">
             <g ref="#pilcrow"/>ad 

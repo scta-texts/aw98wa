@@ -56,7 +56,7 @@
         <head xml:id="aw98wa-xg2732-Hd1e101">Quaestio 6 [Sorbonne Transcription]</head>
         <p xml:id="aw98wa-xg2732-d1e103">
           <lb ed="#S" n="32"/><hi rend="fourLineDropCap">S</hi>exto circa distinctionem 17 primi libri et principium libri 3ii <g ref="#dot"/> quaero 
-          <lb ed="#S" n="33"/>utrum omnis <add place="in-line" hand="different">bonus motus voluntatis</add> meritorie augmentius[?] 
+          <lb ed="#S" n="33"/>utrum omnis <add place="in-line" hand="different">bonus motus voluntatis</add> meritorie augmentativus
           <lb ed="#S" n="34"/>caritatis ad quae homo tenetur debeat vel possit ex 
           <lb ed="#S" n="35"/>caritate procedere collata ex merito redemptoris
         </p>
@@ -95,7 +95,7 @@
           <cb ed="#S" n="b"/><!--112vb -->
           <lb ed="#S" n="61"/>de cruce matrem <name xml:id="aw98wa-xg2732-Nd1e243">iohanni</name> commendavit et alterium per se quodammodo 
           <lb ed="#S" n="62"/>filium li ei providit <g ref="#dot"/> haec gloria <g ref="#dot"/> minor patet per <ref xml:id="aw98wa-xg2732-Rd1e251"><name xml:id="aw98wa-xg2732-Nd1e252" ref="#GregoryGreat">beatum gregorium</name> in omelia 
-            <lb ed="#S" n="63"/>de <unclear>ap?us</unclear></ref> sunt enim non nulli qui diligunt proximos etc sequitur igitur conclusio 
+          <lb ed="#S" n="63"/>de apostolis</ref> sunt enim non nulli qui diligunt proximos etc sequitur igitur conclusio 
           <lb ed="#S" n="64"/>quod non omnes bonus modus ad quem homo tenetur procedit ex caritate
         </p>
         <p xml:id="aw98wa-xg2732-d1e262">
@@ -123,29 +123,29 @@
             <lb ed="#S" n="75"/>oppositam quaestionis et auctoritates multas <ref xml:id="aw98wa-xg2732-Rd1e324"><name xml:id="aw98wa-xg2732-Nd1e325" ref="#Augustine">augustinus</name> <title>contra iulianum</title></ref> et <ref xml:id="aw98wa-xg2732-Rd1e330"><title>contra 
               <lb ed="#S" n="76"/>pelagianos</title></ref> quas ponit <ref xml:id="aw98wa-xg2732-Rd1e336"><name xml:id="aw98wa-xg2732-Nd1e337" ref="#Lombard">magister</name> libro 2 distinctione 26</ref> et multas similes 
             <lb ed="#S" n="77"/>auctoritates quibus originalia plena sunt unam capio quae habetur 
-            <lb ed="#S" n="78"/>ibi c 2 et est au?us[?] <title>ad bonifatium papam<desc>contra duas epistulas pelagianorum ad bonifatium papam</desc></title> non gratiam dei inquit 
+            <lb ed="#S" n="78"/>ibi c 2 et est augustinus <title>ad bonifatium papam<desc>contra duas epistulas pelagianorum ad bonifatium papam</desc></title> non gratiam dei inquit 
             <lb ed="#S" n="79"/>aliquid meriti praecedit humanum sed ipsa meretur augeri ut aucta 
             <lb ed="#S" n="80"/>mereatur et perfici voluntate commitante non ducente pedisse 
-            <lb ed="#S" n="81"/>qua non pravia ubi addit materialiter ecce ibi expresse habens quod gratia 
+            <lb ed="#S" n="81"/>qua non praevia ubi addit materialiter ecce ibi expresse habens quod gratia 
             <lb ed="#S" n="82"/>provenit bonae voluntatis meritum etc et ita gratia nobis provenit ex 
-            <lb ed="#S" n="83"/>merito redemptoris quia ubi a ca[?] f[?] est et h[?] in no[?] et vi[?] glo[?] eius 
-            <lb ed="#S" n="84"/>et glo[?] q[?] b a patre ple g et ubi[?] <ref xml:id="aw98wa-xg2732-Rd1e363"><name xml:id="aw98wa-xg2732-Nd1e364">Ioannes</name> primo</ref> et sequitur et de plenitudine 
-            <lb ed="#S" n="85"/>eius omnis accepius gratiam pro gratia quia lex per <name xml:id="aw98wa-xg2732-Nd1e369" ref="#Moses">moysem</name> etc
+            <lb ed="#S" n="83"/>merito redemptoris quia <quote xml:id="aw98wa-xg2732-Qd1e366" source="http://scta.info/resource/io1_14@2-22">verbum caro factum est et habitavit in nobis et vidimus gloriam eius
+            <lb ed="#S" n="84"/>et gloriam quasi unigeniti a patre plenum gratiae et veritatis</quote> <ref xml:id="aw98wa-xg2732-Rd1e363"><name xml:id="aw98wa-xg2732-Nd1e364">Ioannes</name> primo</ref> et sequitur et <quote xml:id="aw98wa-xg2732-Qd1e376" source="http://scta.info/resource/io1_16@2-11 http://scta.info/resource/io1_17@1-4">de plenitudine 
+            <lb ed="#S" n="85"/>eius omnis accepimus gratiam pro gratia quia lex per <name xml:id="aw98wa-xg2732-Nd1e369" ref="#Moses">moysem</name></quote> etc
           </p>
           <p xml:id="aw98wa-xg2732-d1e373">
             <g ref="#pilcrow"/>dices 
             <lb ed="#S" n="86"/>forte quod ante incarnationem et per consequens non solum per gratiam nobis collatam 
             <lb ed="#S" n="87"/>ex merito redemptoris fuerunt meriti patres electi in caritate et in 
-            <lb ed="#S" n="88"/>gratia et meritorie m?ta[?] egerunt ex gratia igitur talis gratia non solum confirmatur 
+            <lb ed="#S" n="88"/>gratia et meritorie <unclear>merita</unclear> egerunt ex gratia igitur talis gratia non solum confirmatur 
             <lb ed="#S" n="89"/>ex merito christi
           </p>
           <p xml:id="aw98wa-xg2732-d1e386">
             <g ref="#pilcrow"/>dicendum quod solum ex merito christi <g ref="#carrot"/><add place="margin-right">id est non sine illo</add> fuit ita eorum gratia simpliciter 
             <lb ed="#S" n="90"/>gratia quia nec reddidit simpliciter dignus vita aeterna perseipsam 
             <lb ed="#S" n="91"/>sed per futurum meritum redemptoris quia sine illo numquam sed dei 
-            <lb ed="#S" n="92"/>decretum fuit obtenta vita aeterna dubio[?dico] etiam quod nec oportet quod omnis 
-            <lb ed="#S" n="93"/>actus meritorius secundum esse proceat a gratia quia non motus pietatis erga 
-            <lb ed="#S" n="94"/>parentes quanod homo accidentaliter non cogitat de deo nec de prae<lb ed="#S" break="no" n="95"/>ceptis 
+            <lb ed="#S" n="92"/>decretum fuit obtenta vita aeterna dico etiam quod nec oportet quod omnis 
+            <lb ed="#S" n="93"/>actus meritorius secundum esse procedat a gratia quia non motus pietatis erga 
+            <lb ed="#S" n="94"/>parentes quando homo accidentaliter non cogitat de deo nec de prae<lb ed="#S" break="no" n="95"/>ceptis 
             eius et tamen pie credibile est quod in persona habente talitatem talem 
             <lb ed="#S" n="96"/>deus acceptat bonos modus ex <add place="marginRight">genere ita quod motus ex</add> caritate <del>talis motus</del> sit meri<lb ed="#S" break="no" n="97"/>torius 
             licet ab ea secundum esse non procedat
@@ -155,11 +155,11 @@
             <lb ed="#S" n="98"/>allegatae auctoritates quidquid praecipitur ex sola caritate etc et illud nihil habet 
             <lb ed="#S" n="99"/>viriditas ramius boni etc non dicunt tales auctoritates si non 
             <lb ed="#S" n="100"/>procedit secundum esse a caritate sed si non manet in radice caritatis hoc <g ref="#carrot"/><add place="margin-right">et</add> 
-            <lb ed="#S" n="101"/>Similiter ad hoc factit quod idem actus numero qui primo est non meritorius 
+            <lb ed="#S" n="101"/>Similiter ad hoc facit quod idem actus numero qui primo est non meritorius 
             <lb ed="#S" n="102"/>sic per adventum caritatis meritorius vel sit potest esse sit enim dicunt 
             <lb ed="#S" n="103"/>doctores non milli quod motus bonae actionis existentis immorta<lb ed="#S" break="no" n="104"/>li 
             quandoque per adventum gratiae sacramentalis et quandoque per adventum 
-            <lb ed="#S" n="105"/>gratiae pravae sacramento fit concreto inpenitentibus fit meritorius ille 
+            <lb ed="#S" n="105"/>gratiae pravae sacramento fit concreto in penitentibus fit meritorius ille 
             <lb ed="#S" n="106"/>autem actus qui secundum esse procedit gratiam ab ita secundum esse non procedit 
             <lb ed="#S" n="107"/>contra tamen illud stat difficultas si argumenti principalis
           </p>
@@ -175,7 +175,7 @@
           <p xml:id="aw98wa-xg2732-d1e468">
             <g ref="#pilcrow"/>consequentiam probo quia sua maxima 
             <lb ed="#S" n="114"/>caritas componitur ex illa quae praesuit usque nunc et ex illa 
-            <lb ed="#S" n="115"/>quae nunc primo convenit et utramque li?arum noviter nunc mere<lb ed="#S" break="no" n="116"/>retur 
+            <lb ed="#S" n="115"/>quae nunc primo convenit et utramque harum noviter nunc mere<lb ed="#S" break="no" n="116"/>retur 
             et quia ista quae praefuit et quae principiat actum suum dat 
             <lb ed="#S" n="117"/>sibi partialiter quod sic et quod sit meritorius et quae nunc prius accrescit dat 
             <lb ed="#S" n="118"/>sibi quod sic magis meritorius quam esset sine ista quia nisi illa 
@@ -202,15 +202,15 @@
             <lb ed="#S" n="15"/>efficientae ex utraque parte scilicet in habentibus acquisitis et eorum actibus et 
             <lb ed="#S" n="16"/>hoc ex una parte per viam meriti solummodo et tamen utrique pro<lb ed="#S" break="no" n="17"/>cessus 
             sistitur ad finitum quia crementum decrescit ex utroque la<lb ed="#S" break="no" n="18"/>tere 
-            sicut[?] ibi quamvis utrobique concurrat ex duplici tam promo<lb ed="#S" break="no" n="19"/>tiva 
+            sicut ibi quamvis utrobique concurrat ex duplici tam promo<lb ed="#S" break="no" n="19"/>tiva 
             tam actus quam habitus caritatis quia actus est meritorius tam 
             <lb ed="#S" n="20"/>quia processit a caritate quam qui est bonus actus ex genere personae 
             <lb ed="#S" n="21"/>caro
           </p>
           <p xml:id="aw98wa-xg2732-d1e552">
-            <g ref="#pilcrow"/>Similiter etiam habitus crescit ex valore actus tum[?] quia actus valet 
+            <g ref="#pilcrow"/>Similiter etiam habitus crescit ex valore actus <sic>cum<!-- sense might prefer "tam" --></sic> quia actus valet 
             <lb ed="#S" n="22"/>causa ex hoc quod procedit a caritate quam ex hoc quod est habitus caritatem 
-            <lb ed="#S" n="23"/>ex genere actus bonus et sic sine termino decrescendo tamen vel oportet[?] 
+            <lb ed="#S" n="23"/>ex genere actus bonus et sic sine termino decrescendo tamen vel oportet 
             <lb ed="#S" n="24"/>ut videtur secundo dicere secundum aliam viam ibi similiter prosecutam quod cari<lb ed="#S" break="no" n="25"/>tas 
             quae nunc accrescit ex merito nullo modo nunc primo posito non apponit 
             <lb ed="#S" n="26"/>aliquid secundae actus ita quod actus ex nova ista portione caritatis 
@@ -219,7 +219,7 @@
             <lb ed="#S" n="29"/>sui procedit magis meritorium quam esset sine ista portione addita 
             <lb ed="#S" n="30"/>per solam priorem caritatem ex qua actus ille simul et voluntate active pro<lb ed="#S" break="no" n="31"/>cessit 
             et tunc ultra cum actus iste factus magis meritorius faciat 
-            <lb ed="#S" n="32"/>debere magis <del>meritorium</del> praemium essentiale in ce?o[?] et ado[?] proportionaliter 
+            <lb ed="#S" n="32"/>debere magis <del>meritorium</del> praemium essentiale in celo et adeo proportionaliter 
             <lb ed="#S" n="33"/>meritorie faciat maiorem gratiam in via quia semper praemium debi<lb ed="#S" break="no" n="34"/>tum 
             in patria proportionaliter gratiae viae et econtra ita quod numquam ex qua<lb ed="#S" break="no" n="35"/>cumque 
             causa argumentatur meritorie praemium <g ref="#carrot"/><add place="margin-left">debitum<g ref="#carrot"/></add> quin et hic gratia et econtra sequitur 
@@ -239,7 +239,7 @@
             <lb ed="#S" n="49"/>rationale et mihi poenalis magis placet inter tres <choice><orig>ymagines</orig><reg>imagines</reg></choice> iam positas
           </p>
           <p xml:id="aw98wa-xg2732-d1e631">
-            <lb ed="#S" n="50"/><g ref="#pilcrow"/>Contra enim ultimum est illud quod pratactum est quod si maius praemi<lb ed="#S" break="no" n="51"/>um 
+            <lb ed="#S" n="50"/><g ref="#pilcrow"/>Contra enim ultimum est illud quod praetactum est quod si maius praemi<lb ed="#S" break="no" n="51"/>um 
             debetur huic personae huic personae <subst><del rend="underline">huic etiam statim </del> <add place="marginLeft">huic etiam habitui</add></subst> eius ratione huius portionis 
             <lb ed="#S" n="52"/>quam sine ista deberetur tunc ut videtur cresceret praemium <g ref="#carrot"/><add place="margin-left"><g ref="#carrot"/>debitum in caelo</add> sine cremento 
             <lb ed="#S" n="53"/>gratiae hic in via quod non solet dari et videtur esse contra <name xml:id="aw98wa-xg2732-Nd1e654" ref="#Augustine">augustinus</name> supra 
@@ -258,24 +258,24 @@
             <cb ed="#S" n="b"/><!-- 113rb -->
             <lb ed="#S" n="63"/>meritoriam causam illam magis meritoriam quam esset sine ita vel enim oportet hic dicere 
             <lb ed="#S" n="64"/>quantum apparet vel quod nunquam ubi actus praecise est meritorius non quia 
-            <lb ed="#S" n="65"/>ex caritate procedit sed quia cum hoc quod est ex genere bonus habet co?<lb ed="#S" n="66"/>mitem[?] 
+            <lb ed="#S" n="65"/>ex caritate procedit sed quia cum hoc quod est ex genere bonus habet co<lb ed="#S" n="66"/>mitem
             gratiam et istud <choice><orig>2m</orig><reg>secundum</reg></choice> non videtur dicendum igitur primum minor patet quia tunc 
             <lb ed="#S" n="67"/>posito quod communis multa talia opera bona ex genere existens in 
             <lb ed="#S" n="68"/>caritate faceret successive et sola talia cresceret saepe eius meritum si 
             <lb ed="#S" n="69"/>iterum non obligaretur ad alia ex caritate facienda et tamen 
-            <lb ed="#S" n="70"/>sua gratia non cresceret non igitur esset corntia[?[ proportionaliter inter gratiam 
+            <lb ed="#S" n="70"/>sua gratia non cresceret non igitur esset correspondentia proportionaliter inter gratiam 
             <lb ed="#S" n="71"/>viae et beatitudinem debitam in patria quod non videtur rationabiliter concedendum neque co<lb ed="#S" break="no" n="72"/>sonum
             <name xml:id="aw98wa-xg2732-Nd1e716" ref="#Augustine">augustinus</name>
           </p>
           <p xml:id="aw98wa-xg2732-d1e720">
             <g ref="#pilcrow"/>Et si dicas ista portio caritatis redderet actum 
-            <lb ed="#S" n="73"/>bonum ex genere totaliter disparatum meritorium igitur merito[?] fortius istum <g ref="#dbslash"/>dicendum 
-            <lb ed="#S" n="74"/>quod non est simile ad propositum quia improposito si hic daretur idem esset 
+            <lb ed="#S" n="73"/>bonum ex genere totaliter disparatum meritorium igitur merito fortius istum <g ref="#dbslash"/>dicendum 
+            <lb ed="#S" n="74"/>quod non est simile ad propositum quia in proposito si hic daretur idem esset 
             <lb ed="#S" n="75"/>causa praecisa suae proprie augmentationis ut ista loquar sine omni 
             <lb ed="#S" n="76"/>alio creato adiutorio et sine portione ultima sibi danda <g ref="#dbslash"/> circa 
             <lb ed="#S" n="77"/>quod notandum quod aliquando gratia vel alia portio gratiae taliter loquendo facit 
-            <lb ed="#S" n="78"/>deberi s?mium[?] et omnis gratia k[?] portio gratiae quae hoc facit et quando hic <add place="margin-right">facit</add> 
-            <lb ed="#S" n="79"/>facit ad crementum gratiae huius autem[?] omnis portio gratiae ex qua 
+            <lb ed="#S" n="78"/>deberi praemium et omnis gratia vel portio gratiae quae hoc facit et quando hic <add place="margin-right">facit</add> 
+            <lb ed="#S" n="79"/>facit ad crementum gratiae huius autem <add place="above-line">est</add> omnis portio gratiae ex qua 
             <lb ed="#S" n="80"/>secundum esse causaliter procedit actus meritorius et etiam quae facit actum aliquem 
             <lb ed="#S" n="81"/>esse meritorium qui tamen ex ea non procedit secundum esse <g ref="#slash"/>alia autem portio non 
             <lb ed="#S" n="82"/>facit deberi praemium sed confertur potius tamquam signum vel effectus ut 
@@ -286,7 +286,7 @@
             <lb ed="#S" n="87"/>modo servat ad omnia futura merita sed illius personae et quia 
             <lb ed="#S" n="88"/>ipsa modo sibi redditur sicut primum solum hic in via proportionale 
             <lb ed="#S" n="89"/>praemio <seg type="correction">primati<subst><del rend="expunctuated">s</del><add place="aboveLine">o</add></subst></seg> beatitudinis sempiterne omne enim meritum ut 
-            <lb ed="#S" n="90"/>hic loquar meretur praemium in patria et ppale[?] adiutorium pro toto 
+            <lb ed="#S" n="90"/>hic loquar meretur praemium in patria et speciale adiutorium pro toto 
             <lb ed="#S" n="91"/>futuro tempore plus merendi hic in via dummodo persona permaneat 
             <lb ed="#S" n="92"/>deo grata
           </p>
@@ -294,7 +294,7 @@
             <g ref="#pilcrow"/>si dicas quomodo est quod portio caritatis cum caritate ap<lb ed="#S" break="no" n="93"/>posita 
             non agit portionem novam actus potest dici quod quia non 
             <lb ed="#S" n="94"/>placet deo caritati appositae pro illo instanti sed alias cooperari et ita 
-            <lb ed="#S" n="95"/>suspendaliter[?] ab agendo
+            <lb ed="#S" n="95"/>suspenditur ab agendo
           </p>
           <p xml:id="aw98wa-xg2732-d1e804">
             <g ref="#pilcrow"/><choice><orig>2m</orig><reg>secundum</reg></choice> dubium principale utrum caritas 
@@ -314,14 +314,14 @@
           </p>
           <p xml:id="aw98wa-xg2732-d1e862">
             <g ref="#pilcrow"/>Sed contra hoc est illud cum <choice><orig>descripssisset</orig><reg>descripsisset</reg></choice> gravitatem 
-            <lb ed="#S" n="109"/>talis appetitus primo libro ubi prius et efficiater[?] <choice><orig>inprobasset</orig><reg>improbasset</reg></choice> et ammovisset opinionem dis<lb ed="#S" break="no" n="110"/>cipuli 
+            <lb ed="#S" n="109"/>talis appetitus primo libro ubi prius et efficienter <choice><orig>inprobasset</orig><reg>improbasset</reg></choice> et ammovisset opinionem dis<lb ed="#S" break="no" n="110"/>cipuli 
             dicentis nis quod audio te hic ponere in quaestionem putare me 
             <lb ed="#S" n="111"/>hoc peccatum una sola punitione dolere et fecisset eum si asserere 
             <lb ed="#S" n="112"/>vi rationis quod pro omni eo quod non esset deus non deberet quis unum 
             <lb ed="#S" n="113"/>talem levissimum aspectum facere contra dei voluntatem addit ut osten<lb ed="#S" break="no" n="114"/>dat 
             quantum quisque indigeat gratia redemptoris sic graviter 
             <lb ed="#S" n="115"/>inquit peccamus quotienscumque similiter aliquid parvum contra voluntatem dei faciamus 
-            <lb ed="#S" n="116"/>quam semper summus in conceptu eius et semper ipse praecipit nobis p??cteus[?] 
+            <lb ed="#S" n="116"/>quam semper summus in conceptu eius et semper ipse praecipit nobis praeceptus
             <lb ed="#S" n="117"/>haec illae igitur loquitur de dei offensa quantucumque modica etiam veniali 
             <lb ed="#S" n="118"/>et ideo consequenter ex <name xml:id="aw98wa-xg2732-Nd1e896" ref="#Lombard">magistri</name> sententia infert discipulus ut audio inquit 
             <lb ed="#S" n="119"/>periculose vivimus
@@ -354,9 +354,9 @@
             <g ref="#pilcrow"/>dico tamen ulterius quod istud 
             <lb ed="#S" n="12"/>de <choice><orig>pena</orig><reg>poena</reg></choice> legis videtur correctum libri 7 ubi titulo de homi<lb ed="#S" break="no" n="13"/>cidio 
             in voluntario et casuali dicitur sic si furiosus aut infans 
-            <lb ed="#S" n="14"/>doriens immutilet vel occidat nullam ex hoc irraritatem[?] in<lb ed="#S" break="no" n="15"/>currit 
-            et idem de isto censeni?o[?] qui mortem aliter vitare non 
-            <lb ed="#S" n="16"/>valet si suum occidat vel <sic>mutulet</sic> in vasorem
+            <lb ed="#S" n="14"/>doriens immutilet vel occidat nullam ex hoc irraritatem in<lb ed="#S" break="no" n="15"/>currit 
+            et idem de isto censemus qui mortem aliter vitare non 
+            <lb ed="#S" n="16"/>valet si suum occidat vel <unclear>mutulet</unclear> in vasorem
           </p>
           <p xml:id="aw98wa-xg2732-d1e1019">
             <g ref="#pilcrow"/>Item <ref xml:id="aw98wa-xg2732-Rd1e1023">distinctione 6 
@@ -371,7 +371,7 @@
           <p xml:id="aw98wa-xg2732-d1e1052">
             <g ref="#pilcrow"/>Item <ref xml:id="aw98wa-xg2732-Rd1e1056">15 prima questione</ref> materialiter dicitur sic <quote xml:id="aw98wa-xg2732-Qd1e1058" source="http://scta.info/resource/gd-p2c15q1-d1e180@4-22 http://scta.info/resource/gd-p2c15q1-d1e192@1-42">de furiosis evi<lb ed="#S" break="no" n="24"/>dentissime 
             scribit <ref xml:id="aw98wa-xg2732-Rd1e1062">augustinus in libro quaestionum veteris et novi testamenti</ref> 
-            <lb ed="#S" n="25"/>dicens <quote xml:id="aw98wa-xg2732-Qd1e1066">alios subito dementes[?] factos ferro fusce lapidibus 
+            <lb ed="#S" n="25"/>dicens <quote xml:id="aw98wa-xg2732-Qd1e1066">alios subito dementes factos ferro fusce lapidibus 
             <lb ed="#S" n="26"/>morsibus movisse multos quosdam autem occidisse captos 
             <lb ed="#S" n="27"/>autem et iudicibus oblatos minime reos factos eo quod non 
             <lb ed="#S" n="28"/>voluntate sed inpellente vi nescio qua haec gesserunt nesci<lb ed="#S" break="no" n="29"/>entes 
@@ -408,20 +408,20 @@
           </p>
           <p xml:id="aw98wa-xg2732-d1e1208">
             <g ref="#pilcrow"/>Respondet 
-            <lb ed="#S" n="51"/>consequenter canio[?] quod forte hoc intenditur de eo quem propria culpa 
+            <lb ed="#S" n="51"/>consequenter canonista quod forte hoc intenditur de eo quem propria culpa 
             <lb ed="#S" n="52"/>ad furorem produxit tamen contra hoc obicit quod dixerat nec 
             <lb ed="#S" n="53"/>sacerdotio privari debet Et solvit finaliter per primam auctoritatem 
             <lb ed="#S" n="54"/>superius adiectam sicut qui propter etc patet igitur proposita conclusio scilicet quod qui in<lb ed="#S" break="no" n="55"/>furia 
             pura interficit interficiendo non peccat et causa est quae 
-            <lb ed="#S" n="56"/>pluries tangitur in causa 15 quaestione 1 in multis c quia nec voluntarie nec 
+            <lb ed="#S" n="56"/>pluries tangitur in causa 15 quaestione 1 in multis c. quia nec voluntarie nec 
             <lb ed="#S" n="57"/>ex electione agit cum non sit compos mentis suae et intelli<lb ed="#S" break="no" n="58"/>gas 
-            conclusionem istam sicut iam glosa sic[?] cano[?] in 6 argumento quando scilicet 
+            conclusionem istam sicut iam glosavit canonista in 6 argumento quando scilicet 
             <lb ed="#S" n="59"/>non incidit in furorem ex culpa sua et haec omnia confirmantur 
             <lb ed="#S" n="60"/>per illud quod habetur 23 questione 5 si homicidium est hominem occidere 
             <lb ed="#S" n="61"/>tunc potest occidi aliquando sine peccato nam et miles hostem et iu<lb ed="#S" break="no" n="62"/>dex 
             vel minister nocentem et cui forte invito atque in 
             <cb ed="#S" n="b"/><!--113vb -->
-            <lb ed="#S" n="63"/>praecedenti caelum manufugit non mihi peccare universaliter cum hominem 
+            <lb ed="#S" n="63"/>praecedenti caelum manu fugit non mihi peccare universaliter cum hominem 
             <lb ed="#S" n="64"/>occidunt sed nec occidere isti appellare solent haec ibi et inti<lb ed="#S" break="no" n="65"/>tualtur 
             <ref xml:id="aw98wa-xg2732-Rd1e1248"><name xml:id="aw98wa-xg2732-Nd1e1249" ref="#Augustine">augustinus</name> <title>de libero arbitrio</title> libro 1</ref> et dicit ibi glosa quod fortuitus 
             <lb ed="#S" n="66"/>casus non inputatur dummodo non praecessit culpa quod probat ex 
@@ -431,16 +431,16 @@
             <g ref="#pilcrow"/>Sed tunc restat dubium ulterius dato quod 
             <lb ed="#S" n="68"/>culpa sua incideret in furorem et tunc occidit an occidendo 
             <lb ed="#S" n="69"/>peccet dicitur quod sic per apparatum in metaphysicae praeallegatum et cano supra 
-            <lb ed="#S" n="70"/>exponentem et tunc levior pma[?] iniungenda est talis quem cul<lb ed="#S" break="no" n="71"/>pa 
+            <lb ed="#S" n="70"/>exponentem et tunc levior poenitentia iniungenda est talis quem cul<lb ed="#S" break="no" n="71"/>pa 
             ad furorem perducit ita supple quod alias nulla quia sic 
             <lb ed="#S" n="72"/>secundum veritatem loquitur ibi
           </p>
           <p xml:id="aw98wa-xg2732-d1e1278">
-            <g ref="#pilcrow"/>praeterea <ref xml:id="aw98wa-xg2732-Rd1e1282" target="http://scta.info/resource/gd-p2c15q1-d1e301">15 quaestione 1 sane</ref> dicitur sic vitandam 
-            <lb ed="#S" n="73"/>diximus obiectatem per quam c?ia[?] cavere non possumus nam multa 
-            <lb ed="#S" n="74"/>per obiectatem ignoscentes <choice><orig>commictunt</orig><reg>committunt</reg></choice> nesciunt quid loquantur quia ni<lb ed="#S" break="no" n="75"/>mio 
-            unio indulgent ideoque si quem per unum deliquerant apud 
-            <lb ed="#S" n="76"/>sapientes venia quidam debetur <ref xml:id="aw98wa-xg2732-Rd1e1298">glosa</ref> ibi minori <choice><orig>pena</orig><reg>poena</reg></choice> quam si 
+            <g ref="#pilcrow"/>praeterea <ref xml:id="aw98wa-xg2732-Rd1e1282" target="http://scta.info/resource/gd-p2c15q1-d1e301">15 quaestione 1 sane</ref> dicitur sic <quote xml:id="aw98wa-xg2732-Qd1e1320" source="http://scta.info/resource/gd-p2c15q1-d1e301@13-49">vitandam
+            <lb ed="#S" n="73"/>diximus ebrietatem per quam crimina cavere non possumus nam multa 
+            <lb ed="#S" n="74"/>per ebrietatem ignoscentes committunt nesciunt quid loquantur quia ni<lb ed="#S" break="no" n="75"/>mio
+            vino indulgent ideoque si quem per vinum deliquerant apud
+            <lb ed="#S" n="76"/>sapientes venia quidam debetur</quote> <ref xml:id="aw98wa-xg2732-Rd1e1298">glosa</ref> ibi minori <choice><orig>pena</orig><reg>poena</reg></choice> quam si 
             <lb ed="#S" n="77"/>ex certa scientia fecissent sequitur sed si levitatis dampnantur auctores 
             <lb ed="#S" n="78"/>haec ille
           </p>
@@ -479,7 +479,7 @@
             <lb ed="#S" n="97"/>huius electionem mali nobis potius debemus <choice><orig>asscribere</orig><reg>ascribere</reg></choice> et cito post 
             <lb ed="#S" n="98"/>in alio <g ref="#dot"/><c>c</c><g ref="#dot"/> non est et intitulatur <name xml:id="aw98wa-xg2732-Nd1e1434" ref="#Ambrose">ambroso</name> de beata vita nemo 
             <lb ed="#S" n="99"/>nostrum tenetur ad culpam nisi voluntate propria se deflexerit <g ref="#carrot"/><add place="margin-right"><g ref="#carrot"/>voluntaria</add> tamen com<lb ed="#S" break="no" n="100"/>missa 
-            sequitur invidia delictorum glossa i <unclear>petra[?]</unclear> et sequitur voluntarium sibi 
+            sequitur invidia delictorum glossa 1 petra et sequitur voluntarium sibi 
             <lb ed="#S" n="101"/>militem eligit christus voluntarium et servum sibi penitentis actione 
             <lb ed="#S" n="102"/>creatur gloria id est per actionem petit veniam alioquin servitutis afflictio 
             <lb ed="#S" n="103"/>possidet nisi se prius peccatorum ere vendiderit haec ibi patet igitur 
@@ -488,7 +488,7 @@
             <lb ed="#S" n="106"/>sed hoc non sufficit quia non omne peccatum fit ex voluntate sicut 
             <lb ed="#S" n="107"/>habetur in principio supra dictae quaestionis et probatur ibi per <ref xml:id="aw98wa-xg2732-Rd1e1462"><name xml:id="aw98wa-xg2732-Nd1e1463" ref="#Augustine">augustinus</name> prima <title>retracta</title></ref> peccata 
             <lb ed="#S" n="108"/>alia penes voluntatem tamen consistunt alia circa infirmitatem naturae ex 
-            <lb ed="#S" n="109"/>voluntate peccata proc?nt[?[ quae libero mentis arbitrio et delinquendi proposito 
+            <lb ed="#S" n="109"/>voluntate peccata procedunt quae libero mentis arbitrio et delinquendi proposito 
             <lb ed="#S" n="110"/>committentur porro infirmitas <subst><del>est</del> <add>alia est ai[?] carnis infirmitas ai[?] est ignorantia carnis infirmitas est concupientia</add><del>ignorantia carnis infirmi<lb ed="#S" break="no" n="111"/>tas</del></subst> 
             ex utraque infirmitate procedunt quae inputantur ad <choice><orig>penam</orig><reg>poenam</reg></choice> 
             <lb ed="#S" n="112"/>nam de quibusdam ignorantibus dicitur qui ignorant ignora<lb ed="#S" break="no" n="113"/>buntur 
@@ -504,31 +504,31 @@
             <lb ed="#S" n="119"/>de ignorantia affectata vel quae provenit ex negligentia sciendi 
             <lb ed="#S" n="120"/>non autem de ignorantia invincibili Similiter dices forte quod facta 
             <lb ed="#S" n="121"/>ex infirmitate et hic si sint non voluntarie non sunt peccata 
-            <lb ed="#S" n="122"/>quia sicut dicit <name xml:id="aw98wa-xg2732-Nd1e1533" ref="#Augustine">augustinus</name> <title>de vera religione</title> et ponitur illud in 
-            <lb ed="#S" n="123"/>canone eiusdem capituli quo prius usque adeo peccatum voluntarium 
+            <lb ed="#S" n="122"/>quia sicut dicit <ref xml:id="aw98wa-xg2732-Rd1e1570" corresp="#aw98wa-xg2732-Qd1e1579"><name xml:id="aw98wa-xg2732-Nd1e1533" ref="#Augustine">augustinus</name> <title>de vera religione</title></ref> et ponitur illud in 
+            <lb ed="#S" n="123"/><ref xml:id="aw98wa-xg2732-Rd1e1576" target="http://scta.info/resource/gd-p2c15q1-d1e120@14-54" corresp="#aw98wa-xg2732-Qd1e1579">canone eiusdem capituli</ref> quo prius <quote xml:id="aw98wa-xg2732-Qd1e1579">usque adeo peccatum voluntarium 
             <pb ed="#S" n="114-r"/>
             <cb ed="#S" n="a"/>
-            <lb ed="#S" n="1"/>malum est ut si non sit voluntarium nullo modo peccatum est quare[?] aut[?] negandum 
-            <lb ed="#S" n="2"/>est peccatum <choice><orig>commicti</orig><reg>committi</reg></choice> <g ref="#dot"/> aut facendum est cum voluntate <choice><orig>commicti</orig><reg>committi</reg></choice>
+            <lb ed="#S" n="1"/>malum est ut si non sit voluntarium nullo modo peccatum est quare aut negandum 
+            <lb ed="#S" n="2"/>est peccatum committi <g ref="#dot"/> aut fatendum est cum voluntate committi</quote>
           </p>
           <p xml:id="aw98wa-xg2732-d1e1560">
             <g ref="#pilcrow"/>Contra 
-            <lb ed="#S" n="3"/>primum est illud quod habetur eodem capitulo nam cum dixisset si quis ignorat 
-            <lb ed="#S" n="4"/>ignorabitur addit tales erant illi de quibus ds[?] ait <name xml:id="aw98wa-xg2732-Nd1e1568" ref="#Apostles">apostolis</name> 
-            <lb ed="#S" n="5"/>extra synagogam <seg type="correction">faci<del>a</del><add>e</add>nt</seg> nos quia arbitrantur[?] etc de eisdem etiam 
-            <lb ed="#S" n="6"/><name xml:id="aw98wa-xg2732-Nd1e1581" ref="#Paul">apostolus</name> scribit in epistola testimonium illis perhibeo quia zelum dei habent sed 
-            <lb ed="#S" n="7"/>non secundum scientia haec ibi ecce hic ignorantia non solum fuit affectan<lb ed="#S" break="no" n="8"/>tium 
+            <lb ed="#S" n="3"/>primum est illud quod habetur <ref xml:id="aw98wa-xg2732-Rd1e1600" corresp="#aw98wa-xg2732-Qd1e1602">eodem capitulo</ref> nam <quote xml:id="aw98wa-xg2732-Qd1e1602" source="http://scta.info/resource/gd-p2c15q1-d1e117@26-72">cum dixisset <quote xml:id="aw98wa-xg2732-Qd1e1604" source="http://scta.info/resource/Icor14_38@1-5">si quis ignorat 
+            <lb ed="#S" n="4"/>ignorabitur</quote> addit tales erant illi de quibus deus ait <name xml:id="aw98wa-xg2732-Nd1e1568" ref="#Apostles">apostolis</name> 
+            <lb ed="#S" n="5"/><quote xml:id="aw98wa-xg2732-Qd1e1613" source="http://scta.info/resource/io16_2@1-13">extra synagogam <seg type="correction">faci<subst><del>a</del><add>e</add></subst>nt</seg> <sic>nos</sic> quia arbitrabuntur</quote></quote> etc de eisdem etiam 
+            <lb ed="#S" n="6"/><name xml:id="aw98wa-xg2732-Nd1e1581" ref="#Paul">apostolus</name> scribit in epistola <quote xml:id="aw98wa-xg2732-Qd1e1630" source="http://scta.info/resource/rom10_2@1-12">testimonium illis perhibeo quia zelum dei habent sed 
+            <lb ed="#S" n="7"/>non secundum scientiam</quote> haec ibi ecce hic ignorantia non solum fuit affectan<lb ed="#S" break="no" n="8"/>tium 
             vel negligentiam scire sed potius zelum dei habentium et ex tali 
             <lb ed="#S" n="9"/>zelo operantium qui ignoranter fecerunt
           </p>
           <p xml:id="aw98wa-xg2732-d1e1591">
             <g ref="#pilcrow"/>contra <choice><orig>2m</orig><reg>secundum</reg></choice> illa responsio 
-            <lb ed="#S" n="10"/>non sufficit nam posita dicta auctoritate <name xml:id="aw98wa-xg2732-Nd1e1601" ref="#Augustine">augustini</name> statim respondet cano[?] 
+            <lb ed="#S" n="10"/>non sufficit nam posita dicta auctoritate <name xml:id="aw98wa-xg2732-Nd1e1601" ref="#Augustine">augustini</name> statim respondet canonista 
             <lb ed="#S" n="11"/>sed huius inquit non generaliter de omnibus peccatis intelligendum est suppre<lb ed="#S" break="no" n="12"/>mus 
             non sint peccata nisi sint voluntaria <unclear>Idem</unclear> autem in libro 1 <title>rectractionarum</title> 
             <lb ed="#S" n="13"/>ostendi dicens usque a deo peccatum etc ut supra posset videri 
             <lb ed="#S" n="14"/>haec diffinitio falsa quae[?] si excutiatur in venitur verissima quia peccatum 
-            <lb ed="#S" n="15"/>illud quippe cogi?endum[?] est quod tamen modo peccatum est non quod <choice><orig>pena</orig><reg>poena</reg></choice> 
+            <lb ed="#S" n="15"/>illud quippe cogitandum est quod tamen modo peccatum est non quod <choice><orig>pena</orig><reg>poena</reg></choice> 
             <lb ed="#S" n="16"/>peccati est igitur saltem talia peccata non ex infirmitate facta 
             <lb ed="#S" n="17"/>quae sunt etiam <choice><orig>penae</orig><reg>poenae</reg></choice> secundum gloriam non sunt voluntaria et tamen sunt peccata 
             <lb ed="#S" n="18"/><g ref="#dbslash"/>Et si obicias per illud quod ponitur eodem capitulo canonis quod diffinitio peccati 
@@ -562,10 +562,10 @@
             <g ref="#pilcrow"/>praterea ad idem si nescientia excu<lb ed="#S" break="no" n="38"/>saret 
             pari modo caecitas excusaret in casu actum malum a peccato 
             <lb ed="#S" n="39"/>dummodo scilicet nullo modo <seg type="correction">velle<del rend="expunctuated">n</del>t</seg> facere quod faciunt si adverterent 
-            <lb ed="#S" n="40"/>malum sequens sed consequens falsum sicut patet de <name>lamech</name> ut habetur ubi 
-            <lb ed="#S" n="41"/>supra <ref>15 quaestione 1 merito</ref> <g ref="#dot"/> ubi dicitur quod <quote source="http://scta.info/resource/gd-p2c15q1-d1e184@8-30">cum lamech cecus esset <name>ca<lb ed="#S" n="42"/>ym</name>
+            <lb ed="#S" n="40"/>malum sequens sed consequens falsum sicut patet de <name xml:id="aw98wa-xg2732-Nd1e1790">lamech</name> ut habetur ubi 
+            <lb ed="#S" n="41"/>supra <ref xml:id="aw98wa-xg2732-Rd1e1794">15 quaestione 1 merito</ref> <g ref="#dot"/> ubi dicitur quod <quote xml:id="aw98wa-xg2732-Qd1e1798" source="http://scta.info/resource/gd-p2c15q1-d1e184@8-30">cum lamech cecus esset <name xml:id="aw98wa-xg2732-Nd1e1800">ca<lb ed="#S" n="42"/>ym</name>
             interfecit nec tamen eum excusavit caecitatis infirmitas 
-            <lb ed="#S" n="43"/>unde dictum est centuplum ultimo dabitur de <name>caym</name> de <name>lamech</name> 
+            <lb ed="#S" n="43"/>unde dictum est centuplum ultimo dabitur de <name xml:id="aw98wa-xg2732-Nd1e1807">caym</name> de <name xml:id="aw98wa-xg2732-Nd1e1809">lamech</name> 
             <lb ed="#S" n="44"/>vero 70es 7es</quote>
           </p>
           <p xml:id="aw98wa-xg2732-d1e1764">
@@ -675,7 +675,7 @@
             <g ref="#pilcrow"/>Praeterea in capitulo initio[merito?] <g ref="#dot"/> dicitur 
             <pb ed="#S" n="114-v"/>
             <cb ed="#S" n="a"/>
-            <lb ed="#S" n="1"/>sicut et intitulatur ibi textui <ref>ff titulo de in iuriis</ref> et 
+            <lb ed="#S" n="1"/>sicut et intitulatur ibi textui <ref xml:id="aw98wa-xg2732-Rd1e2244">ff titulo de in iuriis</ref> et 
             <lb ed="#S" n="2"/>per consequens ista respecit infideles sicut christianos sane sunt quidam 
             <lb ed="#S" n="3"/>qui iniuriam facere non possunt sed solum pati ut puta furiosus 
             <lb ed="#S" n="4"/>et inpubes quid doli capax non est
@@ -719,7 +719,7 @@
           <p xml:id="aw98wa-xg2732-d1e2293">
             <g ref="#pilcrow"/>praeterea pari 
             <lb ed="#S" n="27"/>ratione doriendo pollutus ratione culpae praecedentis peccaret doriendo 
-            <lb ed="#S" n="28"/>cum sit polluitur et taliter operantium recitatur opinio <ref>distinctione 6, c. 1 
+            <lb ed="#S" n="28"/>cum sit polluitur et taliter operantium recitatur opinio <ref xml:id="aw98wa-xg2732-Rd1e2365">distinctione 6, c. 1 
             <lb ed="#S" n="29"/>in appare[?]</ref> ubi sic dicitur secundum quosdam nocturna pollutio vel illusio 
             <lb ed="#S" n="30"/>quae procedit ex infirmitate non est peccatum etiam veniale quae vero procedit 
             <lb ed="#S" n="31"/>ex culpa est peccat veniale similiter quae procedit ex cogitatione 
@@ -822,7 +822,7 @@
             <lb ed="#S" n="107"/>propter ipsam occisionem
           </p>
           <p xml:id="aw98wa-xg2732-d1e2624">
-            <g ref="#pilcrow"/>assumptum probatur per illud quod habetur <ref>distinctione 50 capitulo eos 
+            <g ref="#pilcrow"/>assumptum probatur per illud quod habetur <ref xml:id="aw98wa-xg2732-Rd1e2694">distinctione 50 capitulo eos 
             <lb ed="#S" n="108"/>qui non etc</ref> si quis ubi dicitur si quis non voluntate sed casu homicidium 
             <lb ed="#S" n="109"/>fecerit prior canon 7 annos poenitentias agere iussit 2us 5 man<lb ed="#S" break="no" n="110"/>davit 
             igitur etc
@@ -912,12 +912,12 @@
           </p>
           <p xml:id="aw98wa-xg2732-d1e2872">
             <g ref="#pilcrow"/>dicendum quod non 
-            <lb ed="#S" n="50"/>rariter quia hoc esset par?sum[?] et contra iustitiam ut frustra quorum<lb ed="#S" break="no" n="51"/>dam 
+            <lb ed="#S" n="50"/>regulariter quia hoc esset perversum et contra iustitiam ut frustra quorum<lb ed="#S" break="no" n="51"/>dam 
             voluntatibus suis quis privaretur officiis quem sua culpa 
-            <lb ed="#S" n="52"/>vel facimus a gradu quo fringitur non deiecit <title>Ioannes</title> 3 per 
+            <lb ed="#S" n="52"/>vel facimus a gradu quo fingitur non deiecit <title>Ioannes</title> 3 per 
             <lb ed="#S" n="53"/>v?sum[?] et per alia multa capitula posset idem probari nam poena 
             <lb ed="#S" n="54"/>est mensura et ordinatio culpae unde in deutero secundum quan<lb ed="#S" break="no" n="55"/>titatem 
-            delicti erit plagis motus et licet non rariter 
+            delicti erit plagis motus et licet non regulariter
             <lb ed="#S" n="56"/>quandoque tamen sine culpa punitur communis iste sed non sine causa extra 
             <lb ed="#S" n="57"/>de iuris sine culpa li 6 ?o hoc notant <name xml:id="aw98wa-xg2732-Nd1e2895">Ioannes monoachus</name> et <name xml:id="aw98wa-xg2732-Nd1e2898">Ioannes 
             <lb ed="#S" n="58"/>andreas</name> causa autem consuevit hiis versibus denotari <g ref="#dot"/> pan[?] 
@@ -928,8 +928,8 @@
           <p xml:id="aw98wa-xg2732-d1e2913">
             <g ref="#pilcrow"/>paupertas ut cum uniuntur duae 
             <lb ed="#S" n="61"/>ecclesiae ex hac causa et alta <choice><orig>amictit</orig><reg>amittit</reg></choice> dignitatem suam <add place="marginRight">x quaestio 3 unio 16, questio 1 temporis</add> odium 
-            <lb ed="#S" n="62"/>civium interficientem suum epm[?] extra de poenis felicis libro 6 
-            <lb ed="#S" n="63"/>vitium scilicet leprae extra de clerico aegritante[?] tna[?] et ita potest probari 
+            <lb ed="#S" n="62"/>civium interficientem suum episcopum extra de poenis felicis libro 6 
+            <lb ed="#S" n="63"/>vitium scilicet leprae extra de clerico aegritante tna[?] et ita potest probari 
             <lb ed="#S" n="64"/>de aliis in directorio iuris scilicet tabulae <name xml:id="aw98wa-xg2732-Nd1e2933">Iohannis</name> hic fordoris 
             <lb ed="#S" n="65"/>titulo de poenis quaestione illius pro residuis
           </p>
@@ -938,25 +938,25 @@
             <lb ed="#S" n="66"/>ex causa non ex culpa sua punitur aliquando tamen etiam unus puniatur 
             <lb ed="#S" n="67"/>pro alio tamen distinguendum est de poena nam alia est aeterna alia 
             <lb ed="#S" n="68"/>temporalis poena aeterna nullus punitur pro alio quia de hac dicit scriptura 
-            <lb ed="#S" n="69"/>filius non pertabit iniquitatem patris nisi fuerit eius imitator
+            <lb ed="#S" n="69"/>filius non portabit iniquitatem patris nisi fuerit eius imitator
             <lb ed="#S" n="70"/>et tunc puniretur sicut pro culpa propria et hoc intelligo de poena 
             <lb ed="#S" n="71"/>sensus nam poena dampni puniuntur multi aeternaliter pr peccato <name xml:id="aw98wa-xg2732-Nd1e2955" ref="#Adam">adam</name> 
             <lb ed="#S" n="72"/>p[?] hanc etiam peccatum proprium secundum <name xml:id="aw98wa-xg2732-Nd1e2960" ref="#Anselm">anselmus</name> <g ref="#dot"/> poena temporalis est duplex corporalis 
-            <lb ed="#S" n="73"/>et spiritualis corporali saepe punitur unus pro alio spiritualis est <g ref="#carrot"/><add place="maringRight">ex</add> una ex<lb ed="#S" break="no" n="74"/>communicatio 
-            et ista nullus punitur pro alio <ref target="http://scta.info/resource/gd-p2c24q3-Dd1e115">24 q 3 si habes</ref>
+            <lb ed="#S" n="73"/>et spiritualis corporali saepe punitur unus pro alio spiritualis est <g ref="#carrot"/><add place="marginRight">ex</add> una ex<lb ed="#S" break="no" n="74"/>communicatio 
+            et ista nullus punitur pro alio <ref xml:id="aw98wa-xg2732-Rd1e3050" target="http://scta.info/resource/gd-p2c24q3-Dd1e115">24 q 3 si habes</ref>
           </p>
           <p xml:id="aw98wa-xg2732-d1e2975">
-            <g ref="#pilcrow"/>3a inter 
-            <lb ed="#S" n="75"/>dictum loci 3a remotio ab obligationibus 4a repulsio ab 
-            <lb ed="#S" n="76"/>ordinibus ut martus[?] repellitur quo ad hoc proper delictum 
+            <g ref="#pilcrow"/>2a 
+            inter<lb ed="#S" n="75" break="no"/>dictum loci 3a remotio ab obligationibus 4a repulsio ab 
+            <lb ed="#S" n="76"/>ordinibus ut marcus repellitur quo ad hoc proper delictum 
             <lb ed="#S" n="77"/>uxoris istis <choice><orig>3bus</orig><reg>tribus</reg></choice> modis punitur unus pro alio sine sua culpa 
             <lb ed="#S" n="78"/>sed non sine causa quare etc
           </p>
           <p xml:id="aw98wa-xg2732-d1e2994">
-            <g ref="#pilcrow"/>ad <choice><orig>2m</orig><reg>secundum</reg></choice> de hominibus eb?osis[?] dicendum per 
+            <g ref="#pilcrow"/>ad <choice><orig>2m</orig><reg>secundum</reg></choice> de hominibus ebriosis dicendum per 
             <lb ed="#S" n="79"/>omnia sicut ad primum quod peccat scienter <choice><orig>permictens</orig><reg>permittens</reg></choice> se inebriari 
             <lb ed="#S" n="80"/>cum sciat quanta mala <choice><orig>commictant</orig><reg>committant</reg></choice> ebrii etc nec vult dicere 
-            <lb ed="#S" n="81"/>quod ista quae fiunt primo in plena ebrietate sint curna[?] licet 
+            <lb ed="#S" n="81"/>quod ista quae fiunt primo in plena ebrietate sint crimina licet 
             <lb ed="#S" n="82"/>habeant annexum tantum[?] ebrietatis non dum per poenitentiam enim datum 
             <lb ed="#S" n="83"/>et alia quae per ebrietatem <subst><add place="margin-right"><g ref="#carrot"/>praecesserunt et</add> <del rend="expunctuated">priorem sequuntur hic</del></subst> debet sibi inponi 
             <lb ed="#S" n="84"/>gravior poenitentia quam pro sola ebreitatem ut melius caveat ebrie<lb ed="#S" break="no" n="85"/>tatem 
@@ -965,7 +965,7 @@
             <lb ed="#S" n="87"/>ebrietas vel furia non esset peccatum <add>?</add> unde apparatus super illud <seg type="correction">damp<lb ed="#S" break="no" n="88"/>nan<del rend="expunctuated">i</del>tur</seg> 
             levitatis auctores id est quae sunt nimis faciles[?] ad <sic>ad</sic> ine<lb ed="#S" break="no" n="89"/>briandum 
             se et sequitur alii intelligunt quod nec puri pro eo quod ebrius fecit 
-            <lb ed="#S" n="90"/>sed tantum pro eo quod levis erat ad inebriandum se haec illae[?] <g ref="#dot"/>Ecce quod <g ref="carrot"/><add place="marginRight">semper</add> <seg type="correction">ca<lb ed="#S" break="no" n="91"/>ve<del rend="expunctuated">a</del>nt</seg> 
+            <lb ed="#S" n="90"/>sed tantum pro eo quod levis erat ad inebriandum se haec ille <g ref="#dot"/>Ecce quod <g ref="carrot"/><add place="marginRight">semper</add> <seg type="correction">ca<lb ed="#S" break="no" n="91"/>ve<del rend="expunctuated">a</del>nt</seg> 
             dicere peccari in plena ebrietate
           </p>
           <p xml:id="aw98wa-xg2732-d1e3075">
@@ -985,8 +985,8 @@
             <lb ed="#S" n="101"/>illud verbum non tantum quantum dicit apparatus causaliter[?] exponitur hoc quidam sic <g ref="#carrot"/><add place="marginRight">exponunt</add> quod 
             <lb ed="#S" n="102"/>punitur propter incestu et ebrietate quasi diceret <g ref="#dot"/> non tantum <g ref="#carrot"/><add place="marginRight"><g ref="#carrot"/>sicut</add> pro altero praecise 
             <lb ed="#S" n="103"/>vel aut non punitur quantum incestus meretur scilicet si esset commissisivus 
-            <lb ed="#S" n="104"/>ex communi de liberatione alii dicunt quod nullo modo punitur pro incestu 
-            <lb ed="#S" n="105"/>sed tantum pro ebrietate quae ebrietas tantum erat veniale peccatum haec illae
+            <lb ed="#S" n="104"/>ex communi deliberatione alii dicunt quod nullo modo punitur pro incestu 
+            <lb ed="#S" n="105"/>sed tantum pro ebrietate quae ebrietas tantum erat veniale peccatum haec ille
           </p>
           <p xml:id="aw98wa-xg2732-d1e3137">
             <lb ed="#S" n="106"/><g ref="#pilcrow"/>ultimam responsionem tenerem econverso simpliciter de ebries si fecerint inces<lb ed="#S" break="no" n="107"/>tum 
@@ -1040,11 +1040,11 @@
           </p>
           <p xml:id="aw98wa-xg2732-d1e3285">
             <lb ed="#S" n="20"/><g ref="#pilcrow"/>dices quare <name xml:id="aw98wa-xg2732-Nd1e3290" ref="#Paul">apostolus</name> dixisset infelix ego homo etc responsio 
-            <lb ed="#S" n="21"/>cum propter deordinationem concupiscentiae quantucumque non consentiatur epus[?] inclina<lb ed="#S" break="no" n="22"/>tionibus 
+            <lb ed="#S" n="21"/>cum propter deordinationem concupiscentiae quantucumque non consentiatur eius inclina<lb ed="#S" break="no" n="22"/>tionibus 
             contra institutionem status primarii cum quia nemo potest omnia 
             <lb ed="#S" n="23"/>peccata vitare saltem venialia ad quae inclinat fomes 
             <lb ed="#S" n="24"/>concupiscentiae et etiam quia homo habet semper timere casum immortale ex 
-            <lb ed="#S" n="25"/>illa et numquam fit perfecte certus inperseverantia[?] in bono de lege 
+            <lb ed="#S" n="25"/>illa et numquam fit perfecte certus in perseverantia in bono de lege 
             <lb ed="#S" n="26"/>communi saltem dum permanet anima in corpore mortis huius
           </p>
           <p xml:id="aw98wa-xg2732-d1e3307">
@@ -1053,7 +1053,7 @@
             <lb ed="#S" n="29"/>peccati etc. <g ref="#dbslash"/>dicendum quod istae poenae quae sunt communes omnibus et non fiunt 
             <lb ed="#S" n="30"/>nec habentur voluntarie nec vere nec interpretative bene sunt peccata 
             <lb ed="#S" n="31"/>vocando peccatum vitium negatur vel deordinationem contra statum primor<lb ed="#S" break="no" n="32"/>dinalem 
-            hominis et etiam sunt inputantda inputabilitate peccati originalis ad 
+            hominis et etiam sunt inputanda inputabilitate peccati originalis ad 
             <lb ed="#S" n="33"/>poenam dampni sed non nova peccata inputabilia ad poenam sensus 
             <lb ed="#S" n="34"/>quod au[?] arguebatur quod ignorantia <name xml:id="aw98wa-xg2732-Nd1e3330" ref="#Jews">iudeorum</name> fuit excusabilis quia ex 
             <lb ed="#S" n="35"/>zelo dei <subst><add place="marginLeft">moti</add> <del rend="expunctuated">non</del></subst> agabant
@@ -1074,16 +1074,16 @@
             <lb ed="#S" n="47"/>eum non solum agerent obediendo sed etiam voluntariis propriis motibus mor<lb ed="#S" break="no" n="48"/>tem 
             christi desiderando non obstantibus maximis miraculis sibi no<lb ed="#S" break="no" n="49"/>tis 
             ex libidioso enim proprie odio dixerunt plebei sanguis 
-            <lb ed="#S" n="50"/>eius super nos etc satis enim erat rumor in populo prove?ns[?] etiam ad 
+            <lb ed="#S" n="50"/>eius super nos etc satis enim erat rumor in populo proveniens etiam ad 
             <lb ed="#S" n="51"/><name xml:id="aw98wa-xg2732-Nd1e3407">pylatum</name> quod ex invidia maiores conspirabant et conspiraverunt 
-            <lb ed="#S" n="52"/>contra eum habuissent enim toto visis in contrarium se excuasasse et totum 
+            <lb ed="#S" n="52"/>contra eum habuissent enim toto visis in contrarium se excusasse et totum 
             <lb ed="#S" n="53"/>manibus reliquisse <g ref="#dot"/> quod quia non facerunt sed nimis leviter maio<lb ed="#S" break="no" n="54"/>ribus 
             consenserunt cum tamen maxima motiva haberent in contrarium 
-            <lb ed="#S" n="55"/>ut dictum est ideo vaciter de facto peccaverunt dicat ubi  <g ref="#dot"/> in contra<lb ed="#S" break="no" n="56"/>rium 
+            <lb ed="#S" n="55"/>ut dictum est ideo veraciter de facto peccaverunt dicat ubi  <g ref="#dot"/> in contra<lb ed="#S" break="no" n="56"/>rium 
             quidquid sibi placet maior enim est auctoritas facti christi quam ubi sui 
             <cb ed="#S" n="b"/><!--115vb-->
             <lb ed="#S" n="57"/>potuit tamen forte esse ut aliquid <seg type="correction">ni<add place="aboveLine">mis</add></seg> simplices essent tales <g ref="#carrot"/><add place="above-line">quales</add> descri<lb ed="#S" break="no" n="58"/>bit 
-            <g ref="#pilcrow"/>ad 8m igitur dici potest ad virtutuem vocis sed non ad mentem nec 
+            <g ref="#pilcrow"/>ad 8m igitur dici potest ad virtutem vocis sed non ad mentem nec 
             <lb ed="#S" n="59"/>ad sensum quod peccata nolentium sunt peccata illorum qui libere et elective 
             <lb ed="#S" n="60"/>nolunt seu odiunt quae tenerentur velle vel non odire sed 
             <lb ed="#S" n="61"/>indifferenter vocavi hoc prius voluntarie fieri quia ista libere elicit voluntas 
@@ -1178,17 +1178,17 @@
             furiosi quae excludit usum rationis et de caecitate quae stat 
             <lb ed="#S" n="9"/>cum usu rationis unde verum est quod <name xml:id="aw98wa-xg2732-Nd1e3721">lameth</name> non excusabatur 
             <lb ed="#S" n="10"/>a peccato per s[?] caecitatem quia fecit scienter quod facere non debuit unde 
-            <lb ed="#S" n="11"/>addit ibi canno[?] quod caecitas ignorantiae est similis ex utrque enim 
+            <lb ed="#S" n="11"/>addit ibi canonista quod caecitas ignorantiae est similis ex utrque enim 
             <lb ed="#S" n="12"/>quaedam fiunt quae inputantur ad poenam quaedam vero quae minime 
             <lb ed="#S" n="13"/>fecus enim si debitum suae uxori se credens reddere alienam 
-            <lb ed="#S" n="14"/>polluit non est reus alulterii si tamen ludo vel exercitatione vi<lb ed="#S" break="no" n="15"/>rium 
-            vel venatione iacula <choice><orig>mictens</orig><reg>mittens</reg></choice> perimat quia hic ab eo 
-            <lb ed="#S" n="16"/>alienum omnino esse debet homicidii reus erat haec illae sed secus 
-            <lb ed="#S" n="17"/>est de mente alientata furore ut subdit et supra habitum 
+            <lb ed="#S" n="14"/>polluit non est reus adulterii si tamen ludo vel exercitatione vi<lb ed="#S" break="no" n="15"/>rium 
+            vel venatione iacula mittens perimat quia hic ab eo 
+            <lb ed="#S" n="16"/>alienum omnino esse debet homicidii reus erat haec ille sed secus 
+            <lb ed="#S" n="17"/>est de mente alienata furore ut subdit et supra habitum 
             <lb ed="#S" n="18"/>est
           </p>
           <p xml:id="aw98wa-xg2732-d1e3748">
-            <g ref="#pilcrow"/>ad 11 <g ref="#dot"/> cum accipit quod non sufficit pr excuastione quod 
+            <g ref="#pilcrow"/>ad 11 <g ref="#dot"/> cum accipit quod non sufficit pro excusatione quod 
             <lb ed="#S" n="19"/>non potest furiosus vitare quin faciat illa quae facit
           </p>
           <p xml:id="aw98wa-xg2732-d1e3757">
@@ -1196,7 +1196,7 @@
             <lb ed="#S" n="20"/>quod immo quod illud sufficit ad excusandum non omnem deordinationem 
             <lb ed="#S" n="21"/>vel vitium contra pariam nullae institutionem sed peccatum ad poenam novam 
             <lb ed="#S" n="22"/>inputabile et tamen probatur quod non per <name xml:id="aw98wa-xg2732-Nd1e3767" ref="#Anselm">anselmus</name> <g ref="#dot"/> quia inpotentia quae ex culpa 
-            <lb ed="#S" n="23"/>incurritur non levigat culpam nec excuast non reddentem quod 
+            <lb ed="#S" n="23"/>incurritur non levigat culpam nec excusat non reddentem quod 
             <lb ed="#S" n="24"/>debitum est
           </p>
           <p xml:id="aw98wa-xg2732-d1e3778">
@@ -1208,10 +1208,10 @@
             <lb ed="#S" n="29"/>eodem modo concedo quod furia non excusat a culpa ex qua in<lb ed="#S" break="no" n="30"/>curritur 
             furia sed excusat ne facta in furia sint nova 
             <lb ed="#S" n="31"/>peccata punibilia et ita excusat inpotentia ne non <subst><add place="marginLeft">factiones agendorum</add> <del rend="expunctuated">factis agendis 
-            <lb ed="#S" n="32"/>si</del></subst> cum illa efficiater[?] <seg type="correction">velle<del rend="expunctuated">n</del>t</seg> illa facere si potentia non de esset 
+            <lb ed="#S" n="32"/>si</del></subst> cum illa efficaciter <seg type="correction">velle<del rend="expunctuated">n</del>t</seg> illa facere si potentia non de esset 
             <lb ed="#S" n="33"/>et ex hoc quod praecise propter inpotentiam non tunc voluntarie causatam sed 
-            <lb ed="#S" n="34"/>potius displicitatem[?] non fiunt <del rend="expunctuated">non</del> s<del rend="expunctuation">u</del>int nova peccata punitibilia[?] 
-            <lb ed="#S" n="35"/>in purgatorio vel in inferno secus si perserveraret in voluntate non facien<lb ed="#S" break="no" n="36"/>di 
+            <lb ed="#S" n="34"/>potius displicitatem non fiunt <del rend="expunctuated">non</del> s<del rend="expunctuation">u</del>int nova peccata punitibilia[?] 
+            <lb ed="#S" n="35"/>in purgatorio vel in inferno secus si perseveraret in voluntate non facien<lb ed="#S" break="no" n="36"/>di 
             vel in carentia gratiae quam tenetur habere et ex ea vellet facere si 
             <lb ed="#S" n="37"/>posset unde nec <name xml:id="aw98wa-xg2732-Nd1e3838" ref="#Adam">adam</name> totiens peccavit quotiens non fecti quod 
             <lb ed="#S" n="38"/>primitus et ferre potuisset et debuisset nec nos etiam quod si gratiam 
@@ -1233,22 +1233,22 @@
             personam istam pro originali culpa etiam dato quod iudex ille non 
             <lb ed="#S" n="49"/>accendsset talem de ordinationem quare aeternaliter puniretur poena 
             <lb ed="#S" n="50"/>dampni <g ref="#dot"/> vel quia totiens innotescere potest nobis ipsis natura ius<lb ed="#S" break="no" n="51"/>ta 
-            dampnatio pro originali nisi remedium proturetur vel forte quod 
+            dampnatio pro originali nisi remedium procuretur vel forte quod 
             <lb ed="#S" n="52"/>magis vadit ad verba quod totiens tenetur ex gratia resistere 
-            <lb ed="#S" n="53"/>talibus motibus vel ipsos regulare vel ref?nare quod quia non 
+            <lb ed="#S" n="53"/>talibus motibus vel ipsos regulare vel refrenare quod quia non 
             <lb ed="#S" n="54"/>facit infidelis cum de sic gratia quae deberet haberi ex quo non habetur 
             <lb ed="#S" n="55"/>iustitia originalis non facit homo talis quod facere tenetur <g ref="#dot"/> vel si fa<lb ed="#S" break="no" n="56"/>cit 
             non tamen eo modo vel ex eo principio quod facere tenetur <g ref="#dot"/> quia per eum 
             <lb ed="#S" n="57"/>stat quod illud principium suorum operum de liberate ab eo proceden<lb ed="#S" break="no" n="58"/>tium 
             non habet et ideo regulariter totiens noviter peccat si utatur 
             <lb ed="#S" n="59"/>ratione pro tunc quotiens huius motus sentit sine refrenat eos 
-            <lb ed="#S" n="60"/>sine non <g ref="#carrot"/><add place="marginBottom">non quia tunc habet illos <g ref="#dot"/> sed quia non ex gratia regulat illos vel refaret[?] sicut ex praeceptis dei obligatur</add>
+            <lb ed="#S" n="60"/>sine non <g ref="#carrot"/><add place="marginBottom">non quia tunc habet illos <g ref="#dot"/> sed quia non ex gratia regulat illos vel refrenat sicut ex praeceptis dei obligatur</add>
           </p> 
           
           <p xml:id="aw98wa-xg2732-d1e3923">
             <g ref="#pilcrow"/>Ex hiis patet ad 2m principale dubium quod non tenetur do<lb ed="#S" break="no" n="61"/>lere 
             qui occidit hominem in pura furia quia tunc peccavit 
-            <lb ed="#S" n="62"/>quando occidit sed quia ex peccato quo incidit infuri a[?] <g ref="#carrot"/><add place="below-line">evenit</add> fecit[?] 
+            <lb ed="#S" n="62"/>quando occidit sed quia ex peccato quo incidit infuri a[?] <g ref="#carrot"/><add place="below-line">evenit</add> fecit 
             <cb ed="#S" n="b"/><!--116rb-->
             <lb ed="#S" n="63"/>ante malum proximo suo ita quod tenetur gravius dolere de illo peccato 
             <lb ed="#S" n="64"/>suo ratione istius eventus mali dato etiam quod ex facto <g ref="#carrot"/><add place="marginRight">vel peccato</add> suo non 
@@ -1260,11 +1260,11 @@
             <lb ed="#S" n="70"/>eam ex caritate qua obligatur <subst><add>diligere</add> <del rend="expunctuated">dolere</del></subst> proximum laesum quam qua tentur 
             <lb ed="#S" n="71"/>diligere semet ipsum et ita concedenda est conclusio quod magis aliquando tenetur aliquis 
             <lb ed="#S" n="72"/>dolere de non peccato quam de quod quod non est peccatum nec m??[?] cum 
-            <lb ed="#S" n="73"/>ex praecepto naturae teneor plus crescari[?] de morte infortuata[?] patris 
+            <lb ed="#S" n="73"/>ex praecepto naturae teneor plus crescari de morte infortunata patris 
             <lb ed="#S" n="74"/>mei quam de hoc quod peccavi per unum verbum iocosum vel simile 
             <lb ed="#S" n="75"/>aliud <g ref="#carrot"/><add place="margin-right">et sic de multis aliis</add> licet 2m sic peccatum et non primum <g ref="#dot"/> nam de primo teneor ex dei praecepto 
             <lb ed="#S" n="76"/>dolere de 2o non sic <g ref="#dot"/> unde non dolere de primo esset dignum dampnatione 
-            <lb ed="#S" n="77"/>aeterna non sit non dolere disc[?] de uno levi veniali
+            <lb ed="#S" n="77"/>aeterna non sit non dolere distincte de uno levi veniali
           </p>
           <p xml:id="aw98wa-xg2732-d1e3991">
             <g ref="#pilcrow"/>Ex hiis 
@@ -1275,7 +1275,7 @@
             <lb ed="#S" n="82"/>pro ipso deo praeservando ab <choice><orig>adnihilatione</orig><reg>annihilatione</reg></choice> <choice><orig>ymaginali</orig><reg>imaginali</reg></choice> includit contra<lb ed="#S" break="no" n="83"/>dictionem 
             quia quod debeo seu teneor ferre peccatum aliquod includit 
             <lb ed="#S" n="84"/>contradictionem quia si est delucum est licitum et si est <g ref="#carrot"/> non est illicitum 
-            <lb ed="#S" n="85"/>igitur nec culpa igitur ex opposito si est culpa non debeo[?] illam <choice><orig>commictere</orig><reg>committere</reg></choice> 
+            <lb ed="#S" n="85"/>igitur nec culpa igitur ex opposito si est culpa non debeo illam <choice><orig>commictere</orig><reg>committere</reg></choice> 
             <lb ed="#S" n="86"/>vel facere <g ref="#dot"/> bene breviter culpa non potest licere nec deberi manens cul<lb ed="#S" break="no" n="87"/>pa 
             nec pro deo nec pro creatura unde concedendum est <name xml:id="aw98wa-xg2732-Nd1e4046" ref="#Anselm">anselmus</name> <g ref="#dot"/> quantumque peccatus 
             <lb ed="#S" n="88"/>quantumcumque levi peccato non debuissemus sic peccasse pro vita 
@@ -1284,9 +1284,9 @@
             <lb ed="#S" n="91"/>veniali scito esse tali quam <choice><orig>permicterem</orig><reg>permitterem</reg></choice> digitum meum abscindi <g ref="#dot"/> 
             <lb ed="#S" n="92"/>verumptamen tunc non facerem quod deberem quia impossibile est aliquem de<lb ed="#S" break="no" n="93"/>bere 
             seu teneri peccare sed ex hiis omnibus non sequitur quod 
-            <lb ed="#S" n="94"/>de tali comisso tenear plus dolere vel tantum sictu ex caritate 
-            <lb ed="#S" n="95"/>teneor[?] dolere si proximus unum grave infortuissimum[?] incurrisset 
-            <lb ed="#S" n="96"/>et multo fortius non tantum sicut si ego ipse tale infortunum[?] 
+            <lb ed="#S" n="94"/>de tali comisso tenear plus dolere vel tantum sicut ex caritate 
+            <lb ed="#S" n="95"/>tenere dolere si proximus unum grave <unclear>infortuissimum</unclear> incurrisset 
+            <lb ed="#S" n="96"/>et multo fortius non tantum sicut si ego ipse tale infortunum 
             <lb ed="#S" n="97"/>quantumcumque non ex electione vel non ex proposito intulissem
           </p>
           <p xml:id="aw98wa-xg2732-d1e4082">

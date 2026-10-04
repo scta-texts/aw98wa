@@ -53,8 +53,8 @@
     </front>
     <body>
       <div xml:id="aw98wa-xg0088">
-        <head>Principium [Sorb 193 Transcription]</head>
-        <p>
+        <head xml:id="aw98wa-xg0088-Hd1e99">Principium [Sorb 193 Transcription]</head>
+        <p xml:id="aw98wa-xg0088-d1e101">
           <pb ed="#S" n="3-r"/>
           <cb ed="#S" n="a"/>
           <lb ed="#S" n="1"/>Ita est enim lex adam domine deus et R 7 Mi<lb ed="#S" n="1"/>rari 
@@ -70,14 +70,14 @@
           manuales nec pro obsequio ecclesias conse<lb ed="#S" break="no"/>quendo 
           ut clerici curiales ut quid igitur
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e146">
           <pc type="pilcrow">¶</pc> Ita <unclear>Kmi</unclear> de 
           <lb ed="#S"/>theologis sapientia huius mundi quae et stultitia apud deum est iudicat 
           <lb ed="#S"/>Sed dei sapientia aliter loquitur per psalmistam Beatus vir qui non abiit 
           <lb ed="#S"/>sicut tales in consilio inpiorum <pc type="punctus"/> sed in lege deum voluntas eius et in le eius 
           <lb ed="#S"/>medi di ac nocte <!-- quote here -->
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e167">
           <pc type="pilcrow">¶</pc> Talis enim meditatio est sanctissima 
           <lb ed="#S"/>occupatio et tale studium valde meritoria operatio cum ad hoc eligitur 
           <lb ed="#S"/>atque suscipitur ut deus ferventius diligatur et amor proximi <unclear>mit?<lb ed="#S"/>atur</unclear>
@@ -90,16 +90,16 @@
           <lb ed="#S"/>esse meritorium et summe proficuum inter omnia studia et non esse 
           <lb ed="#S"/>superfluum et inane 
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e197">
           <pc type="pilcrow">¶</pc> Ista enim est lex adam domine deus 
           <lb ed="#S"/>lex divinae instructionis lex humanae eruditionis quia lex a<lb ed="#S"/>dam 
-          caelestis lex adam terrestris De quibus <ref>i corinthios 15</ref> 
+          caelestis lex adam terrestris De quibus <ref xml:id="aw98wa-xg0088-Rd1e206">i corinthios 15</ref> 
           <lb ed="#S"/>factus est primus adam in anima viventem novissimus a<lb ed="#S"/>dam 
           in spiritum vivificantem primus de terra terreneus 2us de 
           <lb ed="#S"/>caelo caelestis hic est utriusque <add place="margin-left">lex</add> quia lex divini immaculata con 
           <lb ed="#S"/>a ces deo fi sa prae per <!-- abbreviated bible quote here --> Ista ergo ex lex adam domine deus
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e224">
           <lb ed="#S"/><pc type="pilcrow">¶</pc> In quibus verbis sacrae scripturae in generali et libri sententiarum 
           <lb ed="#S"/>in speciali causam 4tem videtur annuere istud thema dum tan<lb ed="#S"/>git 
           obiectum effectum modum et fructum effectum potentiae obiectum 
@@ -109,7 +109,7 @@
           <lb ed="#S"/>et fructum finalem in dei bonitate domine deus Ista est enim 
           <lb ed="#S"/>lex adam domine deus
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e250">
           <pc type="pilcrow">¶</pc> Tangit inquam primo effectum 
           <lb ed="#S"/>potentiae in existentia designata tum quia pronomen demonstratam notat 
           <lb ed="#S"/>singularitatem et actiones sunt singularium et circa singularia 
@@ -129,7 +129,7 @@
           <lb ed="#S"/>misit me ad nos infallibilem et inpercurbabilem continet veritatem 
           <lb ed="#S"/>et non est in illa est et non sed est in ista est 2a corinthios
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e291">
           <pc type="pilcrow">¶</pc> De hoc loquitur
           <lb ed="#S"/>augustinus contra faustum sit inquit Extat auctoritas scripturarum novi et 
           <lb ed="#S"/>veteris testamenti cui omnis fidelis et pius subserviat intellectus 
@@ -137,7 +137,7 @@
           <lb ed="#S"/>huius rei non tenuit veritatem sed Huc codex mendosus 
           <lb ed="#S"/>est aut interpres erravit aut tu non intelliges
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e308">
           <pc type="pilcrow">¶</pc> Et 
           <lb ed="#S"/>hugo didascolion 4 capitulo 1 Eloqui divina sola sunt aliena 
           <cb ed="#S" n="b"/>
@@ -145,20 +145,20 @@
           <lb ed="#S"/>testamentum altissimi et agnitio veritatis et haec ideo quia ipsam altissimus 
           <lb ed="#S"/>inspiravit
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e325">
           <pc type="pilcrow">¶</pc> Eius promulgator erat legislatorum christus vel mox<lb ed="#S" break="no"/>ses 
           et eius quilibet peccator Eius <del rend="expunctuation">contemp</del> compilator quo ad <unclear>li?m</unclear> 
           <lb ed="#S"/>sententiarum extat magister petrus qui sacram theologiam per in<lb ed="#S"/>finita 
           dispersam volitiva ad certos redignens cyculos priorum 
           <lb ed="#S"/>sententias recollegit et posterioribus viam dedit
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e345">
           <pc type="pilcrow">¶</pc> Eius recita<lb ed="#S"/>tor 
           est omnis eius lector Ex quibus unus est hic discipulus ille 
           <lb ed="#S"/>qui testimonium perhibet de hiis Io 21 ista est enim lex adam 
           <lb ed="#S"/>domine deus
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e358">
           <pc type="pilcrow">¶</pc> 2o principaliter tangitur in themate motus formalis in legis 
           <lb ed="#S"/>qualitate Ista est enim lex legis autem qualitas est mira <unclear>forosi<lb ed="#S"/>tas</unclear>
           nam si est lex iusta est vel iustitia unde augustinus libero arbitrio 
@@ -166,7 +166,7 @@
           <lb ed="#S"/>dicitur capitulo 3o praeclarissima virtutum esse videtur iustitia et neque hesperus 
           <lb ed="#S"/>neque lucifer tam admirabilis
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e378">
           <pc type="pilcrow">¶</pc> Potest autem sacra scriptura in sententiis re<lb ed="#S"/>collecta 
           dici lex pro eo quod ligat liberat et levat 
           <lb ed="#S"/>a ligando lex naturae 
@@ -181,13 +181,13 @@
           <lb ed="#S"/>omnis qui tenent eam ad vitam qui aut relinquit eam ad 
           <lb ed="#S"/>mortem
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e410">
           <pc type="pilcrow">¶</pc> Tertio principaliter huius notitiae tangitur obiectum expressa sub<lb ed="#S"/>sistentia 
           nominatim cum dicitur <hi>adam</hi> ista enim est lex adam <del rend="expunctuation">dei</del> 
           lex divinae generationis lex humanae procreationis lex divinae incarna<lb ed="#S"/>tionis 
           lex humanae restaurationis
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e425">
           <pc type="pilcrow">¶</pc> Nam verbi emanatio 
           <lb ed="#S"/>secundi adam ad librum spectat primum et congruit orienti hominis plas<lb ed="#S"/>matio 
           et primi adam ad 2m et congruit <unclear>occi?ti</unclear> verbi incarnatio 
@@ -209,14 +209,14 @@
           <lb ed="#S"/>gignitur et spirat <unclear>mediat</unclear> per originem sed pluraliter loqui lice<lb ed="#S"/>at 
           sicut notat enachim potentes tri?les ac ra<lb ed="#S"/>bustos 
           ut sic de primo libro qui verbi ex patre aeternam 
-          <lb ed="#S"/>originem prosequitur dici possit illud <ref>genesem 5</ref> hic est 
+          <lb ed="#S"/>originem prosequitur dici possit illud <ref xml:id="aw98wa-xg0088-Rd1e492">genesem 5</ref> hic est 
           <lb ed="#S"/>liber generationis adam
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e497">
           <pc type="pilcrow">¶</pc> Pro libris sequentibus ista 
           <lb ed="#S"/>vide adaptare congruentias praetermitto
         </p>
-        <p>
+        <p xml:id="aw98wa-xg0088-d1e505">
           <pc type="pilcrow">¶</pc> Quarto principaliter 
           <lb ed="#S"/>tangitur fructus finalis huius notitiae qui est dei bontias et finis 
           <lb ed="#S"/>finium ultimatus <hi>domine deus</hi> qui iuxta 4tem conditionem fina<lb ed="#S"/>lis 

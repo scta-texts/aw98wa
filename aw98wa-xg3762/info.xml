@@ -1,0 +1,38 @@
+<info>
+  <body>
+    <div xml:id="aw98wa-xg3762">
+      <!-- ALIGNMENT vs GHYaf3-d1e771 (Oyta abbreviatio), Principium 3. Ngram pass (n=3 anchors, n=2 gap fill) with gaps
+           checked; multi-source Oyta paragraphs split at natural breaks so each is aligned at most once. 5 source
+           vs 6 target paragraphs (before splitting). -->
+      <head/>
+      <p xml:id="aw98wa-xg3762-d1e103">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e111"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg3762-d1e142">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e159"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e194"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e203"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg3762-d1e238">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e227"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg3762-d1e260">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e252"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg3762-d1e336">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e286"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e771-d1e320"/>
+        </assertions>
+      </p>
+    </div>
+  </body>
+</info>

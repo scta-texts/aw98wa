@@ -72,9 +72,9 @@
           <lb ed="#S" n="38"/>re simul esse non possint
         </p>
         <p xml:id="aw98wa-xg2570-d1e154">
-          <g ref="#pilcrow"/>ad oppositum 3o copi?orum[?] dicit <name xml:id="aw98wa-xg2570-Nd1e158" ref="#Aristotle">philosophus</name> 
-          <lb ed="#S" n="39"/>quod illud est albius quod est ing?o[?] in permixtius et 5 philosophorum habetur 
-          <lb ed="#S" n="40"/>quod medium inter contraria potest <subst><add>respectu[?]</add> <del rend="expunctuated">fieri</del></subst> unius ex?mi[?] nominari nomine alicuius 
+          <g ref="#pilcrow"/>ad oppositum 3o topicorum dicit <name xml:id="aw98wa-xg2570-Nd1e158" ref="#Aristotle">philosophus</name> 
+          <lb ed="#S" n="39"/>quod illud est albius quod est nigro in permixtius et 5 physicorum habetur 
+          <lb ed="#S" n="40"/>quod medium inter contraria potest <subst><add>respectu</add> <del rend="expunctuated">fieri</del></subst> unius ex?mi[?] nominari nomine alicuius 
           <lb ed="#S" n="41"/>et econverso hoc non videretur nisi in remisso alto miscerentur extrema 
           <lb ed="#S" n="42"/>illius contrarietatis in gradibus saltem remissis etc
         </p>
@@ -85,7 +85,7 @@
           <lb ed="#S" n="45"/>caritate minuitur cupiditas
         </p>
         <p xml:id="aw98wa-xg2570-d1e202">
-          <g ref="#pilcrow"/>In ita conclusione primo videndum est pro hiis 
+          <g ref="#pilcrow"/>In ista quaestione primo videndum est pro hiis 
           <lb ed="#S" n="46"/>quae tangunt argumenta utriusque partis utrum contrariae qualitates in remissis 
           <lb ed="#S" n="47"/>gradibus se compati possunt in eadem parte adaequata subiectiva 
           <lb ed="#S" n="48"/><choice><orig>2o</orig><reg>secundo</reg></choice> solventur argumenta multa contra tendentia <choice><orig>3o</orig><reg>tertio</reg></choice> ponam conclusiones 
@@ -303,7 +303,10 @@
             non est albus licet sit albus secundum decens <g ref="#dot"/> ita quod si forma sit 
             <lb ed="#S" n="91"/>perfecta perfecte denominare potest subiectum huiusmodi esse tale si <choice><orig>inperfecta</orig><reg>imperfecta</reg></choice> imperfecte 
             <lb ed="#S" n="92"/>si igitur calor et figurus sint simul in gradibus remissis in eodem subiecto 
-            <lb ed="#S" n="93"/>adaequato illud simul erit causandum et figi?dum[?] licet non in summo <g ref="#slash"/> Item tunc 
+            <lb ed="#S" n="93"/>adaequato illud simul erit causandum et figi?dum[?] licet non in summo <g ref="#slash"/>
+          </p>
+          <p xml:id="aw98wa-xg2570-d1e920">
+            Item tunc 
             <lb ed="#S" n="94"/>odium dei in gradu remisso eadem ratione staret posset cum dei amo<lb ed="#S" break="no" n="95"/>re 
             quod videtur in conveniens
           </p>
@@ -328,7 +331,7 @@
             <lb ed="#S" n="109"/>sub nigredine
           </p>
           <p xml:id="aw98wa-xg2570-d1e1007">
-            <g ref="#pilcrow"/>Praeterea aliter sequeretur quod tum primo in <choice><orig>alico</orig><reg>aliquo</reg></choice> per motum conti?m[?] 
+            <g ref="#pilcrow"/>Praeterea aliter sequeretur quod tum primo in <choice><orig>alico</orig><reg>aliquo</reg></choice> per motum continuum 
             <lb ed="#S" n="110"/>destrueretur unum contrariorum et postea induceretur reliquum ex quo non 
             <lb ed="#S" n="111"/>compatiuntur se in quibuscumque gradibus quod esset dare secundum formae 
             <lb ed="#S" n="112"/>succedentes priori introductae cum per motum contra <ref xml:id="aw98wa-xg2570-Rd1e1022"><name xml:id="aw98wa-xg2570-Nd1e1023" ref="#Aristotle">philosophum</name> 6 <title ref="#Physics">physicorum</title></ref> 
@@ -439,13 +442,16 @@
           <p xml:id="aw98wa-xg2570-d1e1356">
             <g ref="#pilcrow"/>Item materia quando disponitur ad 
             <lb ed="#S" n="69"/>formam mixti disponitur per multas qualitates diversorum elementorum 
-            <lb ed="#S" n="70"/>alias tunc materia non aliter disponeretur ad formam mixti quam[?] ad for<lb ed="#S" break="no" n="71"/>mam 
-            elementi[?] igitur cum in tali casu qualitatis introducibilis a diversis 
+            <lb ed="#S" n="70"/>alias tunc materia non aliter disponeretur ad formam mixti quam ad for<lb ed="#S" break="no" n="71"/>mam 
+            elementi igitur cum in tali casu qualitatis introducibilis a diversis 
             <lb ed="#S" n="72"/>elementis sint contrariae in gradibus remissis vel saltem aliquae earumdem 
-            <lb ed="#S" n="73"/>sequitur quod in tali casu habetur intentum <g ref="#dbslash"/>Item hic non negaretur nisi quia contra<lb ed="#S" break="no" n="74"/>rietas 
+            <lb ed="#S" n="73"/>sequitur quod in tali casu habetur intentum <g ref="#dbslash"/>
+          </p>
+          <p xml:id="aw98wa-xg2570-d1e1370">
+            Item hic non negaretur nisi quia contra<lb ed="#S" break="no" n="74"/>rietas 
             est passio specifica sed hoc movere non debet quia eodem modo 
             <lb ed="#S" n="75"/>non diu compati se in sitibus propri communis est passio specifica si igitur 
-            <lb ed="#S" n="76"/>contraria remissa dius compacerentur se in sitibus propinquis igitur et inten<lb ed="#S" break="no" n="77"/>sa 
+            <lb ed="#S" n="76"/>contraria remissa dius compaterentur se in sitibus propinquis igitur et inten<lb ed="#S" break="no" n="77"/>sa 
             si illud motivum sufficeret
           </p>
           <p xml:id="aw98wa-xg2570-d1e1382">
@@ -571,7 +577,7 @@
             <g ref="#pilcrow"/>Ista autem carentia qua primo totaliter caruit huius forma 
             <lb ed="#S" n="38"/>vocatur terminus a quo et quieta processio vel habitio istius formae 
             <lb ed="#S" n="39"/>est terminus ad quem vel expressius potius loquendo forma iam habita 
-            <lb ed="#S" n="40"/>in fine et possessa est trinus ad quem
+            <lb ed="#S" n="40"/>in fine et possessa est terminus ad quem
           </p>
           <p xml:id="aw98wa-xg2570-d1e1906">
             <g ref="#pilcrow"/>ad <choice><orig>2m</orig><reg>secundum</reg></choice> respondet <name xml:id="aw98wa-xg2570-Nd1e1914" ref="#Ockham">okam</name> 
@@ -728,7 +734,10 @@
             <lb ed="#S" n="35"/>est primum intentione est saepe posterius in exsecutione quod autem dicitur quod 
             <lb ed="#S" n="36"/>generatio unius est corruptio alterius ubi concurrunt intenditur per concomitantiam[?] 
             <lb ed="#S" n="37"/>ubi autem non concurrunt non est illud verum nec in tali casu intelligendum 
-            <lb ed="#S" n="38"/><g ref="#dbslash"/>ad <choice><orig>4m</orig><reg>quartum</reg></choice> dicendum quod calor et frius non sunt ibi simul in eadem parte aquae 
+            <lb ed="#S" n="38"/><g ref="#dbslash"/>
+          </p>
+          <p xml:id="aw98wa-xg2570-d1e2360">
+            ad <choice><orig>4m</orig><reg>quartum</reg></choice> dicendum quod calor et frius non sunt ibi simul in eadem parte aquae 
             <lb ed="#S" n="39"/>sed in diversis partibus eiusdem
           </p>
           <p xml:id="aw98wa-xg2570-d1e2387">
@@ -777,7 +786,10 @@
             <lb ed="#S" n="78"/>priori sed etiam secundum existentiam et tunc est ibi negatio[?] per abnegationem extre<lb ed="#S" break="no" n="79"/>morum 
             et non per participationem <choice><orig>sicud</orig><reg>sicut</reg></choice> in priori casu et contrarietas est ibi per aliquid 
             <lb ed="#S" n="80"/>per positivum[?] inhaerens cum carentia et possibilitate habendi colorem extre<lb ed="#S" break="no" n="81"/>mum 
-            sicut praetactum est de minus albedo respectu intense alibi <g ref="#dot"/>ad 6<g ref="#dot"/> 
+            sicut praetactum est de minus albedo respectu intense alibi
+          </p>
+          <p xml:id="aw98wa-xg2570-d1e2465">
+            <g ref="#dot"/>ad 6<g ref="#dot"/> 
             <lb ed="#S" n="82"/>per idem patet
           </p>
           <p xml:id="aw98wa-xg2570-d1e2551">
@@ -1230,8 +1242,8 @@
             <lb ed="#S" n="43"/>ad solam diminutionem unius contrariorum reliquum non cresceret secundum nullam
           </p>
           <p xml:id="aw98wa-xg2570-d1e3857">
-            <lb ed="#S" n="44"/><g ref="#pilcrow"/>verum?ptm simul cum hoc dico quod vix per naturam posset ibi remanente mix<lb ed="#S" break="no" n="45"/>tione 
-            subiectorum remissio unius contrariorum ibi fieir sine intensione reliqui 
+            <lb ed="#S" n="44"/><g ref="#pilcrow"/>verumptamen simul cum hoc dico quod vix per naturam posset ibi remanente mix<lb ed="#S" break="no" n="45"/>tione 
+            subiectorum remissio unius contrariorum ibi fieri sine intensione reliqui 
             <lb ed="#S" n="46"/>quod patet quia fere quodlibet activum quod natum esset diminuere unum contrariorum in 
             <lb ed="#S" n="47"/>sitibus sit propinquis natum esset intendere reliquum in s?tis[?] ita sibi 
             <lb ed="#S" n="48"/>praesentibus ut tunc essent

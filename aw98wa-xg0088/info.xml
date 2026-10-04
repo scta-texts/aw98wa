@@ -1,0 +1,104 @@
+<info>
+  <body>
+    <div xml:id="aw98wa-xg0088">
+      <!-- ALIGNMENT vs GHYaf3-d1e3xx (Oyta abbreviatio), prologue (collatio/principium). Ngram pass (n=3 anchors, n=2 gap fill) with gaps
+           checked; multi-source Oyta paragraphs split at natural breaks so each is aligned at most once. 16 source
+           vs 23 target paragraphs (before splitting). -->
+      <head/>
+      <p xml:id="aw98wa-xg0088-d1e101">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e111"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e122"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e146">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e143"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e164"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e167">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e176"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e188"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e197">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e200"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e207"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e220"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e224">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e225"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e241"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e246"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e250">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e254"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e259"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e268"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e291">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e299"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e308">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e319"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e326"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e325">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e334"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e345">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e342"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e358">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e351"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e358"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e378">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e374"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e410">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e391"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e425">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e402"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e413"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e420"/>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e431"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e497">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e471"/>
+        </assertions>
+      </p>
+      <p xml:id="aw98wa-xg0088-d1e505">
+        <assertions>
+          <assertion property="isRelatedTo" target="http://scta.info/resource/GHYaf3-d1e3xx-d1e521"/>
+        </assertions>
+      </p>
+    </div>
+  </body>
+</info>
