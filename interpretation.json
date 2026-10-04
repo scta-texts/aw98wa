@@ -1,0 +1,98 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-04T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "850252dd83dcdd5d84afcf7bb90a8123834f3ecd",
+    "generation_method": "hierarchical",
+    "scope": "Ancestors of the Book 1 prologue (aw98wa-xg0107): the prologue itself, Book 1, and the whole work. Book 1 and the work are partial, covering only the prologue."
+  },
+  "aw98wa-xg0107": {
+    "summary": "Wodeham's prologue to Book 1 consists of two linked questions. Both grow out of the theme of his inaugural collatio: whether the study of sacred theology merits eternal life. Together they use that theme to work out a theory of merit and then of beatitude. Question 1 holds that theological study undertaken from charity is 'meritorious', meaning apt to be merit. Whether any given act actually is merit stays uncertain, since no one knows his own state of grace. The supporting authorities present Scripture study as nourishing, self-revealing, and protective against vice. The resolution of the doubts sets out Wodeham's distinctive positions. Merit lies wholly in charitable volitions, yet study is meritorious because it intensifies, co-principles, and occasions such volitions, especially toward counsels of perfection. There is no best species of grace, charity, or beatific act, so the soul's finite capacity never caps reward. Christ was a comprehensor who merited for us rather than himself. One cannot, with full knowledge, merit while efficaciously willing not to merit. And culpable omissions are proportional, not equal, to the goods omitted, which recasts Anselm's principle in terms of contraries. Question 2 takes up the three doubts left over. It argues that enjoined penitential satisfaction done from charity is meritorious and never less meritorious for being satisfactory. The worry that the penitent then profits from sin is met by distinguishing acts of justice, advantage, and mixed motive, and by showing how one act yields eternal reward and also remission where penalty exists. Question 2 then defends the possibility of the beatific vision as a created, non-infinite act that grounds an evident judgment of God's infinite goodness, with God's incomprehensibility defined in terms of adequation to being. This leads into an extended debate with two contemporary socii, on whether the uncreated Word is the blessed's cognition, on succession and coexistence of beatific acts, on intelligible species, and on whether a wayfarer can avoid all venial sin. The treatment of infinite beatific joy is deferred to the next question. Throughout, the prologue's real subject is less the nature of theology as a science than the moral and eschatological economy of the theologian's work: how study, will, grace, penalty, and the vision of God are related.",
+    "claims": [
+      "The study of theology undertaken from charity is meritorious of eternal life, though whether a given act is actually merit is uncertain.",
+      "All merit resides in charitable volitions; study and exterior works are meritorious because they intensify and occasion such volitions.",
+      "There is no maximal species of grace, charity, vision, or fruition, so merit can never outrun God's power to reward.",
+      "Enjoined penitential satisfaction done from charity is meritorious, and being satisfactory never diminishes an act's merit for eternal reward.",
+      "A culpable omission is proportional, not equal, to the omitted good.",
+      "The beatific vision is possible and is a created, non-infinite act that grounds an evident judgment of God's infinite goodness; God remains incomprehensible to every created intellect.",
+      "Beatific acts can succeed and coexist; there are no intelligible species; and no wayfarer without special privilege can avoid all venial sin."
+    ],
+    "concepts": [
+      "merit",
+      "study of theology",
+      "caritas",
+      "locus of merit in the will",
+      "no best species",
+      "satisfaction",
+      "affectio iustitiae et commodi",
+      "sin of omission",
+      "visio beatifica",
+      "comprehension",
+      "lumen gloriae",
+      "vision in the Word",
+      "intelligible species",
+      "venial sin",
+      "potentia absoluta et ordinata",
+      "socii"
+    ],
+    "_metadata": {
+      "level": "liber1-prologus",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0111",
+        "aw98wa-xg0194"
+      ],
+      "partial": false,
+      "source_structure": "~/Projects/scta/scta-projectfiles/aw98wa.xml"
+    }
+  },
+  "aw98wa-xg0084": {
+    "summary": "PARTIAL: this summary rests only on the Book 1 prologue (aw98wa-xg0107). The principium (aw98wa-xg0088) and distinctions 1, 2, 3, 6, 8, 17, and 33 have no interpretations yet, so it is not a summary of Book 1 as a whole. As far as the interpreted material shows, Book 1 opens with a prologue that turns the theme of Wodeham's collatio, the meritoriousness of theological study, into a sustained inquiry into merit and beatitude. It locates merit in charitable volition while defending the merit of study, denies any maximal species of grace or beatific act, holds that enjoined satisfaction loses none of its merit, and defends the beatific vision as a created act. On that last point it debates contemporary socii on cognition in the Word, intelligible species, and the impossibility of lifelong freedom from venial sin.",
+    "claims": [
+      "(Prologue only) The study of theology from charity is meritorious, and merit resides in charitable volitions.",
+      "(Prologue only) The beatific vision is a created, non-infinite act, and no wayfarer can avoid all venial sin without special privilege."
+    ],
+    "concepts": [
+      "merit",
+      "study of theology",
+      "satisfaction",
+      "visio beatifica",
+      "comprehension",
+      "venial sin"
+    ],
+    "_metadata": {
+      "level": "liber1",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0107"
+      ],
+      "partial": true,
+      "coverage": "1 of 9 direct children have interpretations",
+      "source_structure": "~/Projects/scta/scta-projectfiles/aw98wa.xml"
+    }
+  },
+  "aw98wa": {
+    "summary": "PARTIAL: this summary of Adam Wodeham's Ordinatio rests only on the Book 1 prologue, by way of the partial Book 1 entry. Books 2, 3, and 4 and the rest of Book 1 are not yet interpreted, so it does not characterize the work as a whole. The interpreted portion shows the commentary opening with a prologue that addresses the meritoriousness of theological study. From there it develops positions on the location of merit in the will, the absence of any maximal species of grace or beatific act, the merit of penitential satisfaction, and the created character of the beatific vision, in close engagement with contemporary Oxford socii.",
+    "claims": [
+      "(Prologue only) Wodeham's Ordinatio opens by arguing that theological study from charity is meritorious and by developing a theory of merit and beatitude around that claim."
+    ],
+    "concepts": [
+      "merit",
+      "study of theology",
+      "visio beatifica",
+      "satisfaction"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0084"
+      ],
+      "partial": true,
+      "coverage": "1 of 4 direct children have interpretations (and that child is itself partial)",
+      "source_structure": "~/Projects/scta/scta-projectfiles/aw98wa.xml"
+    }
+  }
+}

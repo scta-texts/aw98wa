@@ -1,0 +1,3480 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-04T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "850252dd83dcdd5d84afcf7bb90a8123834f3ecd",
+    "generation_method": "hierarchical"
+  },
+  "aw98wa-xg0194-spccsm": {
+    "summary": "Statement of the question. To complete the matters left unresolved among the doubts of the first question, Wodeham asks whether study of Scripture imposed in the forum of penance, as satisfaction for a contrary omission, is meritorious of eternal life. The question develops the fifth doubt of question 1.",
+    "claims": [],
+    "concepts": [
+      "satisfaction",
+      "forum poenitentiae",
+      "merit",
+      "study of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e960",
+        "aw98wa-xg0111-d1e2981"
+      ]
+    }
+  },
+  "aw98wa-xg0194-vqndpq": {
+    "summary": "Principal argument for the negative, which recalls the fifth doubt of question 1. Imposed penitential study cannot be more meritorious, equally meritorious, or less meritorious than the same study by someone with equal charity who owes no satisfaction. So it is not meritorious.",
+    "claims": [
+      "Imposed satisfactory study can be neither more, equally, nor less meritorious than unimposed study.",
+      "Hence it is not meritorious."
+    ],
+    "concepts": [
+      "trilemma of merit",
+      "satisfaction",
+      "comparison of penitent and innocent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e960"
+      ]
+    }
+  },
+  "aw98wa-xg0194-cnsfnm": {
+    "summary": "Sed contra from church practice. Unless study imposed in this way is meritorious, it would not benefit a penitent to be enjoined good works in confession. Yet the Church teaches and practices this. No one benefits from having otherwise meritorious works made non-meritorious.",
+    "claims": [
+      "The Church's practice of enjoining good works as penance presupposes that they remain meritorious.",
+      "It would harm a penitent if enjoined works lost their merit."
+    ],
+    "concepts": [
+      "practice of the Church",
+      "penitential works",
+      "benefit to the penitent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-vqndpq"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ihqiev": {
+    "summary": "Division of the question into three articles. The first discusses the truth of the question itself. The second resolves the sixth doubt of question 1, which challenges that truth by arguing that the divine vision is impossible. The third resolves the seventh doubt, which challenges it by arguing that beatific joy would have to be infinite.",
+    "claims": [],
+    "concepts": [
+      "divisio quaestionis",
+      "structure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1030",
+        "aw98wa-xg0111-d1e1154",
+        "aw98wa-xg0111-d1e2981"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqipva": {
+    "summary": "Thesis of the first article, to be held firmly. If a truly penitent person is enjoined in the forum of penance to study as satisfaction for his sin, and he carries this out from charity, he merits the reward of eternal life by doing so.",
+    "claims": [
+      "A true penitent who carries out enjoined study from charity merits eternal life by it."
+    ],
+    "concepts": [
+      "satisfaction",
+      "merit",
+      "caritas",
+      "true penitence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-spccsm",
+        "aw98wa-xg0194-tqovae"
+      ]
+    }
+  },
+  "aw98wa-xg0194-tqovae": {
+    "summary": "First proof. Every good act of a wayfarer that proceeds from charity is meritorious. This holds whether it is love of God above all for his own sake, love of oneself or neighbor for God's sake, or an exterior act flowing from such love. The penitent's execution of the enjoined work proceeds from charity by hypothesis, so it is meritorious.",
+    "claims": [
+      "Every good act of a wayfarer proceeding from charity is meritorious.",
+      "The charitable execution of an enjoined penance is such an act."
+    ],
+    "concepts": [
+      "caritas as principle of merit",
+      "viator",
+      "exterior act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aqipva"
+      ]
+    }
+  },
+  "aw98wa-xg0194-tqisde": {
+    "summary": "Second proof. Whoever fulfills, in the right way, what he is bound to do merits eternal reward by it. The penitent studying as enjoined does exactly that.",
+    "claims": [
+      "Fulfilling an obligation in the due manner is meritorious."
+    ],
+    "concepts": [
+      "obligation",
+      "obedience",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aqipva"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ttqbee": {
+    "summary": "Third proof. The only reason the act would not be meritorious is that it is fully rewarded by relaxing the penalty otherwise to be paid here or in purgatory. But it would be neither an advantageous exchange nor fitting to God's supreme mercy that a penitent lose any degree of eternal reward, however small, to redeem a finite penalty. Paying the penalty in full would be incomparably less bad than losing such a good.",
+    "claims": [
+      "The remission of a finite penalty is not adequate compensation for any degree of eternal reward.",
+      "It would be contrary to God's mercy for satisfaction to cost the penitent eternal reward."
+    ],
+    "concepts": [
+      "remission of penalty",
+      "eternal vs. temporal goods",
+      "divine mercy",
+      "purgatory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aqipva",
+        "aw98wa-xg0111-d1e960"
+      ]
+    }
+  },
+  "aw98wa-xg0194-tqqfot": {
+    "summary": "Fourth proof. A true penitent who does a good work from charity on his own initiative merits. Penitential obedience and sacramental grace, accompanying or preceding the work, seem to increase rather than diminish its meritorious goodness, other things equal. So the penitent who carries out an enjoined work from charity merits, and merits more than if he had done it of his own accord.",
+    "claims": [
+      "Penitential obedience and sacramental grace increase rather than diminish the merit of a good work.",
+      "An enjoined penance done from charity merits more than the same work done spontaneously."
+    ],
+    "concepts": [
+      "obedience",
+      "sacramental grace",
+      "augmentation of merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aqipva"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ceqmpa": {
+    "summary": "Wodeham's concession. Someone who carries out from charity a satisfactory work enjoined in the forum of penance merits eternal reward.",
+    "claims": [
+      "Satisfactory works enjoined in penance and done from charity merit eternal reward."
+    ],
+    "concepts": [
+      "satisfaction",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aqipva",
+        "aw98wa-xg0194-tqovae",
+        "aw98wa-xg0194-tqisde",
+        "aw98wa-xg0194-ttqbee",
+        "aw98wa-xg0194-tqqfot"
+      ]
+    }
+  },
+  "aw98wa-xg0194-schphd": {
+    "summary": "Objection. A satisfactory good work is fully compensated by remission of the penalty due for mortal sin, so no further reward is owed. The objector argues that the penalty for mortal sin stands in a finite proportion to any degree of eternal reward. By doubling the penalty (for graver or repeated sins) and halving the reward, one can reach a penalty a that is as bad as some degree of beatitude b is good. Being freed from a is then as good as receiving b, so remission of a fully pays for a work that would otherwise merit b.",
+    "claims": [
+      "The penalty for mortal sin and degrees of eternal reward are finitely proportioned.",
+      "A penalty can be constructed that is exactly as bad as a given degree of beatitude is good.",
+      "Remission of such a penalty fully compensates a work otherwise meriting that degree."
+    ],
+    "concepts": [
+      "commensurability of penalty and reward",
+      "proportional construction",
+      "sufficient compensation",
+      "iustitia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ceqmpa",
+        "aw98wa-xg0194-pfsqmb",
+        "aw98wa-xg0194-airpap"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pfsqmb": {
+    "summary": "Second objection, using Socrates and Plato. Let both perform similar meritorious acts, but Socrates has previously sinned and owes a penalty a as grave as the reward b owed to Plato. Being freed from a is then as good for Socrates as having b is for Plato. Since their merits are equal, absolution from a is sufficient compensation for Socrates' merit.",
+    "claims": [
+      "If a penalty and a reward are equal in badness and goodness, remission of the one is as valuable as conferral of the other.",
+      "So absolution can fully compensate a merit equal to one that earns a degree of beatitude."
+    ],
+    "concepts": [
+      "Socrates and Plato",
+      "equivalence of remission and reward",
+      "compensation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schphd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sccimp": {
+    "summary": "Proposed concession in response. Someone in charity might have a meritorious act that is purely satisfactory, owed no intensive degree of eternal reward, but which brings him sooner to the degree of beatitude otherwise due him.",
+    "claims": [
+      "A meritorious act may be purely satisfactory, hastening one's arrival at beatitude without increasing it."
+    ],
+    "concepts": [
+      "purely satisfactory act",
+      "acceleration of beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schphd",
+        "aw98wa-xg0194-pfsqmb",
+        "aw98wa-xg0194-inpgbl"
+      ]
+    }
+  },
+  "aw98wa-xg0194-inpgbl": {
+    "summary": "Refutation of the proposed concession. It would follow that someone could do as many good, meritorious works in charity as Peter or Paul and still, under the ordained law, have no more reward than a newly baptized infant who died at once. This would be so if he had sinned mortally and gravely from the first use of reason, so that all his later merits barely matched the penalty owed. All of them would then be purely satisfactory.",
+    "claims": [
+      "On the proposed view, a lifetime of saintly works might earn no more reward than a baptized infant.",
+      "This consequence is unacceptable."
+    ],
+    "concepts": [
+      "reductio",
+      "merit of the saints",
+      "baptized infant",
+      "lex ordinata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccimp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sfceps": {
+    "summary": "A defender might accept that consequence. Otherwise the vilest sinner, a murderer who repents with the faintest sufficient contrition at the last moment, would be more glorious in heaven than an innocent who never offended God in the least. Some think this unfitting to God's ordained justice. The reasoning: even minimal contrition in charity is meritorious of some degree, unless it is purely satisfactory, and by parity any act could be purely satisfactory until satisfaction is complete.",
+    "claims": [
+      "If every contrite act merited some degree of glory, a last-minute penitent might outrank a lifelong innocent.",
+      "This seems contrary to ordained justice to some, which motivates the purely-satisfactory view."
+    ],
+    "concepts": [
+      "deathbed repentance",
+      "minimal contrition",
+      "innocent vs. penitent",
+      "divine justice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-inpgbl",
+        "aw98wa-xg0194-snhbpe"
+      ]
+    }
+  },
+  "aw98wa-xg0194-snhbpe": {
+    "summary": "Wodeham rejects this. Under the ordained law, as soon as there is even minimal contrition, which requires charity and justifying grace, only a temporal, finite penalty is owed, payable in this life or in purgatory. No penalty finite in intensity and duration is as bad, by right reason, as a degree of eternal beatitude is good and desirable. So remission of any penalty, however grave, is never sufficient compensation for a meritorious act from grace without the conferral of some degree of beatitude.",
+    "claims": [
+      "With true contrition the eternal penalty is commuted to a finite temporal one.",
+      "No finite penalty is as bad as any degree of eternal beatitude is good.",
+      "So remission alone never sufficiently rewards a meritorious act done in grace."
+    ],
+    "concepts": [
+      "commutation of penalty",
+      "temporal vs. eternal",
+      "incommensurability",
+      "contrition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sfceps",
+        "aw98wa-xg0194-schphd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-poainb": {
+    "summary": "Further argument. Every act of true contrition is worthy of some degree of beatitude. In true penitents all former merits that were once alive revive, as Sentences IV and the Decretum teach, including the merit of baptismal grace owed to the infant. So the repentant great sinner has both the revived baptismal merit and his own merit from penance, and is owed greater glory than a newly baptized infant.",
+    "claims": [
+      "Every act of true contrition merits some degree of beatitude.",
+      "Mortified merits revive in the true penitent, including baptismal grace.",
+      "A repentant sinner is owed more glory than a baptized infant."
+    ],
+    "concepts": [
+      "reviviscence of merits",
+      "baptismal grace",
+      "contrition",
+      "degrees of glory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-snhbpe",
+        "aw98wa-xg0194-sfceps"
+      ]
+    }
+  },
+  "aw98wa-xg0194-eshpnb": {
+    "summary": "Wodeham embraces the consequence. A great sinner dying penitent would be more glorious in heaven than a newly baptized innocent infant, and he holds this as a truth to be firmly held, not an inconvenience. He adds a qualification: a pagan could repent sufficiently for salvation yet so faintly that, if he died, he would receive less reward than is owed to a baptized infant.",
+    "claims": [
+      "A repentant sinner who dies in grace may be more glorious than a baptized infant.",
+      "A pagan with barely sufficient contrition may receive less than a baptized infant."
+    ],
+    "concepts": [
+      "degrees of glory",
+      "pagan contrition",
+      "baptismal merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-poainb"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pnmcsp": {
+    "summary": "Argument from symmetry of divine mercy. God acts no less mercifully with the elect who sinned and repented than with the reprobate who once merited and then died unrepentant in mortal sin. The damned are punished eternally for their sins, and their earlier merits are rewarded not at all or only temporally. Conversely, the elect are rewarded eternally for merits they do not later lose, and punished only temporally for earlier sins. So no meritorious act is sufficiently compensated by remission of remaining penalty.",
+    "claims": [
+      "God treats the elect at least as mercifully as the reprobate.",
+      "Since the reprobate's sins are punished eternally and their merits are not, the elect's merits must be rewarded eternally and their sins punished only temporally."
+    ],
+    "concepts": [
+      "symmetry of mercy and justice",
+      "elect and reprobate",
+      "eternal reward"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-snhbpe",
+        "aw98wa-xg0194-phcrna"
+      ]
+    }
+  },
+  "aw98wa-xg0194-shsadp": {
+    "summary": "New doubt. Granting that satisfactory works merit eternal reward, are they rewarded in heaven as much as they would be if they were not also satisfaction for sin, other things equal? This is the point raised by the principal trilemma.",
+    "claims": [],
+    "concepts": [
+      "equal reward",
+      "satisfaction",
+      "ceteris paribus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-vqndpq",
+        "aw98wa-xg0194-ehpppd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ehpppd": {
+    "summary": "Wodeham's first thesis on the new doubt. No meritorious act is less meritorious of eternal reward precisely because it is also satisfaction or redemption of the penalty due for sin. He notes that some capable thinkers have held the contrary.",
+    "claims": [
+      "Being satisfactory does not diminish an act's merit for eternal reward."
+    ],
+    "concepts": [
+      "satisfaction and merit",
+      "non-diminution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-shsadp",
+        "aw98wa-xg0194-phcrna"
+      ]
+    }
+  },
+  "aw98wa-xg0194-phcrna": {
+    "summary": "First argument for the thesis. On the contrary view, God would punish the elect more for their sins than he rewards the reprobate for their good acts. The reprobate's earlier merits do not reduce their eternal penalty at all. But the contrary view holds that the elect's earlier sins would forever block some degree of beatitude that their later merits would otherwise obtain.",
+    "claims": [
+      "On the opposing view, God punishes the elect's sins more than he rewards the reprobate's merits, which is unacceptable."
+    ],
+    "concepts": [
+      "asymmetry objection",
+      "elect and reprobate",
+      "eternal loss"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-pnmcsp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ssqqpt": {
+    "summary": "Second argument. It would follow not only that God punishes the elect more but that he punishes them infinitely more, since subtracting any part of an eternal reward infinitely exceeds any temporal penalty.",
+    "claims": [
+      "Any loss of eternal reward infinitely exceeds any temporal penalty."
+    ],
+    "concepts": [
+      "infinite disproportion",
+      "eternal loss"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-phcrna"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pssmdp": {
+    "summary": "Third argument, from the practice of confessors. If the contrary view held, confessors would act wrongly in imposing devotional and meritorious works as satisfaction, since this would take away part of the reward due. Penitents should instead be advised to do good works solely to please God and merit beatitude, and to wait until purgatory to satisfy. But this contradicts the custom of confessors, who impose a set penalty and add that all their good works be for remission of sins, as Hostiensis advises.",
+    "claims": [
+      "The opposing view would make it harmful for confessors to impose meritorious works as satisfaction.",
+      "Confessors customarily enjoin works and apply all good deeds toward remission, as Hostiensis advises."
+    ],
+    "concepts": [
+      "practice of confessors",
+      "Hostiensis",
+      "pastoral consequence",
+      "remission of sins"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-cnsfnm"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pssftp": {
+    "summary": "Fourth argument, from mercy. God always deals with true penitents more mercifully than they deserve, as kindly as common justice permits. It is more kind, and still just, to let us pay the whole temporal penalty in purgatory with no reduction of eternal reward than to reduce that reward as compensation for remitting a temporal penalty. So God's mercy does not allow eternal reward to be diminished in exchange for remission.",
+    "claims": [
+      "God treats penitents as mercifully as justice permits.",
+      "Reducing eternal reward to remit temporal penalty would be less merciful than letting the penalty be paid."
+    ],
+    "concepts": [
+      "divine mercy",
+      "purgatory",
+      "eternal reward"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-ttqbee"
+      ]
+    }
+  },
+  "aw98wa-xg0194-shontc": {
+    "summary": "Possible response to all these arguments. Justice does not require an equal reward for a less praiseworthy act. Liability to penalty, and the obligation to be excluded from beatitude for a time, is a circumstance that makes an otherwise equally good act simply less meritorious and less praiseworthy. The response offers an analogy: the deeds of someone who still deserves to be excluded from the palace and held in prison are not as acceptable to the king as those of someone worthy to stand in his presence.",
+    "claims": [
+      "Liability to penalty is a circumstance that renders an act less praiseworthy and less meritorious.",
+      "A king does not value equally the deeds of a prisoner and of a courtier."
+    ],
+    "concepts": [
+      "reatus poenae",
+      "circumstance of the act",
+      "royal analogy",
+      "praiseworthiness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-scsvmp",
+        "aw98wa-xg0194-nveipi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-scsvmp": {
+    "summary": "Counterargument. As theologians know, at first contrition and remission of mortal sin the penitent is restored to a perfect grade of grace. Suppose the penitent's grace equals that of someone who owes no penalty. Merit is proportioned to the grace of the one meriting, so their equal good works are equally meritorious. Augustine (Enchiridion) is cited: the greater one's charity, the better one is. So is the gloss (perhaps Lombard's Collectanea) on 1 Corinthians 13: works profit more or less according to charity, not their quantity.",
+    "claims": [
+      "The penitent is restored to a full grade of grace at contrition.",
+      "Merit is proportional to the grace of the one meriting.",
+      "Equal grace and equal works yield equal merit, regardless of liability to penalty."
+    ],
+    "concepts": [
+      "proportion of merit to grace",
+      "restoration of grace",
+      "caritas",
+      "equality of merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-shontc",
+        "aw98wa-xg0194-aheagi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aheagi": {
+    "summary": "Supporting reason. Grace is called grace because whoever has it is pleasing (gratiosus) to God. Under the common law no one is more or less pleasing than another except in proportion to the grace given. So those with equal grace or charity are equally dear to God, and equal operation by equally dear persons equally pleases and merits.",
+    "claims": [
+      "Grace makes one pleasing to God in proportion to its quantity.",
+      "Equal grace and equal works entail equal merit."
+    ],
+    "concepts": [
+      "gratia gratum faciens",
+      "acceptability to God",
+      "proportionality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-scsvmp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-nveipi": {
+    "summary": "Reply to the king analogy. If a king, not offended but merely to satisfy justice for a fully forgiven offense, kept a dear friend in prison for a time, it would not follow that the prisoner's good deeds were less pleasing than a courtier's. Otherwise someone with a hundredfold grace might merit less than someone with a hundredth, merely because of liability to penalty. Since liability can be increased indefinitely, any degree of grace could be outweighed, or else greater liability would not reduce praiseworthiness, contrary to what the response requires.",
+    "claims": [
+      "Liability to penalty for a forgiven offense does not lessen the pleasingness of a friend's deeds.",
+      "If liability reduced merit, a much greater grace could yield less merit than a much smaller one."
+    ],
+    "concepts": [
+      "royal analogy refuted",
+      "reductio",
+      "grace vs. liability",
+      "proportionality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-shontc",
+        "aw98wa-xg0194-scsvmp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-epnehp": {
+    "summary": "Corollary drawn from the preceding negative and affirmative conclusions. To every meritorious satisfactory act there is owed as much reward as, or more than, to a similar and equally good act, in the same person or another, that is not also satisfaction and redemption of penalty.",
+    "claims": [
+      "A satisfactory meritorious act is owed at least as much eternal reward as an equally good non-satisfactory act."
+    ],
+    "concepts": [
+      "equal reward",
+      "corollary",
+      "satisfaction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-ceqmpa"
+      ]
+    }
+  },
+  "aw98wa-xg0194-schqvi": {
+    "summary": "Objection to the corollary. If Socrates and Plato have equal grace and perform similar acts, except that Socrates' act is satisfactory, then giving Socrates equal heavenly reward plus remission of penalty means God rewards a repentant sinner more than a non-sinner for equal merit. That seems unfitting.",
+    "claims": [
+      "Equal reward plus remission would give the penitent sinner more than the innocent for equal merit."
+    ],
+    "concepts": [
+      "Socrates and Plato",
+      "advantage from sin",
+      "fairness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-epnehp",
+        "aw98wa-xg0194-psupps"
+      ]
+    }
+  },
+  "aw98wa-xg0194-psupps": {
+    "summary": "Second objection. It would seem that Socrates' sin remains unpunished. Socrates is punished no more than Plato, and Plato is not punished at all, since he did not demerit.",
+    "claims": [
+      "If penitent and innocent fare equally, the penitent's sin goes unpunished."
+    ],
+    "concepts": [
+      "unpunished sin",
+      "divine justice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schqvi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aifaqm": {
+    "summary": "A possible reply to the objections. By virtue of the sacrament the penitent has received, and of obedience, the penitent's good act is better with respect to redeeming the penalty than the same act done spontaneously or in any other way.",
+    "claims": [
+      "Sacramental power and obedience make the penitent's act better for redeeming penalty."
+    ],
+    "concepts": [
+      "virtus sacramenti",
+      "obedience",
+      "redemption of penalty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schqvi",
+        "aw98wa-xg0194-psupps",
+        "aw98wa-xg0194-sindaa"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sindaa": {
+    "summary": "Against this reply. It abandons the case, which supposes everything equal except that one owes satisfaction and the other does not. To keep all else equal, both must act from obedience, both receive sacramental grace, and both believe themselves guilty and intend to satisfy. People often confess again after full remission, fearing that something remains or that they confessed badly, and seeking more grace. So let the innocent also obey and receive sacramental grace, and the reply says nothing.",
+    "claims": [
+      "The sacramental-obedience reply violates the ceteris paribus condition of the case.",
+      "An innocent can also confess, obey, and receive sacramental grace."
+    ],
+    "concepts": [
+      "ceteris paribus",
+      "repeated confession",
+      "sacramental grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aifaqm",
+        "aw98wa-xg0194-pvscsg"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pvscsg": {
+    "summary": "Further point. By virtue of the sacrament a person becomes better only insofar as new grace is infused or prior grace increased, or attrition becomes contrition, or a good meritorious act occurs. So his grace increases not by the sacrament alone, just as it also increases by merit.",
+    "claims": [
+      "The sacrament improves a person only by infusing or increasing grace or by turning attrition into contrition."
+    ],
+    "concepts": [
+      "sacramental causality",
+      "attrition and contrition",
+      "increase of grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sindaa",
+        "aw98wa-xg0194-eoiqpr"
+      ]
+    }
+  },
+  "aw98wa-xg0194-eoiqpr": {
+    "summary": "Conclusion of this line. Taking all these together, the penitent is better than before only in proportion to his greater grace, as Augustine showed. Take an innocent with grace equal to the penitent's from all these sources, and with equivalent obedience, for instance to a prelate's command. There is no reason his similar act should not be fully as meritorious. So the evasion fails: God would reward the sinner more and the innocent less if he gave equal heavenly reward to both and also relaxed the sinner's penalty.",
+    "claims": [
+      "One is better only in proportion to one's grace.",
+      "An innocent with equal grace and equivalent obedience merits equally.",
+      "The sacramental evasion fails to remove the objection."
+    ],
+    "concepts": [
+      "proportion to grace",
+      "obedience",
+      "evasion refuted"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pvscsg",
+        "aw98wa-xg0194-scsvmp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-psaaaa": {
+    "summary": "Further argument against the evasion. If the penitent's act is improved by these circumstances beyond what equal grace and obedience give an innocent, an absurdity follows. Someone who submits to the sacrament fearing he still owes satisfaction, when in fact all has been remitted, would receive more reward than before. Since all one's future good works can be enjoined as satisfaction, all such works would be more meritorious than an innocent's equal works. It would then be expedient to have been a sinner.",
+    "claims": [
+      "On the evasion, mistaken belief in remaining debt would increase reward.",
+      "It would then be advantageous to have sinned, which is absurd."
+    ],
+    "concepts": [
+      "reductio",
+      "erroneous conscience",
+      "advantage from sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-eoiqpr"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pussso": {
+    "summary": "Further argument. More commonly, penitents carry out their penance out of private concern for their own advantage, or rather to avoid their own harm, the pain of sense or of loss they deserve. They would not do it if they could escape the penalty otherwise, and they show much reluctance. So they are not moved purely by love of God and zeal for justice, like those who spontaneously do such works or rejoice to have them imposed. As a rule, then, those who carry out enjoined penance do not merit more than those who act spontaneously.",
+    "claims": [
+      "Penitents commonly act from self-interest to escape penalty, not from pure love of God.",
+      "So enjoined penitential works are not, as a rule, more meritorious than spontaneous ones."
+    ],
+    "concepts": [
+      "affectio commodi",
+      "motivation",
+      "involuntariness",
+      "spontaneity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-eoiqpr",
+        "aw98wa-xg0194-airpap"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pcpccp": {
+    "summary": "Further argument with a case where the evasion has no place. Someone repents of mortal sins far from any Christian community, with no confessor or sacrament. To placate God and redeem his penalty he voluntarily afflicts himself with fasts. An innocent does the same to please God and guard against sin. If the first owed no satisfaction their acts would be equally meritorious. So one must still ask whether the satisfactory act is also equally meritorious of beatitude, in which case it is doubly rewarded, or less, against the conclusions already proved.",
+    "claims": [
+      "The difficulty arises even without sacrament or obedience.",
+      "The sacramental evasion therefore cannot be the general solution."
+    ],
+    "concepts": [
+      "penitent without sacrament",
+      "voluntary satisfaction",
+      "persistence of the difficulty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aifaqm",
+        "aw98wa-xg0194-psaaaa"
+      ]
+    }
+  },
+  "aw98wa-xg0194-afrtds": {
+    "summary": "Another possible response, drawing on the solution to the third doubt of question 1. Exterior works such as fasting, praying, and almsgiving are not themselves satisfactory or meritorious. They are so only through the charity-informed will, and an enjoined work adds no merit beyond the volitions. So God does not reward Socrates and Plato unequally for equal merit. Socrates' remission is given for his interior act of obedience, willing to fulfill the injunction to redeem his penalty, which the innocent does not have.",
+    "claims": [
+      "Exterior satisfactory works add nothing to merit beyond the charity-informed volitions.",
+      "The penitent's remission corresponds to a distinct interior act of willing to satisfy, which the innocent lacks."
+    ],
+    "concepts": [
+      "interior vs. exterior act",
+      "act of obedience",
+      "locus of merit",
+      "volition to satisfy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2519",
+        "aw98wa-xg0194-schqvi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-epiams": {
+    "summary": "Continuation of that response, on the second objection. Socrates is punished more than Plato. Because of his prior fault he is now bound to an act of obedience to fulfill the injunction, and Plato is not. Being necessitated by one's own fault to something another is not bound to, or is bound to only for merit, is a great penalty.",
+    "claims": [
+      "Being obligated by one's own fault to an act of satisfaction is itself a penalty."
+    ],
+    "concepts": [
+      "obligation as penalty",
+      "punishment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-afrtds",
+        "aw98wa-xg0194-psupps"
+      ]
+    }
+  },
+  "aw98wa-xg0194-shrusa": {
+    "summary": "Against the response. It does not escape the first argument made against the earlier response. If the innocent also believes himself obligated by his fault to will to fulfill the injunction, then he is punished equally.",
+    "claims": [
+      "If both believe themselves obligated, both are equally punished on this account."
+    ],
+    "concepts": [
+      "belief and obligation",
+      "equal punishment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-epiams",
+        "aw98wa-xg0194-sindaa"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sdqsso": {
+    "summary": "Anticipated rejoinder. Being truly obligated by one's fault to will to fulfill the injunction is more penal than merely believing oneself so obligated.",
+    "claims": [
+      "Real obligation is more penal than believed obligation."
+    ],
+    "concepts": [
+      "real vs. believed obligation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-shrusa",
+        "aw98wa-xg0194-cqmcqn"
+      ]
+    }
+  },
+  "aw98wa-xg0194-cqmcqn": {
+    "summary": "Reply to the rejoinder. The truly obligated person suffers no greater pain of sense in this life, other things equal, nor in the future, since he satisfies. Nor does he suffer greater pain of loss, if both are rewarded equally in heaven. So Socrates, who sinned mortally, is in no way punished more than someone who did not sin but believes he did. Nor is he punished more than someone whose sin was remitted by other good works or prayers but who fears it was not.",
+    "claims": [
+      "Real obligation involves no greater pain of sense or loss than mistaken belief in obligation."
+    ],
+    "concepts": [
+      "poena sensus",
+      "poena damni",
+      "equal punishment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sdqsso"
+      ]
+    }
+  },
+  "aw98wa-xg0194-eprnes": {
+    "summary": "Further: the difficulty returns for acts that really are satisfactory before God and accepted as such without being enjoined. There it is equally doubtful whether they are owed equal heavenly reward as if they were not satisfactory.",
+    "claims": [
+      "The difficulty persists for acts that are satisfactory without being enjoined."
+    ],
+    "concepts": [
+      "unenjoined satisfaction",
+      "persistence of the difficulty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-afrtds",
+        "aw98wa-xg0194-pcpccp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iapsrp": {
+    "summary": "Another response, from a modern doctor who is correcting his earlier position, against which Wodeham's negative conclusion was directed. A satisfactory meritorious act always has equal merit for heavenly reward as a non-satisfactory act with the same circumstances, except those needed to make it satisfactory. It is more accepted by God for remitting penalty because of one circumstance, being done voluntarily as compensation for one's own penalty. That circumstance is owed no eternal reward but only remission.",
+    "claims": [
+      "A satisfactory act merits the same eternal reward as an equivalent non-satisfactory act.",
+      "The circumstance of being done to compensate for penalty earns remission only, not eternal reward."
+    ],
+    "concepts": [
+      "circumstance of satisfaction",
+      "acceptatio",
+      "remission vs. reward",
+      "contemporary debate"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-chrqni"
+      ]
+    }
+  },
+  "aw98wa-xg0194-chrqni": {
+    "summary": "Objection to the modern doctor. His response does not cover good works done by someone who owes satisfaction, not with the intention of satisfying, but to please God or with another charitable intention. Yet one should piously believe that such works also diminish the penalty even when this is not intended.",
+    "claims": [
+      "Good works done without intention to satisfy should piously be believed to remit penalty.",
+      "The modern doctor's account cannot explain this."
+    ],
+    "concepts": [
+      "unintended satisfaction",
+      "intention",
+      "pious belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iapsrp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iasfps": {
+    "summary": "Second objection to the modern doctor. Every circumstance that makes an act more charitable makes it meritorious of eternal reward. Willing to redeem one's own penalty by a good act makes it more charitable. Charity inclines us to this regarding our own person no less than regarding a neighbor, and it is highly charitable to will to redeem a neighbor from purgatory by prayers or Masses ('it is a holy and wholesome thought to pray for the dead', 2 Maccabees 12). So it is meritorious to will the same for oneself.",
+    "claims": [
+      "Circumstances that make an act more charitable make it more meritorious of eternal reward.",
+      "Willing to redeem one's own purgatorial penalty is a charitable circumstance, like praying for the dead.",
+      "So the satisfactory circumstance itself merits eternal reward."
+    ],
+    "concepts": [
+      "charitable circumstance",
+      "prayer for the dead",
+      "self-love in charity",
+      "purgatory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iapsrp",
+        "aw98wa-xg0194-poisrs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-poisrs": {
+    "summary": "Third objection. Whatever it would be demeritorious to omit freely is meritorious to posit freely for someone in charity. Suppose someone in charity knows that, without any reduction of reward, he could make his good act satisfactory merely by willing it, and so be spared grave pain of sense or loss, including the long deprivation of his beloved God. Omitting that circumstance would be at least venially demeritorious, since one is bound to oneself no less than to a neighbor whom one could easily free. So positing it is meritorious.",
+    "claims": [
+      "What would be culpable to omit is meritorious to posit.",
+      "Failing to make one's good work satisfactory when one easily could would be at least venially sinful.",
+      "So the satisfactory intention is meritorious."
+    ],
+    "concepts": [
+      "omission and merit",
+      "duties to self",
+      "venial sin",
+      "intention to satisfy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iasfps",
+        "aw98wa-xg0111-d1e1913"
+      ]
+    }
+  },
+  "aw98wa-xg0194-airpap": {
+    "summary": "Wodeham's own response, which he admits is difficult. In the true penitent the eternal penalty has been commuted into a temporal one, which dissolves the first arguments: they would succeed only if the penalty were eternal. The true penitent can then perform three kinds of good acts, even while intending to redeem his penalty. Some come from the pure affection of justice. Some come solely from the affection for his own licit private advantage. Some are mixed, combining both affections.",
+    "claims": [
+      "True contrition commutes eternal penalty into temporal penalty.",
+      "The early objections presuppose an eternal penalty and therefore fail.",
+      "Penitential acts can stem from the affection of justice, the affection of advantage, or both."
+    ],
+    "concepts": [
+      "affectio iustitiae",
+      "affectio commodi",
+      "commutation of penalty",
+      "typology of acts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schphd",
+        "aw98wa-xg0194-pfsqmb",
+        "aw98wa-xg0194-ldpptm"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ldpptm": {
+    "summary": "First kind: acts from the pure affection of justice, such as loving God for his own sake or others for God's sake, whether their object is oneself, God, or a neighbor. Similar and equal acts of this kind, in penitents who do and do not owe satisfaction and who have equal grace, are equally meritorious of eternal beatitude. Such acts also undoubtedly redeem part or all of the penalty owed. Someone who fasts chiefly or wholly out of love of God, wishing to shorten the painful delay of seeing him, merits mitigation of his penalty, since no better act for redeeming penalty can be conceived.",
+    "claims": [
+      "Acts of pure charity are equally meritorious of beatitude in penitent and innocent with equal grace.",
+      "Such acts also redeem part or all of the temporal penalty owed.",
+      "Desiring to shorten one's separation from God out of love for him is the best possible satisfactory act."
+    ],
+    "concepts": [
+      "pure charity",
+      "equal merit",
+      "redemption of penalty",
+      "desire for the vision of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-airpap",
+        "aw98wa-xg0194-strrsp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-strrsp": {
+    "summary": "The remaining difficulty. How does the penitent not profit from his sin, if he receives glory equal to an innocent with equally good acts and also has his penalty remitted?",
+    "claims": [],
+    "concepts": [
+      "advantage from sin",
+      "fairness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ldpptm",
+        "aw98wa-xg0194-updpav"
+      ]
+    }
+  },
+  "aw98wa-xg0194-updpav": {
+    "summary": "Wodeham's answer. An innocent who knows he owes no penalty cannot rationally will, for God's sake, to be freed from penalty. So the acts are not of the same species, since they have objects of different species. For the difficulty to arise, the innocent must believe himself a debtor and act from the same love. Then the act is worth many things. It is equally worth eternal reward to both, and it is also worth mitigation of penalty to whichever of them needs it, as the need arises. Similarly, the sun both heats and dries a cold, wet thing, but only heats an equally cold, dry one, since there is no moisture to remove.",
+    "claims": [
+      "Acts of willing to be freed from penalty differ in species from acts lacking that object.",
+      "One act can have several effects, eternal reward and remission, and produces remission only where there is penalty to remit.",
+      "The sun heats both a wet and a dry body but dries only the wet one."
+    ],
+    "concepts": [
+      "multiple effects of one act",
+      "specification by object",
+      "sun analogy",
+      "need as condition of effect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-strrsp",
+        "aw98wa-xg0194-ldpptm",
+        "aw98wa-xg0194-etasih"
+      ]
+    }
+  },
+  "aw98wa-xg0194-enqqac": {
+    "summary": "Note. Of the two effects, only eternal reward would have corresponded to good acts under nature's original institution and the state of merit had humanity not fallen. That the act also corresponds to remission of penalty is therefore a great grace.",
+    "claims": [
+      "Under the original institution only eternal reward corresponded to merit.",
+      "Remission of penalty as an effect of merit is a gratuitous addition."
+    ],
+    "concepts": [
+      "original institution",
+      "status innocentiae",
+      "gratuity of remission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-updpav"
+      ]
+    }
+  },
+  "aw98wa-xg0194-etasih": {
+    "summary": "Reply to the objection's form. The penitent does not gain from having been a sinner. Rather, he suffers a loss from it: he deserves to be deprived of the beatific enjoyment of God for a time, and to be afflicted with pain of sense unless specially helped. He gains from his good act. It wins him the good both are disposed to, and also another good that the one who already satisfied is not disposed to gain, because he has no evil to be freed from.",
+    "claims": [
+      "The penitent loses, not gains, from having sinned.",
+      "His advantage in remission derives from his good act, not from his sin."
+    ],
+    "concepts": [
+      "advantage from sin denied",
+      "poena damni",
+      "source of benefit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-updpav",
+        "aw98wa-xg0194-strrsp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-eshssp": {
+    "summary": "Illustration. Two men, one ugly in body (whether by fault or not) and one beautiful, stand naked in the cold and each merits an equal garment from a giver. The garment protects both equally against cold, and it also hides the ugly man's deformity. He gains this not from the fault that caused his ugliness but from his good deed, which pleased the giver equally. Wodeham admits the example is not as close as the preceding one.",
+    "claims": [
+      "An equal benefit may be more useful to one recipient because of a prior defect, without the defect being the source of merit."
+    ],
+    "concepts": [
+      "garment analogy",
+      "differential utility",
+      "example"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-etasih"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aeemmc": {
+    "summary": "Another example, from indulgences. The pope grants remission of a seventh part of the penalty owed, from the treasury of the Church or the sufficiency of Christ's death, for a similar good work by two people. If one owes a hundredfold more penalty, the indulgence is worth a hundredfold more to him. He gains this not from his sin but from his good work and the merit of Christ's death.",
+    "claims": [
+      "An indulgence remitting a fraction of penalty benefits more the one who owes more.",
+      "That benefit arises from the good work and Christ's merit, not from the sin."
+    ],
+    "concepts": [
+      "indulgences",
+      "treasury of the Church",
+      "merit of Christ",
+      "proportional remission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-etasih",
+        "aw98wa-xg0194-eshssp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-amvppd": {
+    "summary": "Alternative probable answer. Equal eternal reward is owed to both, as before. In addition, just as the good work avails the debtor for mitigating his penalty, it avails the other, who owes nothing, for some temporal good, such as health, temporal prosperity, or special preservation from evil. Wodeham considers the prior answer more certain. This settles the case of purely gratuitous and charitable acts.",
+    "claims": [
+      "For one owing no penalty, the corresponding effect of a good act may be a temporal benefit.",
+      "The first answer, conditional remission, is more certain."
+    ],
+    "concepts": [
+      "temporal reward",
+      "alternative solution",
+      "probable opinion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-updpav",
+        "aw98wa-xg0194-ldpptm"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sdasdl": {
+    "summary": "Second kind of acts: those done solely from the affection of advantage. Penitents often perform enjoined works out of natural, private self-love, to escape the pain of sense or not to lack beatitude for so long, not from gratuitous love of God. Augustine (De Trinitate 13.4) says all naturally want to be happy, but not all desire true beatitude for God's sake. Such affection is merely natural, good in its kind, and licit, like natural piety toward parents. Such acts, even when accompanied by charity, merit only temporal goods such as redemption of temporal penalty, since they do not proceed from charity. If eternal reward is given for them, it is by God's mere liberality, not by justice.",
+    "claims": [
+      "Acts from mere natural self-love are generically good and licit but do not proceed from charity.",
+      "Acts accompanied by charity but not proceeding from it merit only temporal goods.",
+      "Any eternal reward for such acts would be pure divine liberality, not justice."
+    ],
+    "concepts": [
+      "affectio commodi",
+      "natural self-love",
+      "ex caritate vs. cum caritate",
+      "temporal merit",
+      "divine liberality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-airpap",
+        "aw98wa-xg0194-ippuoh"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ippuoh": {
+    "summary": "Proof from Gregory's homily on the apostles. Someone truly has charity who loves his friend in God and his enemy for God's sake. Some love their neighbors from carnal and natural affection, which Scripture does not forbid, but they do not attain the sublime rewards of love, because they love bodily, not spiritually. This applies all the more to natural self-love (Eph 5:29: 'no one ever hated his own flesh'). Such acts are not, by justice, worthy of eternal reward, though they might perhaps receive it by mere grace.",
+    "claims": [
+      "Natural or carnal love, though licit, does not earn the rewards of charity.",
+      "Natural self-love likewise does not merit eternal reward by justice."
+    ],
+    "concepts": [
+      "spiritual vs. carnal love",
+      "natural love",
+      "reward of charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sdasdl"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sdesli": {
+    "summary": "Application to the comparison. As before, willing to redeem the penalty due for mortal sin does not belong to someone who knows he owes no such satisfaction. Unless both equally believe they owe penalty, the acts are not alike. If they do, the innocent would fast only out of fear of penalty or for private advantage. The act would then avail equally for both: for redeeming penalty where there is one, or otherwise for an equivalent temporal good, in the manner proposed for acts of the first kind ('that you may live long on the earth').",
+    "claims": [
+      "Acts of natural self-interest avail for remission where penalty exists and otherwise for an equivalent temporal good."
+    ],
+    "concepts": [
+      "temporal compensation",
+      "similarity of acts",
+      "fear of penalty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sdasdl",
+        "aw98wa-xg0194-amvppd",
+        "aw98wa-xg0194-updpav"
+      ]
+    }
+  },
+  "aw98wa-xg0194-dataql": {
+    "summary": "Third kind: mixed acts, partly from the affection of advantage and partly from the affection of justice. If the two persons' acts are equally gratuitous, equal eternal rewards are owed. If the penitent is moved by justice as much as the other and also by natural private affection to free himself from penalty, his act of fasting is better, other things equal. It is worthy of equal eternal reward and probably also of temporal reward. As merit it is worth as much as two distinct acts, one of justice and one of advantage, so it avails doubly for relaxing penalty. This answers all the arguments, both the principal ones and those raised along the way.",
+    "claims": [
+      "Mixed acts with equal affection of justice merit equal eternal reward.",
+      "A mixed act combining equal justice with additional advantage-motivation is better and worth as much as two acts.",
+      "This framework answers all the arguments of the article."
+    ],
+    "concepts": [
+      "mixed motivation",
+      "affectio iustitiae et commodi",
+      "double value",
+      "resolution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-airpap",
+        "aw98wa-xg0194-ldpptm",
+        "aw98wa-xg0194-sdasdl",
+        "aw98wa-xg0194-vqndpq"
+      ]
+    }
+  },
+  "aw98wa-xg0194-qaaenp": {
+    "summary": "Opening of the second article, which resolves the sixth doubt of question 1. Wodeham concedes that the vision of God is possible for us.",
+    "claims": [
+      "The vision of God is possible for a creature."
+    ],
+    "concepts": [
+      "visio beatifica",
+      "possibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ihqiev",
+        "aw98wa-xg0111-d1e1030"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ecpipq": {
+    "summary": "Reply to the first proof of the sixth doubt, that such a vision would be of infinite perfection. The inference is denied. Cognitions of a created intellect need not stand in the same proportion to one another as their objects do. This will be explained more fully in the next question.",
+    "claims": [
+      "The perfection of created cognitions is not proportional to the perfection of their objects in the way objects are to one another."
+    ],
+    "concepts": [
+      "proportionality of act and object denied",
+      "infinite object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-qaaenp",
+        "aw98wa-xg0111-d1e1030"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aspspu": {
+    "summary": "Reply to the second proof. Wodeham concedes that a cognition seeing infinitely many objects, each distinctly, would be of infinite perfection, but says only divine cognition is or could be such. He denies that a creature's vision of God would be as perfect as such a cognition, even though its object, God, equals or exceeds infinitely many objects in perfection. The creature's vision falls infinitely further short of adequate comprehension of God's immense knowability than such a cognition would fall short of its objects. So the infinity of the one does not entail infinity in the other, since other things are not equal.",
+    "claims": [
+      "A cognition distinctly grasping infinitely many objects would be infinite, but only divine cognition can be such.",
+      "A creature's vision of God falls infinitely short of comprehending God's knowability.",
+      "The object's infinity does not transfer to the creature's vision of it."
+    ],
+    "concepts": [
+      "comprehension",
+      "cognoscibility",
+      "deficiency of created vision",
+      "infinite cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ecpipq",
+        "aw98wa-xg0111-d1e1057"
+      ]
+    }
+  },
+  "aw98wa-xg0194-atpced": {
+    "summary": "Reply to the third proof. Through the vision God appears as what he is, and thus as an infinite good. But the clear vision, precisely as vision, does not make him appear as infinite or finite, great or small. Seeing God clearly does not require composing or dividing, that is, judging that God is or is not such. Just as seeing whiteness is not a composing or dividing apprehension, the vision is a simple apprehension, distinct from composition and division, as Aristotle distinguishes simple intelligence from composition and division (De anima 3).",
+    "claims": [
+      "The clear vision of God is a simple apprehension, not a judgment.",
+      "As vision it does not represent God as finite or infinite, which requires composition or division."
+    ],
+    "concepts": [
+      "simplex intelligentia",
+      "compositio et divisio",
+      "intuitive vision",
+      "judgment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aspspu",
+        "aw98wa-xg0111-d1e1092"
+      ]
+    }
+  },
+  "aw98wa-xg0194-vcenpf": {
+    "summary": "Qualification. Anyone with the clear vision of God, if not distracted or impeded, can evidently judge that God is of infinite perfection. In this sense God appears as an infinite good through his clear vision: he is judged, or can be judged, to be so by another act, or possibly by the same act. Otherwise, as the principal argument urged, something other than God could appear better and more lovable to one seeing God clearly. The will would then licitly love it more, since it is licit to love more what is rationally judged better, and God can always make something better than any finite good.",
+    "claims": [
+      "Clear vision of God makes possible an evident judgment that God is infinitely good.",
+      "If it did not, some creature could appear better than God and be licitly loved more, which is unacceptable."
+    ],
+    "concepts": [
+      "evident judgment",
+      "infinite good",
+      "rational love",
+      "order of love"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-atpced",
+        "aw98wa-xg0111-d1e1092"
+      ]
+    }
+  },
+  "aw98wa-xg0194-epafql": {
+    "summary": "Further argument. Otherwise God would not appear equally good and equally lovable to all the blessed, contrary to Lombard near the end of Book IV.",
+    "claims": [
+      "God appears equally good and lovable to all the blessed (Lombard)."
+    ],
+    "concepts": [
+      "equality of the blessed's judgment",
+      "lovability of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-vcenpf"
+      ]
+    }
+  },
+  "aw98wa-xg0194-shficv": {
+    "summary": "Possible response. Through the clear vision God might appear intuitively less than he is, but abstractively he appears as great as he is to one who sees him clearly, and as lovable and esteemable as he is. So no creature could appear better than God clearly seen, nor be valued or loved more.",
+    "claims": [
+      "God might appear intuitively less than he is but abstractively as great as he is."
+    ],
+    "concepts": [
+      "intuitive vs. abstractive cognition",
+      "appreciation",
+      "beatific vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-vcenpf",
+        "aw98wa-xg0194-scicqa"
+      ]
+    }
+  },
+  "aw98wa-xg0194-scicqa": {
+    "summary": "Against that response. The abstractive cognition by which God appears infinitely good is either the vision itself or a naturally posterior cognition. If it is the vision, it is strange that one act should know the beatific object both intuitively and abstractively, and less perfectly as intuitive, since only clear vision is beatific. If it is distinct and a simple intelligence, it cannot be common to God and other things, since a common concept does not make God appear infinite any more than other things. So it must be a proper simple abstractive concept of God. But proper abstractive cognition generally represents its object less perfectly than the corresponding intuitive cognition, so any argument that God does not appear infinite intuitively would prove the same of the abstractive.",
+    "claims": [
+      "The abstractive cognition cannot be identical with the vision without absurdity.",
+      "A common concept cannot represent God as infinite.",
+      "A proper abstractive cognition represents less perfectly than intuitive cognition, so it cannot outdo the vision."
+    ],
+    "concepts": [
+      "intuitive vs. abstractive cognition",
+      "common vs. proper concept",
+      "perfection of representation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-shficv",
+        "aw98wa-xg0194-sviaam"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sviaam": {
+    "summary": "Continuation. If the posterior cognition is a composition or judgment, it cannot be an evident judgment from the terms alone, at least not against a caviller. If clear vision made God appear finite, as the response holds, it would incline toward the opposite judgment. So the judgment that God is infinitely good would have to be reached by discursive reasoning, as now. Before that reasoning was completed, a creature could rationally and licitly be loved more than God clearly seen, which Wodeham finds unacceptable.",
+    "claims": [
+      "If vision made God appear finite, it would incline toward the contrary judgment.",
+      "A judgment of God's infinity would then require discursive reasoning.",
+      "In the meantime a creature could licitly be loved more than God, which is unacceptable."
+    ],
+    "concepts": [
+      "discursive judgment",
+      "evidence from terms",
+      "order of love",
+      "beatific vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-scicqa",
+        "aw98wa-xg0194-desids"
+      ]
+    }
+  },
+  "aw98wa-xg0194-desids": {
+    "summary": "Wodeham restates his position. The clear vision of God is not itself an evident judgment that God is infinitely good, since it is not a judgment, or at least need not be, but only a simple intelligence. Once it is present, however, one can have an evident judgment that the good appearing is infinite. The vision makes its object appear 'intense', just as seeing a stick half in water makes it appear broken, although the bodily vision itself makes no judgment about this.",
+    "claims": [
+      "Clear vision is a simple intelligence, not itself a judgment.",
+      "Given clear vision, an evident judgment of God's infinity can be formed.",
+      "A vision can make its object appear a certain way without itself judging, like the bent stick in water."
+    ],
+    "concepts": [
+      "simple intelligence",
+      "evident judgment",
+      "bent stick illusion",
+      "appearance vs. judgment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-atpced",
+        "aw98wa-xg0194-vcenpf",
+        "aw98wa-xg0194-sviaam"
+      ]
+    }
+  },
+  "aw98wa-xg0194-schbhd": {
+    "summary": "First objection to this conclusion, from the saints on divine incomprehensibility. Ambrose on Luke says no one comprehends with the mind the fullness of divinity dwelling in Christ. Gregory (Moralia 9) says not even the angelic powers comprehend the height of the deity, though they see it. Many authorities from Origen, Augustine, Boethius, Hugh, and Damascene agree.",
+    "claims": [
+      "The saints unanimously teach that God is incomprehensible even to the blessed and angels."
+    ],
+    "concepts": [
+      "incomprehensibility of God",
+      "patristic authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-desids",
+        "aw98wa-xg0194-apidce",
+        "aw98wa-xg0111-d1e1092"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iaosii": {
+    "summary": "Second objection, from the sun. The whole quantity of the sun is seen by the eye but does not appear as large as it is. So too God's whole infinity might be seen intellectually without God appearing infinite intensively to any created spirit.",
+    "claims": [
+      "An object can be wholly seen without appearing as large as it is.",
+      "So God could be wholly seen without appearing infinite."
+    ],
+    "concepts": [
+      "sun analogy",
+      "apparent magnitude",
+      "intensive infinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-desids",
+        "aw98wa-xg0194-ascsqs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ptpqnv": {
+    "summary": "Third objection. The vision of the sun can be increased or decreased so that the sun appears larger or smaller, in any proportion between the minimal visible (if there is one) and its true size. So God could make a vision in which the whole quantity of divine perfection is seen without God appearing intensively infinite, appearing greater at one time and less at another. Then he would always appear finite intuitively. Otherwise individuals of the same species, improportional to each other, would be received successively in the same subject, one showing God as finite and another as infinitely better.",
+    "claims": [
+      "Apparent magnitude in vision can be varied by God in any proportion.",
+      "So the whole of God could be seen while God appears intensively finite.",
+      "Otherwise improportional individuals of one species would succeed one another in the same subject."
+    ],
+    "concepts": [
+      "variability of apparent magnitude",
+      "species of vision",
+      "improportionality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iaosii",
+        "aw98wa-xg0194-piaeei"
+      ]
+    }
+  },
+  "aw98wa-xg0194-piriqe": {
+    "summary": "Fourth objection. Some objects exceed bodily sight, like sunlight; some fall too short; and some, like moderate light or a well-lit color, are optimally proportioned to it. Likewise some object seems optimally proportioned to the intellect, perhaps the soul itself or something finite, which appears exactly as great and of the kind it is. But God is infinitely distant from that optimal proportion, so he appears infinitely less intuitively than he is.",
+    "claims": [
+      "Each cognitive power has an optimally proportioned object, which appears exactly as it is.",
+      "The intellect's optimal object is finite, so God, infinitely beyond it, appears infinitely less than he is."
+    ],
+    "concepts": [
+      "proportionate object",
+      "excess of the sensible",
+      "proportion of power and object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ptpqnv",
+        "aw98wa-xg0194-aqcamb"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pqlafi": {
+    "summary": "Fifth objection. An extensively infinite luminous quantity, infinitely distant from the eye, would appear finite. So it is possible for an infinite object to appear finite intuitively.",
+    "claims": [
+      "An infinite object at infinite distance would appear finite, so an infinite object can appear finite."
+    ],
+    "concepts": [
+      "infinite distance",
+      "apparent finitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-piriqe",
+        "aw98wa-xg0194-aqdepi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ippiqe": {
+    "summary": "Sixth objection, from experience. A purblind person judges a color or light intuitively appearing to him to be dimmer than it is, or than a well-sighted person judges it. Every created intellect's acuity is like purblindness compared to the divine intellect, to which the deity is the supremely proportioned object. So no created intellect will judge from intuition that what only an intellectual sight of infinite acuity can comprehend is as perfect as it is.",
+    "claims": [
+      "Weak sight perceives objects as dimmer than they are.",
+      "Every created intellect is weak compared to the divine.",
+      "So no created intellect perceives God as perfect as he is."
+    ],
+    "concepts": [
+      "purblindness analogy",
+      "acuity of intellect",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pqlafi",
+        "aw98wa-xg0194-asqlip"
+      ]
+    }
+  },
+  "aw98wa-xg0194-apidce": {
+    "summary": "Reply to the first objection. It is compatible both that a created intellect with the clear vision of God evidently judges God to be infinitely good and perfect, and that God is incomprehensible to every created intellect. The saints mean that only the uncreated intellect understands God as perfectly as he is by nature intelligible. No created cognition of God is as perfect as God is knowable.",
+    "claims": [
+      "God's incomprehensibility means that no created cognition knows God as perfectly as he is knowable.",
+      "This is compatible with an evident created judgment that God is infinite."
+    ],
+    "concepts": [
+      "incomprehensibility",
+      "comprehension defined",
+      "created vs. uncreated intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schbhd",
+        "aw98wa-xg0194-tpavep"
+      ]
+    }
+  },
+  "aw98wa-xg0194-tpavep": {
+    "summary": "Further explanation, against the q.1 argument that no creature would be comprehensible on this reading. A creature cannot be known by a created intellect as perfectly as it is intelligible, since it is infinitely intelligible to God. Yet it is comprehensible by a created intellect, because it can be known as perfectly as it is a being, or by its nature intelligible. A fly can be known by God more perfectly (adverbially modifying the knower's mode), but it is not by its nature as perfectly knowable as God. Comprehending is knowing an object as perfectly as it is knowable from its own nature, not from the knower's. Since intelligibility, or truth, is a property of being as risibility is of man, nothing is more intelligible than it is a being.",
+    "claims": [
+      "A creature is comprehensible to a created intellect because it can be known as perfectly as it is a being.",
+      "Comprehension is measured by the object's intelligibility from its own nature, not by the knower's capacity.",
+      "Intelligibility (verum) is a property of being, so nothing is more intelligible than it is a being."
+    ],
+    "concepts": [
+      "comprehension",
+      "verum as passio entis",
+      "intelligibility",
+      "fly example",
+      "adverbial modification"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-apidce",
+        "aw98wa-xg0111-d1e1092",
+        "aw98wa-xg0194-cqaqse"
+      ]
+    }
+  },
+  "aw98wa-xg0194-cqaqse": {
+    "summary": "Objection. Everything other than God is finitely a being and yet infinitely intelligible. So something other than God is more intelligible than it is a being.",
+    "claims": [
+      "Creatures are finitely beings yet infinitely intelligible."
+    ],
+    "concepts": [
+      "infinite intelligibility",
+      "finite being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-tpavep",
+        "aw98wa-xg0194-dqsiee"
+      ]
+    }
+  },
+  "aw98wa-xg0194-dqsiee": {
+    "summary": "Reply. If 'infinitely' denotes the magnitude of the intellect or of the thing, the proposition is false. If it denotes the perfection of the cognition, or of its mode, it can be granted, since God knows everything infinitely. In that sense anything other than God can be known more perfectly than it is a being. This clarifies what comprehension is: knowing a thing as perfectly as it is a being, by optimal adequation and proportion, not by equality of the cognition to the thing. Since no intellect but God's knows God as perfectly as God is a being, God is comprehensible only by the divine intellect.",
+    "claims": [
+      "'Infinitely intelligible' is true only of the mode of divine cognition, not of the object.",
+      "Comprehension is knowledge adequate and proportioned to the object's being, not equal to it in reality.",
+      "God is comprehensible only by the divine intellect."
+    ],
+    "concepts": [
+      "comprehension defined",
+      "adequation",
+      "proportion vs. equality",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-cqaqse",
+        "aw98wa-xg0194-tpavep"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ascsqs": {
+    "summary": "Reply to the second objection (the sun). The comparison fails. Even if the sun were per impossibile extensively infinite, not every part would be sufficiently present to the bodily eye or to any created mental eye. But God's whole immensity is most sufficiently present by essence to the one who sees it, and nothing of it is hidden. A bodily object, by contrast, can be seen only if it is somewhat opaque, and then is not seen in every part.",
+    "claims": [
+      "God's whole immensity is fully present by essence to the one who sees him.",
+      "Bodily objects are never seen in every part, so the sun analogy fails."
+    ],
+    "concepts": [
+      "presence by essence",
+      "disanalogy",
+      "opacity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iaosii"
+      ]
+    }
+  },
+  "aw98wa-xg0194-piaeei": {
+    "summary": "Reply to the third objection, by the same reasoning. An infinite good wholly present to the mind's eye is not comparable to the sun, even if the sun were extensively infinite.",
+    "claims": [
+      "The variability of apparent solar magnitude does not apply to God, who is wholly present."
+    ],
+    "concepts": [
+      "disanalogy",
+      "divine presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ptpqnv",
+        "aw98wa-xg0194-ascsqs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqcamb": {
+    "summary": "Reply to the fourth objection. Wodeham concedes that God cannot be seen comprehensively by a created intellect, which is what the argument proves. It does not prove that God appears less good to a created intellect than to the uncreated, only that he appears less to the created. 'Less' modifies 'appears', not 'good': God appears less clearly, not as less good. The argument would better prove that God is not clearly visible to creatures than that, when seen, he appears less good.",
+    "claims": [
+      "God cannot be seen comprehensively by a created intellect.",
+      "God appears less clearly to creatures, not as a lesser good."
+    ],
+    "concepts": [
+      "comprehensive vision",
+      "scope of 'minus'",
+      "clarity vs. content"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-piriqe"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqdepi": {
+    "summary": "Reply to the fifth objection. The antecedent is a conditional containing a contradiction (an infinite body at infinite distance). It would need proof, unless one relies on the principle that anything follows from the impossible. Granting the antecedent, the consequence is denied, as in the first and second arguments.",
+    "claims": [
+      "The infinite-distance case is contradictory and proves nothing."
+    ],
+    "concepts": [
+      "impossible antecedent",
+      "ex impossibili quodlibet"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pqlafi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-asqlip": {
+    "summary": "Reply to the sixth objection, which Wodeham finds the hardest. The purblind person's misjudgment arises from the indisposition of his sight, and that cause has no place in the case of the beatific vision.",
+    "claims": [
+      "Misperception in weak sight results from indisposition, which is absent in the beatific vision."
+    ],
+    "concepts": [
+      "indisposition",
+      "beatific vision",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ippiqe"
+      ]
+    }
+  },
+  "aw98wa-xg0194-cdicap": {
+    "summary": "Objection against this article and against the solution of q.1's first doubt. If God can appear infinitely good to a created intellect, either the appearing (the vision) is God himself or it is a created vision. Wodeham says he will show elsewhere that it is a created vision. For now he argues from the Council of Vienne's decree Ad nostrum (Clementines, De haereticis). Its fifth condemned article is that the soul does not need the light of glory to elevate it to see and enjoy God. No one ever held that the soul could see God without a light of glory that is God himself. So either the decree defines that a light of glory distinct from the soul and from God is required, or it included the phrase in vain. Wodeham thinks it demonstrable that no other light is needed than the created vision or love itself. So a created vision is required.",
+    "claims": [
+      "The beatific vision is a created act, not God himself.",
+      "The Council of Vienne condemned the view that the soul needs no light of glory.",
+      "The only light of glory required is the created vision or love itself."
+    ],
+    "concepts": [
+      "lumen gloriae",
+      "Council of Vienne",
+      "created beatific act",
+      "Ad nostrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-vcenpf",
+        "aw98wa-xg0111-d1e1411",
+        "aw98wa-xg0194-evamae"
+      ]
+    }
+  },
+  "aw98wa-xg0194-evamae": {
+    "summary": "Wodeham says he intends to argue the point at length elsewhere. He considers a 'socius' who holds that God appears infinitely lovable without a created vision. The blessed see creatures in the Word, and this is a distinct intuitive cognition, the 'morning' knowledge as opposed to 'evening' knowledge of creatures in their own genus (Augustine, De Genesi ad litteram 4). As this socius proved against Lombard, it is seeing in the Word, not merely as in a light or an image. Wodeham agrees with him on this. So the Word and the creature in the Word must be known by the same act, and Wodeham concedes that a blessed soul can see both by one created act.",
+    "claims": [
+      "The blessed see creatures in the Word, not merely as in a light or image.",
+      "Morning knowledge (in the Word) differs from evening knowledge (in proprio genere).",
+      "By one created act a blessed soul can see the Word and creatures in the Word."
+    ],
+    "concepts": [
+      "cognitio matutina et vespertina",
+      "vision in the Word",
+      "socius",
+      "single act of cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-cdicap",
+        "aw98wa-xg0194-schpeb",
+        "aw98wa-xg0194-mvdasd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-schpeb": {
+    "summary": "The socius's first argument against a created act. Either the same act by which one sees the Word can see different creatures at different times, or it cannot and different acts are required. Not the first: an act that, numerically one, could distinctly know any knowable thing and God would be infinitely perfect, which no creature can have. If different acts, each of which is also a vision of the Word, then either the earlier act ceases when the later comes or both remain. It cannot cease, since no deficient, impermanent act is beatitude (Augustine, De Trinitate 13; De civitate Dei 11.12).",
+    "claims": [
+      "One created act cannot distinctly know all knowables, since it would be infinitely perfect.",
+      "If successive acts were required, earlier beatific acts would cease, but no ceasing act is beatitude."
+    ],
+    "concepts": [
+      "socius's argument",
+      "succession of beatific acts",
+      "permanence of beatitude",
+      "infinite act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-evamae",
+        "aw98wa-xg0194-epqivs",
+        "aw98wa-xg0194-apifsc"
+      ]
+    }
+  },
+  "aw98wa-xg0194-epqivs": {
+    "summary": "Continuation. Against succession, the socius cites Augustine (De Trinitate 15.16): in heaven our thoughts will not be fickle, going and returning from one to another, but we will see all our knowledge in one glance. Nor can there be two or more simultaneous visions of the Word, since beatitude would then increase and the blessed would not be uniformly blessed. Positing so many likenesses in the intellect at once would also be superfluous, when one uncreated Word suffices.",
+    "claims": [
+      "In heaven there is no alternation of thoughts (Augustine).",
+      "Multiple simultaneous beatific acts would make beatitude variable.",
+      "Multiplying created acts is superfluous when the uncreated Word suffices."
+    ],
+    "concepts": [
+      "no succession in heaven",
+      "uniformity of beatitude",
+      "parsimony",
+      "uncreated Word as cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schpeb",
+        "aw98wa-xg0194-asicnd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sshqnv": {
+    "summary": "Continuation. The blessed would likewise sometimes have more beatific cognitions and sometimes fewer, which seems unacceptable.",
+    "claims": [
+      "Variation in the number of beatific cognitions is unacceptable."
+    ],
+    "concepts": [
+      "number of beatific acts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-epqivs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-spasfp": {
+    "summary": "The socius's second and chief argument. If the vision of the Word were an act distinct from the Word, the most blessed soul could not, while keeping its beatitude at its highest, know a creature in its own genus as perfectly as the least blessed, supposing them equal in natural endowments. Suppose Christ's soul cannot have a clearer vision of God, as Lombard holds (III), and another soul equal in nature has the lowest beatitude. Either the consequence follows, or two maximally intense cognitions, each the most intense of its species of which Christ's soul is capable, would coexist in it. By parity a third, fourth, and so on without end would then coexist.",
+    "claims": [
+      "If beatific vision were a created act, Christ's soul could not know creatures as perfectly as a less blessed soul.",
+      "Otherwise maximally intense cognitions of different kinds would coexist indefinitely in one soul."
+    ],
+    "concepts": [
+      "Christ's soul",
+      "intensity of cognition",
+      "coexistence of acts",
+      "socius's argument"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schpeb",
+        "aw98wa-xg0194-asapna",
+        "aw98wa-xg0111-d1e1216"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ehisca": {
+    "summary": "Confirmation from experience. A very intense cognition of something highly delightful either notably weakens or wholly suspends any simultaneous cognition of something else.",
+    "claims": [
+      "Intense cognition impedes simultaneous cognition of other objects."
+    ],
+    "concepts": [
+      "attention",
+      "mutual impediment of acts",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-spasfp",
+        "aw98wa-xg0194-qaaaea"
+      ]
+    }
+  },
+  "aw98wa-xg0194-eichep": {
+    "summary": "Further confirmation from Augustine (De Genesi ad litteram 7.15): the powers of the soul impede one another in their acts. So much more does an intense act of one power impede another act of the same power. If Christ's soul, with the most intense beatitude it can have, also knew a creature in its own genus as perfectly as an equal soul with a weaker beatitude, its beatitude would have to be weakened.",
+    "claims": [
+      "Powers of the soul impede one another; a fortiori acts of the same power do.",
+      "So intense creaturely cognition in Christ's soul would weaken its beatitude."
+    ],
+    "concepts": [
+      "mutual impediment of powers",
+      "Augustine",
+      "Christ's beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehisca",
+        "aw98wa-xg0194-spasfp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-paosec": {
+    "summary": "Third argument of the socius. Augustine (De Genesi ad litteram 8) says God speaks to creatures either through his substance or through a subject creature. Through his substance he speaks to create and illuminate spiritual and intellectual natures able to grasp his speech as it is in the Word. Hence God speaks to angelic spirits through his own substance without a created medium, and God's substance itself is their cognition.",
+    "claims": [
+      "God speaks to angels through his own substance without a created medium (Augustine).",
+      "Hence the divine substance itself is the angels' cognition."
+    ],
+    "concepts": [
+      "divine locution",
+      "illumination of angels",
+      "unmediated cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-spasfp",
+        "aw98wa-xg0194-atrama"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aipdqa": {
+    "summary": "Fourth argument of the socius. The only apparent obstacle to his view is explaining how one blessed sees more clearly than another. That can be handled as easily as Lombard's view that the Holy Spirit is the soul's charity, while one person is still dearer to God than another.",
+    "claims": [
+      "Degrees of clarity among the blessed can be explained as Lombard explains degrees of charity with the Holy Spirit as charity."
+    ],
+    "concepts": [
+      "Lombard on charity",
+      "degrees of vision",
+      "Holy Spirit as charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-paosec",
+        "aw98wa-xg0194-aqihvc"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pdeiep": {
+    "summary": "Fifth argument of the socius. God is supremely present by 'illapse' to the blessed intellects, and he is cognition. So why could he not be cognition for such an intellect as well as a created act, which would be no more intimately present to it?",
+    "claims": [
+      "God, being present by illapse and being cognition, can serve as the blessed intellect's cognition."
+    ],
+    "concepts": [
+      "divine illapse",
+      "presence",
+      "God as cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aipdqa",
+        "aw98wa-xg0194-aqdipc"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iqnvse": {
+    "summary": "Sixth argument of the socius. Why could the Word not take the place of the created act in the blessed, just as it takes the place of the species?",
+    "claims": [
+      "If the Word can replace the species, it can replace the created act."
+    ],
+    "concepts": [
+      "species",
+      "Word as supplying the act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pdeiep",
+        "aw98wa-xg0194-asnpsp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ieaeee": {
+    "summary": "Seventh argument, from the socius's own principal arguments. If a created intellect could see things in the Word by an act distinct from the Word, it could come to know something new in the Word and progress in knowledge of creatures. Otherwise it would have infinitely many acts or one infinitely perfect act. If it could progress in knowledge of creatures, it could progress in love of God and so in beatitude: the more God shows it, the more it is bound to love him. But Augustine (Confessions 5.4) says the blessed are blessed by God alone, not by knowing other things.",
+    "claims": [
+      "A distinct created act would permit progress in knowing creatures in the Word.",
+      "Progress in knowledge would entail progress in love and beatitude.",
+      "Beatitude does not depend on knowledge of creatures (Augustine)."
+    ],
+    "concepts": [
+      "progress in beatitude",
+      "knowledge of creatures",
+      "God alone beatifies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iqnvse",
+        "aw98wa-xg0194-asdqer"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pvqdie": {
+    "summary": "Eighth argument. A beatific act would seem necessarily to know distinctly everything distinctly knowable, and so be infinitely perfect, and so be God rather than a creature. No act is beatific unless it has something other than God as object. Augustine (De Trinitate 13.7) says the blessed must be certain their beatitude is everlasting, which requires knowing something other than God. And no act requires one non-divine object more than any other, so it must have all.",
+    "claims": [
+      "Beatitude requires certainty of its own perpetuity, which requires knowing something other than God.",
+      "No reason favors one non-divine object over another, so the beatific act would know all things.",
+      "Such an act would be infinite and therefore divine."
+    ],
+    "concepts": [
+      "certainty of beatitude",
+      "infinite act",
+      "God as beatific act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ieaeee",
+        "aw98wa-xg0194-aoapab"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pacivv": {
+    "summary": "Ninth argument. Nothing other than God can be known in the Word, that is, through the vision of the Word as object. 'That I am not blessed' is something knowable, but it cannot be known in the Word. If the beatific vision persisted, knowing it would be contradictory; if the vision did not persist, nothing would be seen in the Word. Since no reason favors one object over another, nothing other than God is knowable in the Word.",
+    "claims": [
+      "Some truths, such as 'I am not blessed', cannot be known in the Word.",
+      "By parity nothing other than God is knowable in the Word."
+    ],
+    "concepts": [
+      "vision in the Word",
+      "self-referential knowledge",
+      "parity argument"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pvqdie",
+        "aw98wa-xg0194-anpneb"
+      ]
+    }
+  },
+  "aw98wa-xg0194-padspc": {
+    "summary": "Tenth argument, from Anselm (De libertate arbitrii 7): each thing is known by its own proper cognition.",
+    "claims": [
+      "Each thing is known by a proper cognition (Anselm)."
+    ],
+    "concepts": [
+      "proper cognition",
+      "Anselm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pacivv",
+        "aw98wa-xg0194-idrvhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-apifsc": {
+    "summary": "Wodeham's reply to the socius's first argument. He grants that one created act can know the Word together with some or many creatures, but not all distinctly. If someone saw only God at one time and a creature in the Word at another, this would require another act. An act always represents exactly the same objects for as long as it informs the power. So if everything can be distinctly known in the Word, there must be a succession of acts. This can be held in two ways: no vision of the Word is incorruptible under the common law of that state, or one vision of the Word alone is perpetual and the others are not. On either view, when an act ceases an equivalent one immediately succeeds, so the blessed never see God less clearly. Augustine describes the blessed person, not beatitude, and someone who never lacks an equivalent act never ceases to be blessed, as prime matter is never without form though its forms are successively corrupted.",
+    "claims": [
+      "One created act can know the Word and several creatures, but not all creatures distinctly.",
+      "An act represents the same objects for as long as it exists.",
+      "Beatific acts may succeed one another, provided an equivalent act always immediately replaces one that ceases.",
+      "Augustine's permanence condition applies to the blessed person, not to each individual act."
+    ],
+    "concepts": [
+      "succession of beatific acts",
+      "invariance of an act's objects",
+      "prime matter analogy",
+      "blessedness of the person"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-schpeb",
+        "aw98wa-xg0194-epqivs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-asicnd": {
+    "summary": "Reply to the socius's appeal to Augustine (De Trinitate 15). First, Augustine does not define or assert this but speaks doubtfully: 'perhaps (fortassis) our thoughts will not be fickle there', and then 'if this will be so'.",
+    "claims": [
+      "Augustine's statement about the absence of shifting thoughts in heaven is tentative, not assertoric."
+    ],
+    "concepts": [
+      "dubitative authority",
+      "interpretation of Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-epqivs",
+        "aw98wa-xg0194-sqncis"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sqncis": {
+    "summary": "Second, Augustine does not deny every succession of thoughts but only their going and returning. This is true of the objects of essential beatitude, the deity and the three Persons, from whose contemplation the blessed never turn away to return later. It cannot be understood of other objects, even on the socius's view that the soul sees the Word through the Word itself, as Wodeham will show.",
+    "claims": [
+      "Augustine excludes only turning away from and returning to the objects of essential beatitude.",
+      "Succession with respect to other objects is not excluded."
+    ],
+    "concepts": [
+      "essential beatitude",
+      "succession of thoughts",
+      "Trinity as beatific object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-asicnd",
+        "aw98wa-xg0194-pseaci"
+      ]
+    }
+  },
+  "aw98wa-xg0194-tdqmfe": {
+    "summary": "Third, the authority is actually against the socius. Augustine immediately adds that then 'the creature that was formable will be formed'. Wodeham holds it impossible that God should be the creature's form, so the formation must be by something other than God, by which the creature, previously only formable, is now formed when it sees.",
+    "claims": [
+      "Augustine speaks of the creature being formed in the vision.",
+      "God cannot be a creature's form, so the formation is by a created reality."
+    ],
+    "concepts": [
+      "formation of the creature",
+      "God not a form",
+      "created act of vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sqncis",
+        "aw98wa-xg0194-cdicap"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pseaci": {
+    "summary": "Second argument that the authority tells against the socius. For him the blessed intellect sees other things distinctly through the vision that is the Word, otherwise morning knowledge would be less perfect than evening knowledge, contrary to Augustine. Wodeham asks whether, through the Word supplying the act, the intellect sees all things simultaneously and distinctly. If not, it goes from one to another and returns, contrary to the authority. If so, the Word is an infinite cognition for that intellect, since knowing more things distinctly is more perfect, and every blessed intellect would know infinitely perfectly. Then no blessed could see more clearly than another, which contradicts the socius's own view.",
+    "claims": [
+      "If the Word as cognition does not show all things simultaneously, there is succession, contrary to the cited authority.",
+      "If it shows all things, every blessed knows infinitely perfectly and none sees more clearly than another, contrary to the socius's own thesis."
+    ],
+    "concepts": [
+      "dilemma",
+      "infinite cognition",
+      "degrees of vision",
+      "consistency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sqncis",
+        "aw98wa-xg0194-schpeb",
+        "aw98wa-xg0194-aipdqa"
+      ]
+    }
+  },
+  "aw98wa-xg0194-asapna": {
+    "summary": "Reply to the socius's second argument, which he weighs most. Wodeham denies the consequence. Cognition of a creature in its own genus is of a totally different species from the vision of the Word, so it in no way conflicts with it or requires it to be weakened. Similarly, milk's whiteness need not be weakened if it is also sweet, as he argued in reply to q.1's first doubt. He concedes that two maximally intense cognitions of different species, especially of specifically different objects, can coexist in the same subject, and three, four, and more. 'Maximally intense' here means that none can be naturally received more intensely without special miracle. This is no more impossible for acts than for habits of different species.",
+    "claims": [
+      "Cognitions of different species do not conflict in intensity.",
+      "Several maximally intense cognitions of different species can coexist in one subject.",
+      "Acts, like habits, of different species can be simultaneously possessed without limit."
+    ],
+    "concepts": [
+      "coexistence of acts",
+      "specific difference",
+      "milk analogy",
+      "intensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-spasfp",
+        "aw98wa-xg0111-d1e1728"
+      ]
+    }
+  },
+  "aw98wa-xg0194-qaaaea": {
+    "summary": "Reply to the argument from experience. The difficulty of attending to several things at once is in large part a penalty of sin, like ignorance, impotence, difficulty, and similar defects of this life, which will be removed in the future by God's grace. The same answers Augustine's appeal to experience.",
+    "claims": [
+      "The present difficulty of simultaneous cognition is a penalty of sin, removed in glory."
+    ],
+    "concepts": [
+      "penalty of sin",
+      "limitations of the present state",
+      "glorified state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ehisca",
+        "aw98wa-xg0194-eichep"
+      ]
+    }
+  },
+  "aw98wa-xg0194-atrama": {
+    "summary": "Reply to the third argument (Augustine on God speaking through his substance). The authority answers itself. Augustine means that, just as God creates through his substance without any active medium co-principling with it, he produces in the angel, without any co-acting medium, the illumination and cognition by which the angel knows what God wills to reveal. He also means without an intermediate object: Augustine contrasts this with God speaking through a creature, as in dreams, ecstasy, or bodily voices, where a creature is a mediating object leading to knowledge of something else. This does not exclude a created act whose immediate object is God's substance.",
+    "claims": [
+      "God's speaking 'by his substance' excludes co-acting causes and mediating objects, not a created act of cognition.",
+      "Speech through creatures means a creature serving as intermediate object."
+    ],
+    "concepts": [
+      "divine locution",
+      "medium of cognition",
+      "object vs. act",
+      "exegesis of Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-paosec",
+        "aw98wa-xg0194-psviar"
+      ]
+    }
+  },
+  "aw98wa-xg0194-psviar": {
+    "summary": "Further point on the wording. Augustine says God speaks through his substance, not that the angel hears through God's substance. That God speaks by showing himself without any medium on his side is compatible with the creature hearing through an act subjectively received in itself. Likewise, when God speaks through voices, the voices are heard immediately on the side of the object, but by a hearing really distinct from them.",
+    "claims": [
+      "Unmediated divine speech is compatible with a created act of hearing in the creature."
+    ],
+    "concepts": [
+      "act received in the subject",
+      "hearing analogy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-atrama"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqihvc": {
+    "summary": "Reply to the fourth argument (Lombard on charity as the Holy Spirit). It has already been shown that, unless the socius changes his position, the blessed soul does not see everything distinctly in the Word, and indeed nothing distinct from the Word. The same goes for fruition that is God, so he can avoid both infinite love and the problem of more and less. But Lombard spoke of habitual, not actual, love when he denied a created habit of charity, and on the act he says the opposite. Moreover, Lombard's denial of a created habit of charity is not commonly held, and a decretal posits informing grace, which we call charity, infused in baptism. So Lombard must be rejected on this point.",
+    "claims": [
+      "Lombard's identification of charity with the Holy Spirit concerns habitual, not actual, love.",
+      "Lombard's denial of a created habit of charity is commonly rejected and contrary to a decretal on baptismal grace."
+    ],
+    "concepts": [
+      "created habit of charity",
+      "Holy Spirit as charity",
+      "Lombard rejected",
+      "baptismal grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-aipdqa",
+        "aw98wa-xg0194-pseaci"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqdipc": {
+    "summary": "Reply to the fifth argument (presence by illapse). By the illapse of his essence God is intimately present to everything, including souls in purgatory and in hell, who nevertheless do not see him. So that premise proves little.",
+    "claims": [
+      "God's presence by essence does not by itself produce vision, as the case of the damned shows."
+    ],
+    "concepts": [
+      "divine omnipresence",
+      "illapse",
+      "presence vs. vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pdeiep"
+      ]
+    }
+  },
+  "aw98wa-xg0194-asnpsp": {
+    "summary": "Reply to the sixth argument (the Word as species). Wodeham posits no species in a vital power prior to the first act, only in the medium and the sense organs. Even those who do posit species deny them when the thing known is present to the soul, and nothing is more present to the soul than God. So the Word does not take the place of a species for any knowable thing. A species preceding every act would be superfluous with respect to God and with respect to the soul itself. Paul's 'we walk by faith, not by sight (species)' (2 Cor 5:7) refers to the first act, the vision, so it is not against Wodeham, who denies species.",
+    "claims": [
+      "There are no intelligible species in the vital powers prior to the first act; species exist only in the medium and sense organs.",
+      "Even species-theorists deny species for objects present to the soul, such as God.",
+      "Pauline 'species' refers to the vision itself, not to an intelligible species."
+    ],
+    "concepts": [
+      "rejection of intelligible species",
+      "presence of object",
+      "per speciem (2 Cor 5:7)",
+      "parsimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iqnvse"
+      ]
+    }
+  },
+  "aw98wa-xg0194-asdqer": {
+    "summary": "Reply to the seventh argument (progress in love and beatitude). Essential beatitude does not consist in the love that presupposes composition and division, which is what the argument concerns. Accidental beatitudes can indeed increase, decrease, cease, and resume.",
+    "claims": [
+      "Essential beatitude does not consist in love following judgments.",
+      "Accidental beatitude can vary."
+    ],
+    "concepts": [
+      "essential vs. accidental beatitude",
+      "variability of accidental joy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ieaeee"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aoapab": {
+    "summary": "Reply to the eighth argument. The assumption is denied, and in its proof the antecedent is denied. Only the deity beatifies objectively with essential beatitude, as Augustine's Confessions 5 shows. The security of perpetuity is not a part, or the best part, of this beatitude, but belongs to beatitude in the aggregate sense that includes accidental beatitude.",
+    "claims": [
+      "Only God is the object of essential beatitude.",
+      "Certainty of perpetual beatitude belongs to accidental, not essential, beatitude."
+    ],
+    "concepts": [
+      "essential beatitude",
+      "security of beatitude",
+      "accidental beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pvqdie"
+      ]
+    }
+  },
+  "aw98wa-xg0194-anpneb": {
+    "summary": "Reply to the ninth argument, in two ways. First, the vision of the Word, or of a creature in the Word, does not compose or divide but is only simple intelligence, so whether one is blessed is not visible by it. Second, and Wodeham thinks this truer, God can cause a vision that is also a judgment of being or non-being, a composite notitia. Such a person could see in the Word that he is not blessed, or does not have the beatific vision, since that vision is compatible with not always having beatitude and so with not being blessed.",
+    "claims": [
+      "Vision of the Word may be a simple intelligence without propositional content.",
+      "Alternatively, and more probably, God can cause a vision that is also a judgment.",
+      "One might see in the Word that one is not blessed, since the vision alone does not guarantee perpetual beatitude."
+    ],
+    "concepts": [
+      "simple intelligence vs. judgment",
+      "propositional vision",
+      "self-knowledge in the Word"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pacivv",
+        "aw98wa-xg0194-atpced"
+      ]
+    }
+  },
+  "aw98wa-xg0194-vbcipg": {
+    "summary": "Qualification. One cannot, by this vision of the Word, know everything knowable by it. For example, one cannot know that one does not see the Word, since then one could know something false, which cannot be granted.",
+    "claims": [
+      "One cannot know in the Word that one does not see the Word, since knowledge cannot be of falsehoods."
+    ],
+    "concepts": [
+      "self-refuting knowledge",
+      "factivity of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-anpneb"
+      ]
+    }
+  },
+  "aw98wa-xg0194-icpouv": {
+    "summary": "A second socius ('quidam alius') argues against the first socius. The first socius seems to take away from the intellectual nature its proper operation regarding God, and to make God the creature's operation. That conflicts with the fact that God does not proceed from the creature as an operation proceeds from the one whose operation it is.",
+    "claims": [
+      "If God were the creature's cognition, the creature would lack its own operation.",
+      "An operation proceeds from its operator, but God does not proceed from the creature."
+    ],
+    "concepts": [
+      "second socius",
+      "proper operation",
+      "God not a creaturely operation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-evamae",
+        "aw98wa-xg0194-apiiev"
+      ]
+    }
+  },
+  "aw98wa-xg0194-icmqnv": {
+    "summary": "The second socius's argument against both Wodeham and the first socius. If the same act sees a creature and the Word, there is no more reason for one creature than another, so the vision itself could be seen in the Word. Then the same act would be direct and reflexive, intense and remiss, knowledge and operation, knowledge and opinion, which seems wrong.",
+    "claims": [
+      "If one act sees the Word and a creature, it could see itself.",
+      "The same act would then be both direct and reflexive, intense and remiss, science and opinion."
+    ],
+    "concepts": [
+      "direct vs. reflexive act",
+      "self-cognition of an act",
+      "second socius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-icpouv",
+        "aw98wa-xg0194-psqhns",
+        "aw98wa-xg0194-apcaad"
+      ]
+    }
+  },
+  "aw98wa-xg0194-idrvhi": {
+    "summary": "Further argument. Diverse things have diverse and distinct rationes, that is, cognitions. Otherwise the same cognition could be affirmative and negative. The first socius had made the same point from Anselm: as sight is numerous in its acts, so is will.",
+    "claims": [
+      "Distinct objects require distinct cognitions.",
+      "Otherwise one cognition could be both affirmative and negative."
+    ],
+    "concepts": [
+      "distinctness of cognitions",
+      "Anselm",
+      "affirmation and negation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-padspc",
+        "aw98wa-xg0194-psanec"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pdqmmf": {
+    "summary": "The second socius's objection against Wodeham's thesis from q.1 that one can always progress beyond any grace already had. Then some grace of the way could be so great that one could live thereafter without any mortal or venial sin. A wayfarer with grace commonly available and natural powers, without special miracle, could then avoid all sin. Wodeham holds this consequent false and will prove it, but the socius holds the minor true, so he concludes that Wodeham's major is false.",
+    "claims": [
+      "If grace can grow indefinitely, some wayfarer could reach a grace allowing him to avoid all sin.",
+      "The socius holds that a wayfarer can avoid all sin; Wodeham denies it."
+    ],
+    "concepts": [
+      "growth in grace",
+      "sinlessness in via",
+      "second socius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1696",
+        "aw98wa-xg0194-qmscnc",
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-qmscnc": {
+    "summary": "The socius's proof that a wayfarer can avoid all sin. Augustine (De bono virginali, near the end): 'I do not concede with those who assert a man can live in this life without any sin, but I do not contend with them.'",
+    "claims": [
+      "Augustine does not contest the claim that one can live without sin."
+    ],
+    "concepts": [
+      "Augustine",
+      "sinlessness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pdqmmf",
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-isapii": {
+    "summary": "Further arguments of the socius. According to Anselm, man can always keep rectitude if he has it. God wills man to be without sin. If one cannot avoid all venial sins, this inability comes from one's own fault or another's. Not from another's, since that would only be original sin, which grace cleanses. If from one's own, one could have avoided that fault and so this inability, or else the inability came from yet another fault, and so on to infinity.",
+    "claims": [
+      "One with rectitude can always keep it (Anselm).",
+      "God wills humans to be without sin.",
+      "An inability to avoid venial sin cannot be traced to any fault without regress."
+    ],
+    "concepts": [
+      "rectitude",
+      "Anselm",
+      "inability to avoid sin",
+      "infinite regress"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-qmscnc",
+        "aw98wa-xg0194-asabsv",
+        "aw98wa-xg0194-atddcp",
+        "aw98wa-xg0194-aqqpaq"
+      ]
+    }
+  },
+  "aw98wa-xg0194-piipie": {
+    "summary": "Further argument. Such an inability would be a penalty for some fault. Either venial, which would be too harsh, or mortal, which is impossible, since according to the saints every mortal fault can be avoided once grace is had.",
+    "claims": [
+      "The inability to avoid sin cannot be a penalty for venial or for mortal sin."
+    ],
+    "concepts": [
+      "penalty of sin",
+      "avoidability of mortal sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-isapii",
+        "aw98wa-xg0194-aqqpaq"
+      ]
+    }
+  },
+  "aw98wa-xg0194-dqiqac": {
+    "summary": "Anticipated reply. This inability comes from original sin, which remains in the reborn as to penalty, though not as to fault.",
+    "claims": [
+      "Original sin remains in the baptized as penalty though not as guilt."
+    ],
+    "concepts": [
+      "original sin",
+      "culpa vs. poena",
+      "concupiscence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-piipie",
+        "aw98wa-xg0194-cnpuvs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-cnpuvs": {
+    "summary": "The socius's counter. No penalty justly remains once the fault is deleted. Moreover, original sin is owed only the pain of loss.",
+    "claims": [
+      "No penalty justly remains after the fault is removed.",
+      "Original sin deserves only poena damni."
+    ],
+    "concepts": [
+      "poena damni",
+      "remission of penalty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-dqiqac",
+        "aw98wa-xg0194-aqqpaq"
+      ]
+    }
+  },
+  "aw98wa-xg0194-mvdasd": {
+    "summary": "Wodeham states two conclusions contrary to those of the second socius. First, the Word and a creature can be seen by the same created act. As the first socius argued, the saints say creatures are seen by the blessed angels in the Word, not only as in a light or image (as the first socius proved). Nor are they seen by some other mode of cognition distinct from all evening knowledge, as could be argued for each particular case.",
+    "claims": [
+      "The Word and a creature can be seen by one and the same created act."
+    ],
+    "concepts": [
+      "single act of vision",
+      "vision in the Word",
+      "contra second socius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-evamae",
+        "aw98wa-xg0194-icmqnv"
+      ]
+    }
+  },
+  "aw98wa-xg0194-psqhns": {
+    "summary": "Reply to the objection that direct and reflexive acts would not be distinguished. The particular claim is true: the transcendental cognition to which the word 'ens' is subordinated in signifying is a cognition of itself as much as of anything else, and the same holds for the cognition expressed by 'no intellection'. But the universal claim, that no direct and reflexive acts are ever distinguished, does not follow.",
+    "claims": [
+      "Some acts are both direct and reflexive, such as the transcendental concept of being.",
+      "It does not follow that direct and reflexive acts are never distinct."
+    ],
+    "concepts": [
+      "transcendental concept",
+      "reflexivity",
+      "self-inclusion",
+      "mental language"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-mvdasd",
+        "aw98wa-xg0194-icmqnv"
+      ]
+    }
+  },
+  "aw98wa-xg0194-psanec": {
+    "summary": "Reply to the principle that distinct things have distinct cognitions. By Anselm's authority this commonly holds, but the same cognition can be of distinct things, even as a particular and not only as a universal cognition. By one act of scientific knowing, a single simple quality, one knows both that things are as the conclusion of a demonstration signifies and as the premises signify. Otherwise science could contingently become ignorance while remaining in its subject, against Aristotle (Metaphysics 7). So God could make a vision by which many things are seen distinctly. By one simple act the blessed soul judges that God is not a creature.",
+    "claims": [
+      "Distinct objects are commonly but not necessarily known by distinct cognitions.",
+      "One act of scientia grasps both premises and conclusion.",
+      "God can make one vision of many things distinctly."
+    ],
+    "concepts": [
+      "unity of scientific act",
+      "premises and conclusion",
+      "one act of many objects",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-idrvhi",
+        "aw98wa-xg0194-mvdasd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ievtdp": {
+    "summary": "Further argument. By the same vision every blessed sees the three distinct Persons.",
+    "claims": [
+      "The blessed see the three divine Persons distinctly by one vision."
+    ],
+    "concepts": [
+      "Trinity",
+      "single vision of many"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-psanec"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iqvuee": {
+    "summary": "Further argument. Whoever sees an extended thing sees by the same individual act its middle, or at least some part, though more distinctly, and by parity a part of that part, and so on to infinity. Otherwise someone looking at the sky would see no surface part of it, or would see infinitely many parts by infinitely many acts not composing one act.",
+    "claims": [
+      "One act of seeing an extended object sees its parts, otherwise infinitely many acts would be needed."
+    ],
+    "concepts": [
+      "vision of parts",
+      "continuum",
+      "unity of act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ievtdp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-peavlv": {
+    "summary": "Further argument. By the same act one sees color and magnitude, the proper and the common sensible. Otherwise God could make someone see the magnitude of a donkey without seeing any color or light.",
+    "claims": [
+      "Proper and common sensibles are seen by the same act."
+    ],
+    "concepts": [
+      "proper and common sensibles",
+      "unity of perceptual act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iqvuee"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iprprd": {
+    "summary": "Further argument, ad hominem against species-theorists. By the same reasoning by which one species can be of many things, the same act can be. Species-theorists hold that one species represents many. Aquinas (Summa theologiae I) holds that what lower angels know through many species higher angels know through fewer, and that one excellent likeness can be the proper ratio of diverse things.",
+    "claims": [
+      "If one species can represent many things, one act can be of many things.",
+      "Aquinas grants that higher angels know more through fewer species."
+    ],
+    "concepts": [
+      "intelligible species",
+      "angelic cognition",
+      "Aquinas",
+      "ad hominem"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-peavlv"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pereac": {
+    "summary": "Further argument. By the same love, the act of use by which a creature is loved for God's sake, both the creature and God are loved. So by parity both can be known by the same act.",
+    "claims": [
+      "One act of love (usus) bears on both creature and God, so one cognition can too."
+    ],
+    "concepts": [
+      "uti and frui",
+      "love of creature for God",
+      "parity of will and intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-iprprd",
+        "aw98wa-xg0194-spapdd"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sisaee": {
+    "summary": "Further argument. According to Aristotle, an Intelligence by the same act, its substance, understands itself and God, and so does God.",
+    "claims": [
+      "A separate intelligence knows itself and God by one act (Aristotle)."
+    ],
+    "concepts": [
+      "separate intelligences",
+      "self-knowledge",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pereac"
+      ]
+    }
+  },
+  "aw98wa-xg0194-apiiev": {
+    "summary": "Reply to the second socius's first argument against the first socius. The first socius might deny the consequence. The cognition that is God would still be the creature's operation, that is, its cognition. If God impressed all our vital acts of knowing and loving so that they were not produced by us, they would still be our operations though not made by us. Those who held intellect and will to be purely passive powers still said understanding and willing are operations of intellect and will.",
+    "claims": [
+      "An operation can belong to a subject without being produced by it.",
+      "Even on passive accounts of intellect and will, acts are the powers' operations."
+    ],
+    "concepts": [
+      "operation vs. production",
+      "passivity of intellect",
+      "defense of the first socius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-icpouv"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pipsce": {
+    "summary": "The same reasoning answers the second socius's second argument against the first socius.",
+    "claims": [],
+    "concepts": [
+      "reply by parity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-apiiev"
+      ]
+    }
+  },
+  "aw98wa-xg0194-apcaad": {
+    "summary": "Reply to the first argument against Wodeham. Some who grant that a creature can be seen in the Word by a created vision would deny this for the act itself, and so deny the consequence. One can also say, as argued above, that some direct and reflexive acts are not distinct, though others are.",
+    "claims": [
+      "One may deny that the vision can see itself in the Word.",
+      "Some acts are both direct and reflexive."
+    ],
+    "concepts": [
+      "reflexivity",
+      "vision of the act itself"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-icmqnv",
+        "aw98wa-xg0194-psqhns"
+      ]
+    }
+  },
+  "aw98wa-xg0194-spapdd": {
+    "summary": "The second part of the objection, that the same act would be intense and remiss, has no force. It is not unfitting for one act to be a remiss cognition of one object and an intense cognition of another. Similarly, one act is use with respect to a creature, by which the creature is loved less, and fruition with respect to God, by which God is loved more.",
+    "claims": [
+      "One act can be intense with respect to one object and remiss with respect to another.",
+      "One act can be use of a creature and fruition of God."
+    ],
+    "concepts": [
+      "intensity relative to object",
+      "uti and frui",
+      "one act many relations"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-icmqnv",
+        "aw98wa-xg0194-pereac"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqiaso": {
+    "summary": "The objection that the same act would be both knowledge and opinion has no force against those who hold that vision is only simple intelligence, not composition or division. Wodeham himself finds it not unfitting that God could make an act that is knowledge (scientia) with respect to one complex and opinion with respect to another.",
+    "claims": [
+      "One act could be scientia regarding one proposition and opinion regarding another."
+    ],
+    "concepts": [
+      "scientia and opinio",
+      "complexe significabile",
+      "divine power over acts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-icmqnv"
+      ]
+    }
+  },
+  "aw98wa-xg0194-axpned": {
+    "summary": "Reply to the second objection by the same reasoning. A cognition God can make could be affirmative with respect to one proposition (a is b) and negative with respect to another (c is not d).",
+    "claims": [
+      "One cognition could be affirmative of one proposition and negative of another."
+    ],
+    "concepts": [
+      "affirmation and negation",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-idrvhi",
+        "aw98wa-xg0194-aqiaso"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aapace": {
+    "summary": "On the remaining part, about diverse rationes for diverse things, it is clear from the arguments against the second socius what should be said.",
+    "claims": [],
+    "concepts": [
+      "reply by reference"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-psanec",
+        "aw98wa-xg0194-idrvhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-sccnhi": {
+    "summary": "Wodeham's second conclusion against the socius. It is not within a person's natural power, even with grace and without special miracle such as was granted to the Blessed Virgin, to pass through this life without any venial sin. He does not deny that one can be without sin at some times. He proves this from the passage of Augustine the socius cited: though Augustine refuses to contend with opponents, his own view there is that sins, however small and few, creep in even on those vigilant against sin, out of human frailty.",
+    "claims": [
+      "Without special privilege, no one with grace can pass this life without venial sin.",
+      "One may be without sin at particular times.",
+      "Augustine's own opinion in De bono virginali is against lifelong sinlessness."
+    ],
+    "concepts": [
+      "impeccability in via",
+      "venial sin",
+      "Blessed Virgin's privilege",
+      "human frailty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-pdqmmf",
+        "aw98wa-xg0194-qmscnc"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ihpdhi": {
+    "summary": "Further support from Augustine citing 1 John 1:8: 'If we say we have no sin, we deceive ourselves.' Augustine says this is said not to some but to all Christians.",
+    "claims": [
+      "All Christians, not merely some, have sin in this life."
+    ],
+    "concepts": [
+      "universality of sin",
+      "1 John 1:8"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-itdepp": {
+    "summary": "Further authority. Augustine (De libero arbitrio 3) says there are acts done from necessity that are to be disapproved, where one wills to act rightly and cannot ('the good that I will I do not'). He explicitly says the maxim that no one sins in what he cannot avoid does not apply to these. The Retractations likewise say it is not meant of sin that is also the penalty of sin.",
+    "claims": [
+      "Some sins are unavoidable yet culpable, being penalties of sin.",
+      "'No one sins in what he cannot avoid' does not apply to such sins."
+    ],
+    "concepts": [
+      "necessity and sin",
+      "penal sin",
+      "Romans 7"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi",
+        "aw98wa-xg0194-isapii"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pidhnv": {
+    "summary": "Further authority from De fide ad Petrum (attributed here to Augustine): hold most firmly that, except for baptized infants, no just or holy person lives here without sin.",
+    "claims": [
+      "No one except baptized infants lives in this life without sin."
+    ],
+    "concepts": [
+      "universality of sin",
+      "De fide ad Petrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-igmdpc": {
+    "summary": "Further authority from Gregory (Moralia 18). Some sins can be avoided by the just and some cannot. His example is sins of thought.",
+    "claims": [
+      "Some sins, such as sins of thought, cannot be avoided even by the just."
+    ],
+    "concepts": [
+      "sins of thought",
+      "unavoidable sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi",
+        "aw98wa-xg0194-dqdndp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ibsene": {
+    "summary": "Further authority from Bernard on the Song of Songs. However much you progress while in this body, you err if you think vices dead. Willing or not, the Jebusite dwells within your borders; he can be subjugated but not exterminated.",
+    "claims": [
+      "Vice can be subdued but not eradicated in this life."
+    ],
+    "concepts": [
+      "Jebusite image",
+      "persistence of vice",
+      "spiritual progress"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-pmsdhi": {
+    "summary": "Further authority from Lombard (II d.26), who reconciles Jerome and Augustine. Jerome calls it an error to say a person cannot avoid sin, while Augustine says some things are done by necessity and cannot be avoided. Lombard answers that Augustine speaks of the state of present misery, with its ignorance and difficulty descending from just condemnation, and includes venial sins. Jerome speaks only of mortal sins, which anyone illuminated by grace can avoid, or of man in the state of free choice before sin.",
+    "claims": [
+      "Mortal sins can be avoided with grace; venial sins cannot all be avoided in the present state.",
+      "Jerome and Augustine are reconciled by distinguishing mortal from venial sin and fallen from unfallen states."
+    ],
+    "concepts": [
+      "mortal vs. venial sin",
+      "reconciliation of authorities",
+      "status miseriae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-apacca": {
+    "summary": "Reply to the first argument for sinlessness (Augustine, De bono virginali). Augustine there and in many other places holds the contrary, though he does not want to contend with those who assert it.",
+    "claims": [
+      "Augustine's refusal to contend does not signify agreement."
+    ],
+    "concepts": [
+      "interpretation of Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-qmscnc",
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-asabsv": {
+    "summary": "Reply to the second (Anselm). Anselm means that grace itself is that rectitude, and it is true that one who has it can always keep it. But venial sins are fully compatible with grace.",
+    "claims": [
+      "Grace as rectitude can be preserved, but venial sins are compatible with grace."
+    ],
+    "concepts": [
+      "rectitude as grace",
+      "venial sin and grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-isapii"
+      ]
+    }
+  },
+  "aw98wa-xg0194-atddcp": {
+    "summary": "Reply to the third (God wills man to be without sin). God wills this by his simple will of sign, by which he commands or warns against sin, not by his efficacious, consequent will of good pleasure, as Lombard explains in Book I. By his will of permission and of cooperation in the substance of the act that is sin, God 'wills' man to sin: he permits it and concurs with the substance of the forbidden act, which the sinner causes badly and demeritoriously.",
+    "claims": [
+      "God's will that humans not sin is a will of sign, not of efficacious good pleasure.",
+      "God permits sin and concurs in the substance of the sinful act."
+    ],
+    "concepts": [
+      "voluntas signi",
+      "voluntas beneplaciti",
+      "permission",
+      "divine concurrence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-isapii"
+      ]
+    }
+  },
+  "aw98wa-xg0194-aqqpaq": {
+    "summary": "Reply to the fourth argument and the related counters. Original sin is truly and subjectively one's own fault, though originally another's. Anselm (De conceptu virginali 26) says infants bear not Adam's sin but their own, of which Adam's was the cause, and they are damned for their own sin, not Adam's. Grace excludes original sin as fault but not as to every penalty. The socius's claim that no penalty justly remains once the fault is deleted is generally false: penalties are imposed in penance after the fault is forgiven, and in purgatory. Nor is original sin owed only the pain of loss, as many authorities show: death and much else are penalties of it that remain. The same answers the fifth argument.",
+    "claims": [
+      "Original sin is the infant's own sin, caused by Adam's.",
+      "Grace removes the guilt of original sin but not all its penalties.",
+      "Penalty commonly remains after guilt is forgiven, as in penance and purgatory.",
+      "Original sin is owed more than the pain of loss, including death."
+    ],
+    "concepts": [
+      "original sin",
+      "culpa vs. poena",
+      "Anselm on original sin",
+      "remaining penalty",
+      "death as penalty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-isapii",
+        "aw98wa-xg0194-piipie",
+        "aw98wa-xg0194-dqiqac",
+        "aw98wa-xg0194-cnpuvs"
+      ]
+    }
+  },
+  "aw98wa-xg0194-chassm": {
+    "summary": "The socius's further argument and Wodeham's reply. A bad person can, if he wills, always remain bad and never do good, so by parity a good person can always remain good and never do evil. Wodeham replies that this would have been true had man remained in the state of innocence, but not in the fallen state. The inference fails because it is not as easy always to do good as always to do evil.",
+    "claims": [
+      "In the fallen state it is not as easy always to do good as always to do evil.",
+      "Perpetual sinlessness was possible only in the state of innocence."
+    ],
+    "concepts": [
+      "asymmetry of good and evil",
+      "state of innocence",
+      "fallen nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-sccnhi"
+      ]
+    }
+  },
+  "aw98wa-xg0194-iniiii": {
+    "summary": "Another argument and reply. Natural powers incline more to good than to evil, so sin is called contrary to nature, and therefore one can always avoid evil. Wodeham replies that nature in the first state did not incline to evil, but in the present state of misery, being infected, it does.",
+    "claims": [
+      "In its fallen condition, human nature inclines to evil."
+    ],
+    "concepts": [
+      "inclination of nature",
+      "status miseriae",
+      "sin against nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-chassm"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ihpnoe": {
+    "summary": "Another argument. One can avoid all sin in speech, so one can avoid sin in other things too. The antecedent is supported by James 3:2: 'if anyone does not offend in word, he is a perfect man.'",
+    "claims": [
+      "If one can avoid all sins of speech, one can avoid all sins."
+    ],
+    "concepts": [
+      "sins of speech",
+      "James 3:2"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-dqdndp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-dqdndp": {
+    "summary": "Reply. It is harder to avoid sins of thought than of speech. Even avoiding sins of speech is extremely difficult or impossible, at least for someone who must speak much, since in much speaking sin is not lacking.",
+    "claims": [
+      "Sins of thought are harder to avoid than sins of speech.",
+      "Even avoiding all sins of speech is practically impossible for one who speaks much."
+    ],
+    "concepts": [
+      "sins of thought",
+      "sins of speech",
+      "practical impossibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ihpnoe",
+        "aw98wa-xg0194-igmdpc"
+      ]
+    }
+  },
+  "aw98wa-xg0194-ptaqpr": {
+    "summary": "The third article is deferred. Pursuing it here would be too much, since the question is already too long because of the discussion of the socii. Wodeham states his position for now and promises to answer the contrary arguments more seriously in the next question. A created will can neither rejoice infinitely over the uncreated good nor grieve infinitely over evil.",
+    "claims": [
+      "A created will can neither rejoice infinitely in the uncreated good nor grieve infinitely over evil."
+    ],
+    "concepts": [
+      "finite joy",
+      "finite sorrow",
+      "beatitude",
+      "deferred discussion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0194-ihqiev",
+        "aw98wa-xg0111-d1e1154",
+        "aw98wa-xg0111-d1e1203"
+      ]
+    }
+  },
+  "aw98wa-xg0194-Dd1e113": {
+    "summary": "The principal arguments of question 2. The question asks whether study of Scripture imposed in the forum of penance, as satisfaction for a contrary omission, is meritorious of eternal life, and so takes up the fifth doubt left unresolved in question 1. The negative argument repeats that doubt's trilemma. Penitential study cannot be more, equally, or less meritorious than the same study by an innocent with equal charity, since each option is absurd. The sed contra appeals to church practice: enjoining good works in confession would harm the penitent if it made otherwise meritorious works non-meritorious.",
+    "claims": [
+      "Imposed satisfactory study cannot coherently be more, equally, or less meritorious than unimposed study.",
+      "The Church's practice of enjoining good works presupposes that they remain meritorious."
+    ],
+    "concepts": [
+      "satisfaction",
+      "merit",
+      "forum poenitentiae",
+      "trilemma",
+      "practice of the Church"
+    ],
+    "_metadata": {
+      "level": "section",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0194-spccsm",
+        "aw98wa-xg0194-vqndpq",
+        "aw98wa-xg0194-cnsfnm"
+      ]
+    }
+  },
+  "aw98wa-xg0194-Dd1e242": {
+    "summary": "Division of the question into three articles. The first treats the question proper, whether enjoined satisfaction is meritorious. The second resolves the sixth doubt of question 1, on the possibility of the divine vision. The third resolves the seventh doubt, on whether beatific joy must be infinite.",
+    "claims": [],
+    "concepts": [
+      "divisio quaestionis",
+      "deferred doubts"
+    ],
+    "_metadata": {
+      "level": "section",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0194-ihqiev"
+      ]
+    }
+  },
+  "aw98wa-xg0194-Dd1e254": {
+    "summary": "Article 1 asks whether satisfactory works merit eternal reward, and whether their being satisfactory diminishes that merit. Wodeham first establishes that a true penitent who carries out enjoined study from charity merits eternal life, since every charitable act of a wayfarer is meritorious. He rejects the objection that remission of penalty fully compensates the work, which rested on a supposed finite proportion between penalty and reward and on the Socrates/Plato case. After true contrition only a finite temporal penalty remains, and no finite penalty is as bad as any degree of eternal beatitude is good. He accepts that a repentant great sinner, whose mortified merits revive, may be more glorious than a baptized infant. He then holds against 'capable' opponents that no meritorious act is less meritorious for also being satisfactory. Otherwise God would punish the elect infinitely more than he rewards the reprobate, confessors would harm penitents by enjoining good works (against custom and Hostiensis), and divine mercy would be compromised. He refutes the claim that liability to penalty lessens an act's praiseworthiness (the king-and-prisoner analogy) by appeal to the principle that merit is proportional to grace. This yields the corollary that satisfactory acts merit at least as much as equivalent non-satisfactory ones. The resulting worry is that the penitent seems to profit from his sin, getting equal glory plus remission. Wodeham tests and rejects several evasions: sacramental power and obedience, the view that the interior act of willing to satisfy earns only remission, and a 'modern doctor's' corrected position that the satisfactory circumstance merits remission alone. His own solution distinguishes acts from the pure affection of justice, from the natural affection of private advantage, and mixed acts. Purely charitable acts merit equal eternal reward in penitent and innocent and also remit penalty where penalty exists, just as the sun dries only what is wet. So the penitent gains from his good act, not his sin, as indulgences and the garment example illustrate. Acts from natural self-interest merit only temporal goods by justice, eternal reward only by liberality. Mixed acts count as doubly valuable for remission.",
+    "claims": [
+      "A true penitent who carries out enjoined satisfaction from charity merits eternal life.",
+      "After true contrition the eternal penalty is commuted to a temporal one, and no finite penalty compensates for any degree of eternal reward.",
+      "A repentant sinner whose merits revive may be more glorious than a baptized infant.",
+      "No meritorious act is less meritorious of eternal reward because it is also satisfactory.",
+      "Merit is proportional to grace, so liability to penalty does not lessen an act's praiseworthiness.",
+      "A single charitable act merits eternal reward equally in penitent and innocent and additionally remits penalty where penalty exists; the penitent gains from his good act, not his sin.",
+      "Acts from mere natural self-interest merit only temporal goods by justice, while mixed acts are worth as much as two acts."
+    ],
+    "concepts": [
+      "satisfaction",
+      "merit and satisfaction",
+      "commutation of penalty",
+      "reviviscence of merits",
+      "proportion of merit to grace",
+      "affectio iustitiae",
+      "affectio commodi",
+      "multiple effects of one act",
+      "indulgences",
+      "divine mercy",
+      "purgatory",
+      "practice of confessors"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0194-aqipva",
+        "aw98wa-xg0194-tqovae",
+        "aw98wa-xg0194-tqisde",
+        "aw98wa-xg0194-ttqbee",
+        "aw98wa-xg0194-tqqfot",
+        "aw98wa-xg0194-ceqmpa",
+        "aw98wa-xg0194-schphd",
+        "aw98wa-xg0194-pfsqmb",
+        "aw98wa-xg0194-sccimp",
+        "aw98wa-xg0194-inpgbl",
+        "aw98wa-xg0194-sfceps",
+        "aw98wa-xg0194-snhbpe",
+        "aw98wa-xg0194-poainb",
+        "aw98wa-xg0194-eshpnb",
+        "aw98wa-xg0194-pnmcsp",
+        "aw98wa-xg0194-shsadp",
+        "aw98wa-xg0194-ehpppd",
+        "aw98wa-xg0194-phcrna",
+        "aw98wa-xg0194-ssqqpt",
+        "aw98wa-xg0194-pssmdp",
+        "aw98wa-xg0194-pssftp",
+        "aw98wa-xg0194-shontc",
+        "aw98wa-xg0194-scsvmp",
+        "aw98wa-xg0194-aheagi",
+        "aw98wa-xg0194-nveipi",
+        "aw98wa-xg0194-epnehp",
+        "aw98wa-xg0194-schqvi",
+        "aw98wa-xg0194-psupps",
+        "aw98wa-xg0194-aifaqm",
+        "aw98wa-xg0194-sindaa",
+        "aw98wa-xg0194-pvscsg",
+        "aw98wa-xg0194-eoiqpr",
+        "aw98wa-xg0194-psaaaa",
+        "aw98wa-xg0194-pussso",
+        "aw98wa-xg0194-pcpccp",
+        "aw98wa-xg0194-afrtds",
+        "aw98wa-xg0194-epiams",
+        "aw98wa-xg0194-shrusa",
+        "aw98wa-xg0194-sdqsso",
+        "aw98wa-xg0194-cqmcqn",
+        "aw98wa-xg0194-eprnes",
+        "aw98wa-xg0194-iapsrp",
+        "aw98wa-xg0194-chrqni",
+        "aw98wa-xg0194-iasfps",
+        "aw98wa-xg0194-poisrs",
+        "aw98wa-xg0194-airpap",
+        "aw98wa-xg0194-ldpptm",
+        "aw98wa-xg0194-strrsp",
+        "aw98wa-xg0194-updpav",
+        "aw98wa-xg0194-enqqac",
+        "aw98wa-xg0194-etasih",
+        "aw98wa-xg0194-eshssp",
+        "aw98wa-xg0194-aeemmc",
+        "aw98wa-xg0194-amvppd",
+        "aw98wa-xg0194-sdasdl",
+        "aw98wa-xg0194-ippuoh",
+        "aw98wa-xg0194-sdesli",
+        "aw98wa-xg0194-dataql"
+      ]
+    }
+  },
+  "aw98wa-xg0194-Dd1e1691": {
+    "summary": "Article 2 resolves the sixth doubt of question 1 by conceding that the vision of God is possible for creatures, and then becomes a wide-ranging debate with two contemporary socii. Against the q.1 proofs, Wodeham denies that created cognitions are proportioned to their objects as objects are to one another. A creature's vision of God falls infinitely short of comprehending God's knowability, so it is not infinite. The vision is a simple intelligence, not a judgment, but it grounds an evident judgment that God is infinitely good, much as sight makes a half-submerged stick appear bent without judging. Otherwise a creature could licitly be loved more than God. He rejects the alternative that God appears finite intuitively but infinite abstractively. He reconciles this with patristic teaching on incomprehensibility by defining comprehension: knowing a thing as perfectly as it is a being, by adequation rather than equality, which creatures admit and God does not, since truth is a property of being. He answers analogies from the sun, optimal objects, infinite distance, and purblindness. Appealing to the Council of Vienne's condemnation of denying the lumen gloriae, he argues that the beatific vision is a created act. A first socius holds that the uncreated Word itself serves as the cognition by which the blessed see God and creatures. Wodeham answers his arguments. Beatific acts can succeed one another without loss of blessedness, as prime matter persists through forms. Maximally intense acts of different species can coexist, and present limits on attention are a penalty of sin. Augustine's language of God speaking 'by his substance' excludes mediating objects, not created acts. Lombard's denial of a created habit of charity must be rejected. Presence by illapse is not vision. And there are no intelligible species. Against a second socius, Wodeham defends two conclusions. First, one created act can see the Word and creatures, being direct and reflexive, intense and remiss, or scientia and opinion relative to different objects, much as one act can be use of a creature and fruition of God. Second, against the socius's claim that grace could enable sinlessness, no wayfarer, without a special privilege like the Virgin's, can avoid all venial sin. This is shown from Augustine, De fide ad Petrum, Gregory, Bernard, and Lombard, together with an account of original sin as the infant's own and of penalties persisting after guilt.",
+    "claims": [
+      "The vision of God is possible for creatures and is a created act, not God himself.",
+      "A creature's vision of God is not infinitely perfect, because created cognitions are not proportioned to their objects as objects are to one another.",
+      "Clear vision is a simple intelligence that grounds an evident judgment of God's infinite goodness.",
+      "To comprehend is to know a thing as perfectly as it is a being; creatures are comprehensible by created intellects, God only by himself.",
+      "The Council of Vienne's lumen gloriae is best understood as the created beatific act itself.",
+      "Beatific acts may succeed one another, and maximally intense acts of different species may coexist in one soul.",
+      "There are no intelligible species prior to the first act of a vital power.",
+      "One created act can bear on the Word and on creatures, and be differently qualified relative to different objects.",
+      "No wayfarer can, without special privilege, avoid all venial sin over a lifetime; original sin is truly the infant's own and its penalties outlast its guilt."
+    ],
+    "concepts": [
+      "visio beatifica",
+      "comprehension",
+      "simple intelligence vs. judgment",
+      "intuitive vs. abstractive cognition",
+      "lumen gloriae",
+      "Council of Vienne",
+      "vision in the Word",
+      "morning and evening knowledge",
+      "succession of beatific acts",
+      "coexistence of acts",
+      "rejection of intelligible species",
+      "created habit of charity",
+      "reflexive acts",
+      "uti and frui",
+      "impeccability",
+      "venial sin",
+      "original sin",
+      "socii"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0194-qaaenp",
+        "aw98wa-xg0194-ecpipq",
+        "aw98wa-xg0194-aspspu",
+        "aw98wa-xg0194-atpced",
+        "aw98wa-xg0194-vcenpf",
+        "aw98wa-xg0194-epafql",
+        "aw98wa-xg0194-shficv",
+        "aw98wa-xg0194-scicqa",
+        "aw98wa-xg0194-sviaam",
+        "aw98wa-xg0194-desids",
+        "aw98wa-xg0194-schbhd",
+        "aw98wa-xg0194-iaosii",
+        "aw98wa-xg0194-ptpqnv",
+        "aw98wa-xg0194-piriqe",
+        "aw98wa-xg0194-pqlafi",
+        "aw98wa-xg0194-ippiqe",
+        "aw98wa-xg0194-apidce",
+        "aw98wa-xg0194-tpavep",
+        "aw98wa-xg0194-cqaqse",
+        "aw98wa-xg0194-dqsiee",
+        "aw98wa-xg0194-ascsqs",
+        "aw98wa-xg0194-piaeei",
+        "aw98wa-xg0194-aqcamb",
+        "aw98wa-xg0194-aqdepi",
+        "aw98wa-xg0194-asqlip",
+        "aw98wa-xg0194-cdicap",
+        "aw98wa-xg0194-evamae",
+        "aw98wa-xg0194-schpeb",
+        "aw98wa-xg0194-epqivs",
+        "aw98wa-xg0194-sshqnv",
+        "aw98wa-xg0194-spasfp",
+        "aw98wa-xg0194-ehisca",
+        "aw98wa-xg0194-eichep",
+        "aw98wa-xg0194-paosec",
+        "aw98wa-xg0194-aipdqa",
+        "aw98wa-xg0194-pdeiep",
+        "aw98wa-xg0194-iqnvse",
+        "aw98wa-xg0194-ieaeee",
+        "aw98wa-xg0194-pvqdie",
+        "aw98wa-xg0194-pacivv",
+        "aw98wa-xg0194-padspc",
+        "aw98wa-xg0194-apifsc",
+        "aw98wa-xg0194-asicnd",
+        "aw98wa-xg0194-sqncis",
+        "aw98wa-xg0194-tdqmfe",
+        "aw98wa-xg0194-pseaci",
+        "aw98wa-xg0194-asapna",
+        "aw98wa-xg0194-qaaaea",
+        "aw98wa-xg0194-atrama",
+        "aw98wa-xg0194-psviar",
+        "aw98wa-xg0194-aqihvc",
+        "aw98wa-xg0194-aqdipc",
+        "aw98wa-xg0194-asnpsp",
+        "aw98wa-xg0194-asdqer",
+        "aw98wa-xg0194-aoapab",
+        "aw98wa-xg0194-anpneb",
+        "aw98wa-xg0194-vbcipg",
+        "aw98wa-xg0194-icpouv",
+        "aw98wa-xg0194-icmqnv",
+        "aw98wa-xg0194-idrvhi",
+        "aw98wa-xg0194-pdqmmf",
+        "aw98wa-xg0194-qmscnc",
+        "aw98wa-xg0194-isapii",
+        "aw98wa-xg0194-piipie",
+        "aw98wa-xg0194-dqiqac",
+        "aw98wa-xg0194-cnpuvs",
+        "aw98wa-xg0194-mvdasd",
+        "aw98wa-xg0194-psqhns",
+        "aw98wa-xg0194-psanec",
+        "aw98wa-xg0194-ievtdp",
+        "aw98wa-xg0194-iqvuee",
+        "aw98wa-xg0194-peavlv",
+        "aw98wa-xg0194-iprprd",
+        "aw98wa-xg0194-pereac",
+        "aw98wa-xg0194-sisaee",
+        "aw98wa-xg0194-apiiev",
+        "aw98wa-xg0194-pipsce",
+        "aw98wa-xg0194-apcaad",
+        "aw98wa-xg0194-spapdd",
+        "aw98wa-xg0194-aqiaso",
+        "aw98wa-xg0194-axpned",
+        "aw98wa-xg0194-aapace",
+        "aw98wa-xg0194-sccnhi",
+        "aw98wa-xg0194-ihpdhi",
+        "aw98wa-xg0194-itdepp",
+        "aw98wa-xg0194-pidhnv",
+        "aw98wa-xg0194-igmdpc",
+        "aw98wa-xg0194-ibsene",
+        "aw98wa-xg0194-pmsdhi",
+        "aw98wa-xg0194-apacca",
+        "aw98wa-xg0194-asabsv",
+        "aw98wa-xg0194-atddcp",
+        "aw98wa-xg0194-aqqpaq",
+        "aw98wa-xg0194-chassm",
+        "aw98wa-xg0194-iniiii",
+        "aw98wa-xg0194-ihpnoe",
+        "aw98wa-xg0194-dqdndp"
+      ]
+    }
+  },
+  "aw98wa-xg0194-Dd1e3711": {
+    "summary": "Article 3, meant to resolve the seventh doubt of question 1 on infinite beatific joy, is deferred because the question has grown too long from engaging the socii. Wodeham states his position: a created will can neither rejoice infinitely in the uncreated good nor grieve infinitely over evil. He promises to answer the contrary arguments in the next question.",
+    "claims": [
+      "A created will can neither rejoice infinitely in God nor grieve infinitely over evil."
+    ],
+    "concepts": [
+      "finite joy",
+      "finite sorrow",
+      "beatitude",
+      "deferral"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0194-ptaqpr"
+      ]
+    }
+  },
+  "aw98wa-xg0194": {
+    "summary": "Wodeham's second prologue question completes the first by taking up the three doubts left unresolved there, and in the process ranges from penance to the theory of beatific cognition. Formally it asks whether study of Scripture enjoined in penance as satisfaction is meritorious of eternal life. Article 1 holds that it is, and that being satisfactory never diminishes an act's merit. Contrition commutes eternal penalty into a finite one that can never outweigh eternal reward, and merit is proportioned to grace rather than to liability to penalty. To meet the worry that the penitent profits from his sin, Wodeham distinguishes acts from the affection of justice, from natural advantage, and mixed acts. One charitable act yields equal eternal reward in penitent and innocent and additionally remits penalty only where there is penalty to remit. Article 2 concedes that the vision of God is possible. It is a created act and not infinitely perfect, a simple intelligence that grounds an evident judgment of God's infinite goodness, and compatible with God's incomprehensibility once comprehension is defined as knowledge adequate to a thing's being. The article then develops into a debate with two socii. Against the first, who makes the uncreated Word the blessed's cognition, Wodeham defends created beatific acts that may succeed one another and coexist with other maximally intense acts. He also rejects intelligible species and Lombard's denial of created charity. Against the second, he holds that one created act can bear on the Word and creatures, and that no wayfarer can avoid all venial sin without special privilege. Article 3, on infinite joy, is deferred to the next question with the brief thesis that a created will can neither rejoice nor grieve infinitely.",
+    "claims": [
+      "Satisfaction enjoined in penance and carried out from charity is meritorious of eternal life, and being satisfactory never lessens an act's merit.",
+      "One charitable act merits equal eternal reward in penitent and innocent and additionally remits penalty where penalty exists; the penitent gains from his good act, not his sin.",
+      "Acts from natural self-interest merit temporal goods by justice and eternal reward only by divine liberality.",
+      "The beatific vision is possible, is a created act, and is not infinitely perfect, yet it grounds an evident judgment that God is infinitely good.",
+      "God is incomprehensible because no created cognition knows him as perfectly as he is a being; creatures, by contrast, are comprehensible.",
+      "Beatific acts can succeed one another and coexist with other intense acts of different species; there are no intelligible species.",
+      "No wayfarer, without special privilege, can avoid all venial sin.",
+      "A created will can neither rejoice nor grieve infinitely."
+    ],
+    "concepts": [
+      "satisfaction",
+      "merit",
+      "penance",
+      "affectio iustitiae et commodi",
+      "commutation of penalty",
+      "visio beatifica",
+      "comprehension",
+      "lumen gloriae",
+      "vision in the Word",
+      "created vs. uncreated cognition",
+      "intelligible species",
+      "venial sin",
+      "original sin",
+      "socii",
+      "finite beatific joy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0194-Dd1e113",
+        "aw98wa-xg0194-Dd1e242",
+        "aw98wa-xg0194-Dd1e254",
+        "aw98wa-xg0194-Dd1e1691",
+        "aw98wa-xg0194-Dd1e3711"
+      ]
+    }
+  }
+}

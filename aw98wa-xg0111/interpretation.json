@@ -1,0 +1,2134 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-04T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "850252dd83dcdd5d84afcf7bb90a8123834f3ecd",
+    "generation_method": "hierarchical"
+  },
+  "aw98wa-xg0111-d1e103": {
+    "summary": "Title of the question. It asks whether the study of sacred theology is meritorious of eternal life. The phrase 'as was touched on in the collatio' links the question explicitly to the theme of Wodeham's preceding inaugural collatio (principium).",
+    "claims": [],
+    "concepts": [
+      "merit",
+      "study of theology",
+      "eternal life"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e110",
+        "aw98wa-xg0111-d1e159"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e110": {
+    "summary": "Principal argument for the negative. The per se and immediate end of theological study is either believing or knowing. If it is believing, the study is unnecessary, since many excel in faith without study (Augustine, De Trinitate 14.1). It is also not meritorious, since believing or not believing is not in our free power. If it is knowing, the study tends toward demerit rather than merit, because 'knowledge puffs up' (1 Cor 8:1).",
+    "claims": [
+      "The proximate end of theological study is either belief or knowledge.",
+      "Belief is not in our free power and so cannot ground merit.",
+      "Knowledge puffs up and so inclines toward demerit."
+    ],
+    "concepts": [
+      "finis studii",
+      "credere",
+      "scire",
+      "freedom of belief",
+      "scientia inflat",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e103",
+        "aw98wa-xg0111-d1e2987",
+        "aw98wa-xg0111-d1e3040"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e138": {
+    "summary": "Sed contra. Through theological study one reaches the wisdom and knowledge by which one reaches eternal life, so the study is meritorious of that life. The argument is supported by Ecclesiastes 6 and 7 on the advantage of the wise man and on wisdom giving life to its possessor.",
+    "claims": [
+      "Study leads to the wisdom by which eternal life is attained.",
+      "Whatever leads to eternal life in this way is meritorious of it."
+    ],
+    "concepts": [
+      "wisdom",
+      "eternal life",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e110"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e159": {
+    "summary": "Wodeham states the thesis to be held. The study of theology is meritorious for those who undertake it from charity and for the due end. He distinguishes two claims. That a particular act of study actually is merit is a doubtful matter of fact, since no one knows whether he is worthy of love or hatred (Eccl 9:1), though it may piously be hoped. That such study is meritorious, in the sense of being apt to be or produce merit, should not be doubted.",
+    "claims": [
+      "Theological study undertaken from charity and for the due end is meritorious of eternal life.",
+      "Whether a given act of study actually is merit is uncertain, since no one knows his own state of grace.",
+      "'Meritorious' can mean 'naturally apt to be or to contribute to merit', and in this sense the conclusion is certain."
+    ],
+    "concepts": [
+      "caritas",
+      "meritum vs. meritorium",
+      "certainty of grace",
+      "right intention",
+      "aptitudinal merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e103",
+        "aw98wa-xg0111-d1e179"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e179": {
+    "summary": "Wodeham announces the plan of the question. He will first persuade the reader of the categorical truth just stated, then raise doubts against it, and then respond to them.",
+    "claims": [],
+    "concepts": [
+      "method of the quaestio",
+      "persuasio",
+      "dubia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e159",
+        "aw98wa-xg0111-d1e189",
+        "aw98wa-xg0111-d1e676"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e189": {
+    "summary": "First and main argument for the thesis. Every free human operation that leads mediately or immediately to eternal life is meritorious, or apt to be, or contributes to merit. Theological study is such an operation. Experience shows that it is free, and through it humans reach a knowledge inspired by God, which is directive toward that life. Divinely inspired Scripture is useful for teaching, reproving, and correcting (2 Tim 3:16).",
+    "claims": [
+      "Every free human act leading toward eternal life is meritorious or apt to contribute to merit.",
+      "Theological study is a free act, as each person experiences in himself.",
+      "Study yields divinely inspired knowledge directive toward eternal life."
+    ],
+    "concepts": [
+      "free operation",
+      "merit",
+      "divine inspiration",
+      "utility of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e159",
+        "aw98wa-xg0111-d1e220"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e220": {
+    "summary": "Supplementary argument from Romans 15:4, 'whatever was written was written for our instruction.' Whatever makes a person ready and perfect for every good work, and helps toward attaining eternal life, also helps toward merit. Scripture, and so its study, does this.",
+    "claims": [
+      "Scripture was written for our instruction toward salvation.",
+      "What equips a person for good works helps toward eternal life and merit."
+    ],
+    "concepts": [
+      "utility of Scripture",
+      "doctrina",
+      "good works"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e189"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e231": {
+    "summary": "Authority from Jerome's prologue to Daniel, alluding to Daniel 12:3. The just will shine like stars, and the learned (intelligentes, that is, docti) like the firmament. This suggests that learning in sacred matters carries an eschatological reward.",
+    "claims": [
+      "Learning in sacred matters is rewarded with glory."
+    ],
+    "concepts": [
+      "reward of the learned",
+      "glory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e189"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e241": {
+    "summary": "Authority from 1 Corinthians 2:12-13. We have received the Spirit that is from God, so that we may know what God has given us, and we speak in the teaching of the Spirit. The gloss adds that 'without this knowledge no one is blessed', which makes knowledge of divine things a condition of beatitude.",
+    "claims": [
+      "The knowledge given by the Spirit is necessary for beatitude."
+    ],
+    "concepts": [
+      "spiritual knowledge",
+      "beatitude",
+      "doctrina spiritus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e189"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e255": {
+    "summary": "Authority from Augustine, De Trinitate 14.1, on the 'word of knowledge' (1 Cor 12:8). Augustine restricts the scientia he praises to the knowledge by which saving faith, which leads to true beatitude, is begotten, nourished, defended, and strengthened. He excludes the vain curiosity of merely human knowledge. Wodeham infers that studying and laboring for such knowledge is meritorious.",
+    "claims": [
+      "The knowledge that begets and defends saving faith is distinct from vain curiosity.",
+      "Laboring to acquire the knowledge that nourishes faith is meritorious."
+    ],
+    "concepts": [
+      "scientia vs. curiositas",
+      "saving faith",
+      "defense of faith",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e189",
+        "aw98wa-xg0111-d1e110"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e280": {
+    "summary": "Argument drawn from Henry of Ghent, Summa a.5, on whether a person ought to study in order to know. Anyone who intends to reach a goal attainable only by a path must set out on that path. The end of human life is perfect knowledge of the highest truth, which can be reached only by moving through intermediate truths. Humans acquire knowledge only through study and investigation, so one must study. This is especially true of theology.",
+    "claims": [
+      "The end of human life is perfect knowledge of the highest truth.",
+      "That end is reached only by passing through intermediate truths, which requires study.",
+      "Human beings acquire scientia only by study and investigation."
+    ],
+    "concepts": [
+      "finis vitae humanae",
+      "via ad finem",
+      "study",
+      "knowledge of the highest truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e321"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e321": {
+    "summary": "Henry's confirmation through Augustine. Without knowledge, the virtues by which one lives rightly and is steered toward the blessed life cannot be had. Henry concludes that studying with an ordered intention is meritorious of eternal life, since virtuous works cannot be directed without knowledge (1 Tim 4:16). He adds that studying what nourishes love and sweetness in God is meritorious, and that this is above all the study of Scripture. Hugh of St Victor (Didascalicon 4.1) compares Scripture to a honeycomb, dry in its simple wording but full of sweetness in its understanding.",
+    "claims": [
+      "Virtuous action requires knowledge for its direction.",
+      "Studying with an ordered intention is meritorious of eternal life.",
+      "The study of Scripture especially nourishes love and delight in God."
+    ],
+    "concepts": [
+      "direction of virtue",
+      "ordered intention",
+      "dulcedo scripturae",
+      "honeycomb image"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e280",
+        "aw98wa-xg0111-d1e380"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e380": {
+    "summary": "Supporting authority from Isidore, Sententiae 1.19. Sacred Scripture yields different understanding according to the capacity of each reader, as the manna gave a different taste to each Israelite. This underlines the inexhaustible richness that rewards study.",
+    "claims": [
+      "Scripture adapts its sense to the capacity of each interpreter."
+    ],
+    "concepts": [
+      "manna image",
+      "multiplicity of scriptural sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e321",
+        "aw98wa-xg0111-d1e401"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e401": {
+    "summary": "Authority from Jerome's letter to Paulinus. All that is read in Scripture shines in its rind, but the sweetness lies in the kernel, and whoever wants the kernel must break the nut. Wodeham adds that this 'breaking' is done by study.",
+    "claims": [
+      "The inner sweetness of Scripture is accessible only by breaking through its surface.",
+      "Study is the means of breaking through to Scripture's inner sense."
+    ],
+    "concepts": [
+      "nut and kernel image",
+      "literal and spiritual sense",
+      "study as interpretation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e321",
+        "aw98wa-xg0111-d1e380"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e424": {
+    "summary": "Confirmation from Gregory the Great. Divine speech is compared to silver because, as no metal rings more sweetly, no discourse sounds more sweetly to the mind than the divine word. The authority continues the theme of Scripture's spiritual delight.",
+    "claims": [
+      "Divine discourse is uniquely delightful to the mind."
+    ],
+    "concepts": [
+      "dulcedo scripturae",
+      "silver image"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e401"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e443": {
+    "summary": "New argument. Studying in order to receive spiritual nourishment of the soul is meritorious, and this is an effect of studying Scripture. Gregory's Moralia on Job's sons inviting their sisters to eat and drink supports this: Scripture is food in obscure places, where it must be broken by exposition and chewed, and drink in clear places, where it is swallowed as found.",
+    "claims": [
+      "Seeking spiritual nourishment of the soul is meritorious.",
+      "Scripture nourishes the soul, as food in obscure passages and as drink in clear ones."
+    ],
+    "concepts": [
+      "spiritual nourishment",
+      "food and drink image",
+      "obscurity of Scripture",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e401",
+        "aw98wa-xg0111-d1e470"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e470": {
+    "summary": "Further support from Gregory's prologue to the Moralia. Divine discourse feeds the simple on its surface and holds sublime mysteries in reserve to hold the subtlest minds in admiration. It is like a river both shallow and deep, in which a lamb may walk and an elephant swim.",
+    "claims": [
+      "Scripture accommodates both the simple and the most sublime intellects."
+    ],
+    "concepts": [
+      "lamb and elephant image",
+      "depth of Scripture",
+      "accommodation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e443"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e490": {
+    "summary": "Authority from Hugh of Fouilloy, De claustro animae. On the table of Scripture are set three dishes of lamb, ram, and cow, recalling Abel, Abraham, and Joshua. These signify simplicity of heart, strength of work, and the milk of preaching, so that simplicity is not without discretion nor discretion without the milk of doctrine.",
+    "claims": [
+      "Scripture provides for the integrated formation of simplicity, fortitude, and teaching."
+    ],
+    "concepts": [
+      "table of Scripture",
+      "allegorical exegesis",
+      "simplicity",
+      "fortitude",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e443"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e518": {
+    "summary": "Authority from Gregory, Moralia 25. God's words are like spices: the more they are ground, the more their power increases in the drink. Likewise, the more we 'grind' the divine words by exposition, the more they help us. Labor in exposition increases spiritual benefit.",
+    "claims": [
+      "The more Scripture is worked over by exposition, the more it benefits the reader."
+    ],
+    "concepts": [
+      "spice image",
+      "exposition",
+      "labor of study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e401",
+        "aw98wa-xg0111-d1e443"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e538": {
+    "summary": "Authority from (pseudo-)Chrysostom on Matthew. Whatever is sought for salvation is found in Scripture: the ignorant find what to learn, the obstinate what to fear, the laborer promises that refresh him. Wodeham concludes that such study is naturally apt to help toward merit.",
+    "claims": [
+      "Everything needed for salvation is found in Scripture.",
+      "The study of Scripture is therefore naturally apt to help toward merit."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "salvation",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e159"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e556": {
+    "summary": "Authority from Gregory's Moralia on 'the thirsty shall drink its riches.' The fool often has the fountain of understanding but does not drink, because he scorns study out of distaste or sloth and is more justly punished for neglect. The slow-witted but studious person gains greater reward the harder he labors. The passage brings out the moral weight of study: neglecting it is culpable, and effort in it is rewarded.",
+    "claims": [
+      "Neglecting study despite having the capacity for it is culpable.",
+      "Laborious study by a slower intellect earns greater reward."
+    ],
+    "concepts": [
+      "sloth",
+      "labor in study",
+      "reward proportional to effort",
+      "negligence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e159"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e581": {
+    "summary": "New argument. Study through which we come to know our defects and are moved to virtuous action is meritorious, and theological study is such. Gregory's Moralia 2 supports the minor premise: Scripture is a mirror held before the mind's eye, in which we see our inner ugliness and beauty and measure our progress. Its narratives of strong men's triumphs and falls strengthen us in the battle against vice and teach us what to imitate and what to fear.",
+    "claims": [
+      "Study that reveals one's defects and moves one to virtue is meritorious.",
+      "Scripture functions as a mirror of the soul and an exemplar for moral struggle."
+    ],
+    "concepts": [
+      "self-knowledge",
+      "mirror of Scripture",
+      "moral exempla",
+      "spiritual combat"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e159"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e619": {
+    "summary": "Further argument. Study of Scripture preserves from vices, especially carnal ones. Jerome, Letter to Rusticus: 'Love the knowledge of the Scriptures and you will not love the vices of the flesh.'",
+    "claims": [
+      "The study of Scripture is a remedy against carnal vice."
+    ],
+    "concepts": [
+      "remedy against vice",
+      "carnal vice",
+      "love of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e581"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e630": {
+    "summary": "Further argument. An activity that gladdens good angels and torments evil ones is meritorious, and theological study is such. The gloss on 1 Corinthians 11, together with Origen and Jerome, holds that angels are present when we attend to sacred readings, delighting in and aiding us, while contrary powers grow torpid and weary.",
+    "claims": [
+      "Activity that gladdens good angels and afflicts demons is meritorious.",
+      "Angels assist and rejoice when Scripture is read and spoken; demons are weakened."
+    ],
+    "concepts": [
+      "angelic presence",
+      "spiritual warfare",
+      "lectio divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e658"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e658": {
+    "summary": "Final authority, from Origen on Numbers. Demons are tormented most of all when they see someone devoting himself to the word of God and studiously searching out the mysteries of Scripture, even more than when someone gives up everything to follow Christ. With this Wodeham declares the principal conclusion established.",
+    "claims": [
+      "Devoted study of Scripture torments demons more than other forms of renunciation.",
+      "The principal conclusion, that theological study is meritorious, is established."
+    ],
+    "concepts": [
+      "demonic torment",
+      "study of Scripture",
+      "renunciation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e630",
+        "aw98wa-xg0111-d1e159"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e676": {
+    "summary": "First doubt, opening the second part of the question. If one act of study from charity is meritorious, every such act would be. But then someone could repeat such acts until he had merited as great a reward as his soul, being finite, can receive. Further acts from charity would then correspond to no merit, since he would be rewarded no more for them. So not every such act is meritorious, and by parity none is.",
+    "claims": [
+      "If one charitable act of study is meritorious, all such acts are.",
+      "The soul's capacity for reward is finite, so a maximal reward could be reached.",
+      "After that maximum, further acts would earn nothing, so not all such acts are meritorious."
+    ],
+    "concepts": [
+      "finite capacity of the soul",
+      "maximum reward",
+      "accumulation of merit",
+      "praemium essentiale"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e179",
+        "aw98wa-xg0111-d1e1216"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e708": {
+    "summary": "Second doubt. If study is meritorious, someone could merit unwillingly, which contradicts Augustine (Confessions 1.12) that no one does good unwillingly. The case: someone studying Scripture might not want to merit by it, or might want to merit for saying Mass instead, yet not wish to interrupt his study. Not wanting to merit, he would merit against his will.",
+    "claims": [
+      "If study is meritorious, a person could merit against his will.",
+      "No one does good unwillingly (Augustine)."
+    ],
+    "concepts": [
+      "involuntary merit",
+      "invitus",
+      "intention and merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1877",
+        "aw98wa-xg0111-d1e1913"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e743": {
+    "summary": "Third doubt. The act of studying Scripture adds nothing to the merit of someone who has and acts from charity, so it is not meritorious. The proof: the whole quantity of merit consists in good volitions freely elicited according to right reason. Given those volitions, the subsequent willed acts follow necessarily when possible (Aristotle, Metaphysics 9: a rational power acts necessarily when unimpeded). So the act of study follows necessarily once a conforming volition is had.",
+    "claims": [
+      "The whole quantity of merit consists in good volitions elicited in accordance with right reason.",
+      "Given an efficacious volition and the possibility to act, the executed act follows necessarily.",
+      "Therefore the act of study adds nothing to merit beyond the volitions that produce it."
+    ],
+    "concepts": [
+      "locus of merit",
+      "volition vs. execution",
+      "necessity of execution",
+      "potentia rationalis",
+      "right reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e772",
+        "aw98wa-xg0111-d1e2285"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e772": {
+    "summary": "Confirmation of the third doubt. Study, like exterior works such as going to church or giving alms, can be done well or badly. Exterior works add no merit beyond the interior volitions that produce them by natural necessity. So neither does the act of study add merit beyond the volitions that necessarily give rise to it.",
+    "claims": [
+      "Exterior works add no merit beyond the interior volitions that cause them.",
+      "The act of studying is relevantly like an exterior work."
+    ],
+    "concepts": [
+      "exterior acts",
+      "interior acts",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e743",
+        "aw98wa-xg0111-d1e790"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e790": {
+    "summary": "Reply proposed against the confirmation. The cases are dissimilar. Good exterior works are not ordered per se to producing interior meritorious acts, whereas acts of study are. Study is ordered so that by investigation one finds out what ought to be done or chosen, and a good, meritorious choice conforming to that dictate follows.",
+    "claims": [
+      "Study, unlike exterior works, is per se ordered to producing good interior choices.",
+      "By study one discovers what to choose, and meritorious choice follows that dictate."
+    ],
+    "concepts": [
+      "ordering of study to choice",
+      "dictamen",
+      "electio",
+      "disanalogy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e772",
+        "aw98wa-xg0111-d1e810"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e810": {
+    "summary": "Rejoinder to that reply. Like causes produce like effects, and the whole reason exterior works add no distinct merit is that they are not in the agent's free power once the interior volitions stand. The same holds for study. Someone with an efficacious will to do what ought to be done, who finds by study that a particular act is required, cannot fail to will it. This follows Aristotle's practical syllogism (Ethics 7) and the Commentator on Ethics 6, where affirmation and negation in the mind correspond to pursuit and flight in the appetite. So the volition dictated by study is no more free, and study no more meritorious, than an exterior work.",
+    "claims": [
+      "Exterior works add no distinct merit because they follow necessarily from interior volitions.",
+      "Given an efficacious will to act rightly and a dictate found by study, the conforming volition follows necessarily.",
+      "Hence study adds no more merit than an exterior work."
+    ],
+    "concepts": [
+      "practical syllogism",
+      "necessitation of the will",
+      "efficacious volition",
+      "freedom and merit",
+      "intellect and appetite"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e790",
+        "aw98wa-xg0111-d1e743",
+        "aw98wa-xg0111-d1e2549"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e875": {
+    "summary": "Fourth doubt. If studying Scripture is meritorious, it can fall under precept, as it does among religious who are ordered to study. Then someone who knowingly omitted the will to study during the commanded time would commit a fault. But the magnitude of a culpable omission is measured only by the good omitted, as blindness is as bad as sight is good. So the omission would be as demeritorious as the act omitted would be meritorious, and this is false.",
+    "claims": [
+      "If study is meritorious, it can be commanded, and omitting it would be culpable.",
+      "The gravity of an omission is measured by the quantity of the good omitted.",
+      "So a culpable omission would be exactly as bad as the omitted good would be meritorious, which is false."
+    ],
+    "concepts": [
+      "sin of omission",
+      "precept",
+      "magnitude of fault",
+      "privation",
+      "religious obedience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e926",
+        "aw98wa-xg0111-d1e2683"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e926": {
+    "summary": "Continuation of the fourth doubt. Anselm (Cur Deus homo 2.14) is cited: every good is as good as its corruption is bad. The argument then rejects the consequent. Nilling to study, the contrary act, is worse than merely omitting the will to study, yet nilling to study is not as bad as willing to study is meritorious. This is shown from the parallel that hating God when bound to love him is not a graver demerit than loving God is a merit. Otherwise no one could do as much good as he could do evil. Mere omission of love is less bad than hatred.",
+    "claims": [
+      "Every good is as good as its corruption is bad (Anselm).",
+      "A contrary act (nolle studere) is worse than a mere omission.",
+      "Hating God is not more demeritorious than loving God is meritorious."
+    ],
+    "concepts": [
+      "Anselmian principle of corruption",
+      "contrary act vs. omission",
+      "odium Dei",
+      "symmetry of merit and demerit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e875",
+        "aw98wa-xg0111-d1e2889",
+        "aw98wa-xg0111-d1e2944"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e960": {
+    "summary": "Fifth doubt, which anticipates the topic of the next question. If the conclusion is true, study imposed in the forum of penance as satisfaction for a contrary culpable omission would still be meritorious. That act would then be more, equally, or less meritorious than the same act by a non-sinner. More is absurd, since the sinner would profit from his sins. Equally is absurd, since the sinner would gain the same glory plus remission of penalty, contrary to Anselm (Cur Deus homo 1.12). Less is absurd, since then it would never be expedient to make satisfaction in this life: any eternal loss of glory outweighs a temporal purgatorial penalty.",
+    "claims": [
+      "Study imposed as penitential satisfaction would, if meritorious, be more, equally, or less meritorious than unimposed study.",
+      "Each option yields an absurdity about divine justice or the expedience of satisfaction.",
+      "It would be irrational to purchase remission of temporal penalty at the cost of eternal glory."
+    ],
+    "concepts": [
+      "satisfaction",
+      "forum poenitentiae",
+      "merit and satisfaction",
+      "purgatory",
+      "divine justice",
+      "temporal vs. eternal penalty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2981"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1030": {
+    "summary": "Sixth doubt. 'This is eternal life, that they know you, the only true God' (John 17:3), so study would be meritorious of the divine vision. But divine vision seems impossible for a creature. Other things being equal, a more perfect object yields a more perfect vision, so a vision of an infinitely perfect object would itself be infinitely perfect, which is impossible for a creature.",
+    "claims": [
+      "Eternal life consists in knowing God.",
+      "The perfection of a vision is proportional to the perfection of its object.",
+      "A vision of God would therefore be infinitely perfect, which no creature can have."
+    ],
+    "concepts": [
+      "visio beatifica",
+      "infinite perfection",
+      "proportionality of act and object",
+      "creaturely finitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1057",
+        "aw98wa-xg0111-d1e2981"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1057": {
+    "summary": "Second proof that the vision of God is impossible for a creature. A cognition by which infinitely many things were each distinctly seen would be infinitely perfect, since it would be equivalent to infinitely many proper cognitions. God is an infinite object equivalent to or exceeding infinitely many such objects. So a distinct vision of God would be of infinite perfection, which is repugnant to a creature.",
+    "claims": [
+      "A cognition distinctly grasping infinitely many objects would be infinitely perfect.",
+      "God as object is equivalent to or exceeds infinitely many objects.",
+      "A distinct creaturely vision of God is therefore impossible."
+    ],
+    "concepts": [
+      "infinite object",
+      "distinct cognition",
+      "equivalence of cognitions",
+      "visio Dei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1030"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1092": {
+    "summary": "Third proof. In a clear vision God would appear either as a finite or as an infinite good. If finite, something other than God could appear better and more lovable than God clearly seen. If infinite, the saints' dictum that God is incomprehensible to every creature fails. The incomprehensibility could be read in three ways: (1) God cannot be known by a creature as clearly as he is knowable, but by parity no creature would then be comprehensible; (2) something of God remains hidden, but God's simplicity excludes partial knowing (Aristotle and Averroes, Metaphysics 9); (3) a creature can appear as great as it is but God cannot, which is the point to be proved.",
+    "claims": [
+      "A clearly seen God would appear as either a finite or an infinite good.",
+      "If finite, a creature could appear more lovable than God.",
+      "If infinite, the saints' doctrine of God's incomprehensibility would be false.",
+      "Divine simplicity excludes God's being partly known and partly hidden."
+    ],
+    "concepts": [
+      "incomprehensibility of God",
+      "divine simplicity",
+      "clear vision",
+      "infinite good",
+      "comprehension vs. apprehension"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1030",
+        "aw98wa-xg0111-d1e1147"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1147": {
+    "summary": "Closing step of the third proof. No second sense of the saints' claim about divine incomprehensibility can be assigned that does not reduce to the three just considered. So the trilemma stands.",
+    "claims": [
+      "The three readings of divine incomprehensibility are exhaustive."
+    ],
+    "concepts": [
+      "incomprehensibility of God",
+      "exhaustive division"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1092"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1154": {
+    "summary": "Seventh doubt (numbered '4' in the transcription). If study merits eternal life, and beatific fruition of God is that life or its better part, then such fruition could be the reward of study. But fruition would bring infinite joy, which is impossible for a creature. The proof runs by parity with sorrow. One ought to grieve over eternal punishment, if inflicted, infinitely, since incomparably more than over any finite-duration penalty. Equally, one should rejoice over the clear vision and enjoyment of God infinitely, and the blessed do as they ought.",
+    "claims": [
+      "Beatific fruition is the reward of merit.",
+      "Rational sorrow over eternal punishment would be infinite.",
+      "By parity, rational joy in the fruition of God would be infinite, which is impossible for a creature."
+    ],
+    "concepts": [
+      "fruitio Dei",
+      "infinite joy",
+      "eternal punishment",
+      "proportion of affect to object",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1203",
+        "aw98wa-xg0111-d1e2981"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1203": {
+    "summary": "Reformulation of the preceding doubt. God clearly seen and beatifically loved delights as much as any penalty can rationally sadden. Eternal punishment, known or believed to be due, would rationally sadden infinitely. So beatific delight would be infinite.",
+    "claims": [
+      "Beatific delight is at least as great as the rational sadness any penalty can cause.",
+      "Sorrow over eternal punishment is rationally infinite."
+    ],
+    "concepts": [
+      "infinite joy",
+      "infinite sorrow",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1154"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1216": {
+    "summary": "Initial (prima facie) reply to the first doubt. There seems to be a maximum essential reward receivable in the soul, as there is a maximum charity of the wayfarer. This draws on Augustine (Enchiridion: charity grows until it can grow no more) and Lombard (Sentences III d.13: Christ received such fullness of grace that God could not confer more). Since grace and reward correspond, when a soul reached the highest grade it would merit no new reward. By further good acts it would merit the same reward many times over. Lombard (III d.18) and Gregory say the same of Christ: he merited as much at conception as through his passion, increasing in the number of merits but not in their power.",
+    "claims": [
+      "There is a maximal grade of charity and of essential reward receivable by a soul.",
+      "Once that maximum is reached, further good acts merit no new reward but merit the same reward again.",
+      "Christ merited as much from conception as by his passion; his merits increased in number, not in force."
+    ],
+    "concepts": [
+      "maximum charity",
+      "praemium essentiale",
+      "merit of Christ",
+      "fullness of grace",
+      "multiplicatio meriti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e676",
+        "aw98wa-xg0111-d1e1339",
+        "aw98wa-xg0111-d1e1782"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1339": {
+    "summary": "Objection to the initial reply. It would make a creature able to merit more, under God's ordained law, than God could reward by his absolute power. The same would hold for demerit and punishment, since God punishes below what is deserved. Take the worst devil, already at the maximum possible punishment. If he sinned further, those sins would remain wholly unpunished and so unordered, which should not be granted.",
+    "claims": [
+      "On the initial reply, a creature could merit or demerit more than God could reward or punish.",
+      "Sins beyond a maximal punishment would remain unpunished and unordered, which is unacceptable."
+    ],
+    "concepts": [
+      "potentia absoluta",
+      "potentia ordinata",
+      "proportional retribution",
+      "punishment of demons",
+      "limits of reward"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1216",
+        "aw98wa-xg0111-d1e1389"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1389": {
+    "summary": "Second objection to the initial reply. The greater the charity from which a wayfarer freely wills a good, the more acceptable and worthy of reward the act. So someone at the supposed maximal grade of charity would perform maximally good and maximally meritorious acts. These would be in vain if nothing more could be given in return.",
+    "claims": [
+      "The more charity an act proceeds from, the more meritorious it is.",
+      "Acts from maximal charity would be maximally meritorious, which is pointless if they cannot be further rewarded."
+    ],
+    "concepts": [
+      "charity and merit",
+      "proportion of merit to charity",
+      "frustra"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1339"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1411": {
+    "summary": "Further objection from canon law. The Clementine decree Ad nostrum (on heretics) condemns the Beghards' thesis that a person in this life can reach a perfection of grace beyond which he cannot progress. Augustine, cited in the Decretum (De poenitentia d.2), says charity cannot be most perfect in this life. Wodeham then reports and begins to reject another doctor's answer. On that answer, under the ordained law there is a maximal human lifespan, so even one meriting continually would not reach the charity of the homeland.",
+    "claims": [
+      "The Church condemned the Beghard thesis that a wayfarer can reach a perfection beyond further progress.",
+      "Most perfect charity cannot be had in this life.",
+      "Appealing to a maximal lifespan under the ordained law does not solve the difficulty."
+    ],
+    "concepts": [
+      "Beghards",
+      "Ad nostrum",
+      "perfection in via",
+      "caritas viae vs. patriae",
+      "ordained law and lifespan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1216",
+        "aw98wa-xg0111-d1e1477"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1477": {
+    "summary": "Continued refutation of the lifespan answer. Its author grants that God could preserve someone in the state of merit long enough to equal the charity of the blessed. By parity, God could preserve someone until he reached any finite degree of charity receivable in the soul, even that of Peter or Christ's soul if finite. So the difficulty returns: a creature could merit more than God could reward. The answer also fails because humans could have never died (as before the Fall), and because of Enoch and Elijah, who are still alive and possibly still in the state of merit.",
+    "claims": [
+      "God could preserve a wayfarer in meritorious life until reaching any finite degree of charity.",
+      "So the lifespan solution does not avoid the problem that a creature could merit more than God could reward.",
+      "The cases of the unfallen state and of Enoch and Elijah undermine an appeal to death as limit."
+    ],
+    "concepts": [
+      "Enoch and Elijah",
+      "state of innocence",
+      "potentia absoluta",
+      "status merendi",
+      "degrees of charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1411",
+        "aw98wa-xg0111-d1e1551"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1551": {
+    "summary": "Wodeham begins his own solution. The soul's capacity is finite, since it is nothing but the soul's substance. For any form receivable in the soul, the soul can be filled with that form in intensity, much as a bodily vessel is filled extensively with water. Without a special miracle, no more of that species could be received.",
+    "claims": [
+      "The soul's capacity is identical with its substance and is finite.",
+      "The soul can be filled intensively with a form of a given species, so that no more of it can be naturally received."
+    ],
+    "concepts": [
+      "capacitas animae",
+      "intension of forms",
+      "vessel analogy",
+      "identity of soul and its capacity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1216",
+        "aw98wa-xg0111-d1e1567"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1567": {
+    "summary": "Second point of the solution. Even if a man lived a million years, or forever, in the state of merit and always did his utmost, he could never newly merit so much that God could not reward him sufficiently and proportionally, as he now rewards good deeds.",
+    "claims": [
+      "No quantity of merit, however long accumulated, could exceed God's capacity to reward proportionally."
+    ],
+    "concepts": [
+      "divine retribution",
+      "infinite merit over time",
+      "proportional reward"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1551",
+        "aw98wa-xg0111-d1e1581"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1581": {
+    "summary": "First possible way of upholding the solution. A cup filled with water can, by the miracle by which several bodies occupy one place, receive another equal quantity of water together with the first, then a third and a fourth without end. Likewise, a soul filled with grace of a given species could miraculously receive further equal grace, if merited, without end. The same holds for reward in the next life. Both earlier difficulties are avoided.",
+    "claims": [
+      "God can miraculously superadd grace or reward beyond the soul's natural capacity for a species, without limit.",
+      "This avoids both a maximal reward and unrewarded merit."
+    ],
+    "concepts": [
+      "miraculous superaddition",
+      "compenetration of bodies",
+      "grace",
+      "infinite increase"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1551",
+        "aw98wa-xg0111-d1e1620"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1620": {
+    "summary": "Second, subtler way, requiring no miracle. A cup can naturally hold only a fixed measure of liquid, but it can be filled with a better liquid, wine instead of water. If there were always a better species of liquid, the cup could never hold liquid so good that it could not be filled with better. Likewise with coins: copper is worth more than lead, silver more than copper, and gold more than silver. If there were no best species, no coin would be so good that a better could not exist.",
+    "claims": [
+      "Value can increase by species rather than by quantity.",
+      "If there is no best species, no filling of a finite capacity is unsurpassable."
+    ],
+    "concepts": [
+      "species of perfection",
+      "qualitative vs. quantitative increase",
+      "coin analogy",
+      "no maximum species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1581",
+        "aw98wa-xg0111-d1e1662"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1662": {
+    "summary": "Wodeham extends the point to spiritual qualities. Just as there is no species of substance so good that God could not make a better, so it is with cognitions and loves. The same whiteness can be seen by a brute with an extended vision of one species, by a separate intellective soul with an unextended vision of another, by an angel with yet another, and by God with another. In passing he states that a human has only one soul, the intellective, in which all cognitions and appetitive acts are immediately received.",
+    "claims": [
+      "There is no best possible species of substance, and likewise none of spiritual qualities such as cognitions and loves.",
+      "One object can be cognized by visions of specifically different kinds.",
+      "A human being has only one soul, the intellective, which immediately receives all his cognitions and appetitive acts."
+    ],
+    "concepts": [
+      "species of cognition",
+      "unicity of the intellective soul",
+      "extended vs. unextended vision",
+      "no best creature",
+      "spiritual qualities"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1620",
+        "aw98wa-xg0111-d1e1696"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1696": {
+    "summary": "Application to the question. In every rational creature, visions and fruitions of God of diverse species can be received, and there is always a higher species. An individual act of a higher species exceeds an act of a lower species of similar quantity, as a gold coin exceeds a silver one. No such species is the best God can make. The same holds for the forms God can cause in the wayfarer's soul as charity or grace. So there is neither a most perfect charity nor a most perfect beatitude receivable in any soul.",
+    "claims": [
+      "Visions and fruitions of God come in an unbounded ascending series of species.",
+      "No species of charity, grace, or beatific act is the best God can produce.",
+      "There is no maximal charity or beatitude receivable in a soul."
+    ],
+    "concepts": [
+      "species of beatific acts",
+      "no maximal charity",
+      "no maximal beatitude",
+      "grace",
+      "ascending perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1662",
+        "aw98wa-xg0111-d1e676",
+        "aw98wa-xg0111-d1e1216"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1728": {
+    "summary": "Wodeham addresses a follow-up. When a soul filled to the top of a lower species begins to be rewarded by an act of a higher species, either the lower form is destroyed and compensated in the higher, or the two coexist. It does not matter, since either is possible. Accidents of different species, each filling the subject, can coexist: milk filled with whiteness also has equally extended sweetness and humidity. Likewise we have simultaneous cognitions of different kinds of the same object, such as seeing and imagining.",
+    "claims": [
+      "It is indifferent whether a lower-species form is replaced or coexists with a higher one.",
+      "Accidents of different species can coexist while each fills the subject.",
+      "We have specifically different cognitions of one object at the same time."
+    ],
+    "concepts": [
+      "coexistence of accidents",
+      "replacement of forms",
+      "milk example",
+      "plurality of cognitions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1696"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1782": {
+    "summary": "Reply to Lombard and Gregory on Christ. Wodeham grants that the grace given to Christ's soul is the greatest of all graces that will de facto be had by anyone, or that can be had under God's ordained power. He does not grant that it is the greatest absolutely possible.",
+    "claims": [
+      "Christ's grace is maximal relative to what is de facto given or possible by ordained power, not absolutely."
+    ],
+    "concepts": [
+      "grace of Christ",
+      "potentia ordinata",
+      "maximality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1216",
+        "aw98wa-xg0111-d1e1696",
+        "aw98wa-xg0111-d1e1793"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1793": {
+    "summary": "Objection arising from Wodeham's solution. It would follow that Christ merited more by dying or suffering than by his good volitions at conception, which contradicts Gregory and Lombard.",
+    "claims": [
+      "On Wodeham's account Christ might have merited more by his passion than at conception, contrary to Gregory and Lombard."
+    ],
+    "concepts": [
+      "merit of Christ",
+      "passion",
+      "conception"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1782",
+        "aw98wa-xg0111-d1e1804"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1804": {
+    "summary": "A response some offer to the objection. At the beginning God gave Christ as much reward as he foresaw Christ would merit through his whole life and passion, so Christ merited no new reward later. Lombard's discussion of the angels (II d.5) offers a parallel: on the opinion Lombard prefers, the angels received beatitude in confirmation without meriting it and merit it afterward through service, so that reward precedes merit.",
+    "claims": [
+      "God might give Christ at conception the reward he foresaw Christ would merit over his life.",
+      "In the angels' case, reward may precede merit (Lombard's preferred opinion)."
+    ],
+    "concepts": [
+      "reward preceding merit",
+      "merit of angels",
+      "divine foreknowledge",
+      "merit of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1793",
+        "aw98wa-xg0111-d1e1838"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1838": {
+    "summary": "Wodeham rejects that response and gives his own. The response does not fit Gregory and Lombard, who say Christ did not progress in merit for himself after conception. That would be false if later merits earned his beatitude or a part of it. Wodeham holds that from the first instant of conception Christ was a comprehensor, not a wayfarer, with respect to meriting for himself, but he merited for us. In the same way the saints in heaven merit many goods for us, such as first grace and its increase. Otherwise praying to them would be pointless, contrary to the custom of the Church.",
+    "claims": [
+      "After the first instant of conception Christ was a comprehensor as to meriting for himself.",
+      "Christ continued to merit for others, not for himself.",
+      "The saints in glory merit graces for us; otherwise praying to them would be pointless."
+    ],
+    "concepts": [
+      "Christ as comprehensor and viator",
+      "merit for others",
+      "intercession of saints",
+      "custom of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1804",
+        "aw98wa-xg0111-d1e1216"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1877": {
+    "summary": "Reply to the second doubt. The consequence can be denied, since one merits by freely causing the act by which one merits. Anselm (De libertate arbitrii 5) says a man can be bound or killed unwillingly, but he cannot will unwillingly. So no one merits unwillingly, since he could freely not merit, just as he could freely not elicit the act by which he merits.",
+    "claims": [
+      "Merit arises only from freely caused acts.",
+      "The will cannot will unwillingly (Anselm), so no one merits simply unwillingly."
+    ],
+    "concepts": [
+      "freedom of the will",
+      "involuntary merit",
+      "Anselm on coercion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e708",
+        "aw98wa-xg0111-d1e1900"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1900": {
+    "summary": "Qualification of the reply. Because he voluntarily causes the meritorious act, he does not merit unwillingly in the strict sense. But because he simultaneously wishes the act not to be meritorious, he merits unwillingly in a qualified sense (secundum quid).",
+    "claims": [
+      "One who wills a meritorious act while wishing it not to be meritorious merits unwillingly secundum quid, not simpliciter."
+    ],
+    "concepts": [
+      "simpliciter vs. secundum quid",
+      "involuntary merit",
+      "conflicting volitions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1877",
+        "aw98wa-xg0111-d1e1913"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1913": {
+    "summary": "Wodeham raises a further question: whether, as the case supposes, one can merit by willing not to merit. It seems not. One is bound to oneself no less than to another, and to will that another not merit by a good act would be unlawful. It would belong to the sin against the Holy Spirit called envy of a brother's grace.",
+    "claims": [
+      "One owes oneself no less than one owes others.",
+      "Willing that another not merit is envy of fraternal grace, a sin against the Holy Spirit.",
+      "So willing that oneself not merit seems likewise unlawful."
+    ],
+    "concepts": [
+      "merit by willing not to merit",
+      "invidia gratiae fraternae",
+      "sin against the Holy Spirit",
+      "duties to self"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e708",
+        "aw98wa-xg0111-d1e1929",
+        "aw98wa-xg0111-d1e2027"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1929": {
+    "summary": "Second argument for the negative. Everyone is bound not to will his own spiritual loss. If a good act apt to be meritorious were not meritorious, that would be a loss of eternal light. So whoever has charity and does a good act is bound not to will that it lack merit, and still less can he merit by willing not to merit.",
+    "claims": [
+      "Everyone is bound not to will his own spiritual harm.",
+      "Losing the merit of a good act is a spiritual harm.",
+      "So one cannot merit by willing not to merit."
+    ],
+    "concepts": [
+      "spiritual self-love",
+      "loss of merit",
+      "obligation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1913",
+        "aw98wa-xg0111-d1e2027"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1958": {
+    "summary": "First counterargument. Everyone must love his neighbor as himself. Suppose God ordained that a neighbor who would otherwise not be saved would be saved if given a portion of my merit. Then charity would bind me to give it and to will not to merit that portion for myself. So there can be a case in which I lawfully will not to merit by my good act.",
+    "claims": [
+      "Love of neighbor could require transferring one's merit to save another.",
+      "In such a case one could lawfully will not to merit for oneself."
+    ],
+    "concepts": [
+      "love of neighbor",
+      "transfer of merit",
+      "self-sacrifice",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1913",
+        "aw98wa-xg0111-d1e2075"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e1985": {
+    "summary": "Second counterargument. God could command me today not to merit at instant a tomorrow. I could lawfully and meritoriously conform to this command and will not to merit at a. In doing so I would merit by willing not to merit, throughout the intervening time and possibly even at a, if I acted from love of obedience without adverting to the paradox.",
+    "claims": [
+      "God could command someone not to merit at a future instant.",
+      "Conforming to such a command from charity would itself be meritorious.",
+      "So one could merit by willing not to merit."
+    ],
+    "concepts": [
+      "divine command not to merit",
+      "obedience",
+      "paradox of merit",
+      "inadvertence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1913",
+        "aw98wa-xg0111-d1e2143",
+        "aw98wa-xg0111-d1e2253"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2027": {
+    "summary": "First conclusion of Wodeham's determination. Under God's common law, and absent a case like those raised, with no notable charitable cause toward God and neighbor, no one can merit by willing not to merit. Willing that a good act apt to be meritorious not be merit would be a sin, as the first two arguments show. Wodeham distinguishes willing not to merit (velle non mereri) from not willing to merit (non velle mereri). We often merit without willing to merit, thinking not of merit at all but of God's goodness, his precepts, or our neighbor's misery.",
+    "claims": [
+      "Under the common law, without a special charitable cause, one cannot merit by willing not to merit.",
+      "Willing that one's good act not be meritorious is sinful.",
+      "One frequently merits without any intention of meriting, by attending to God's goodness or a neighbor's need."
+    ],
+    "concepts": [
+      "velle non mereri vs. non velle mereri",
+      "intention of merit",
+      "lex communis",
+      "disinterested love"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1913",
+        "aw98wa-xg0111-d1e1929",
+        "aw98wa-xg0111-d1e2075"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2075": {
+    "summary": "Second conclusion. In a possible case like that of the first counterargument, one could merit by willing not to merit through a kind of inadvertence, not perceiving that so willing is itself meritorious. Paul's wish to be anathema from Christ for his brethren (Rom 9:3) and Moses' prayer 'blot me out of your book' (Exod 32:32) are such cases. Both merited greatly by a fervent love that disregarded their own salvation. The arguments on both sides hold within their respective domains.",
+    "claims": [
+      "Through inadvertence one may merit by willing not to merit in a charitable case.",
+      "Paul and Moses merited greatly by willing their own exclusion for the sake of others."
+    ],
+    "concepts": [
+      "inadvertence",
+      "Pauline anathema",
+      "Moses' intercession",
+      "self-renouncing love"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e1958",
+        "aw98wa-xg0111-d1e2027",
+        "aw98wa-xg0111-d1e2130"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2130": {
+    "summary": "Third conclusion. Someone with full judgment of the conditions of his act regarding merit and demerit cannot merit while efficaciously willing not to merit. By efficaciously willing not to merit, he would not perform an act he knew or firmly believed to be meritorious.",
+    "claims": [
+      "One with full knowledge of the merit-conditions of his act cannot merit while efficaciously willing not to merit."
+    ],
+    "concepts": [
+      "efficacious volition",
+      "full knowledge",
+      "incompatibility of willing and merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2075",
+        "aw98wa-xg0111-d1e2143"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2143": {
+    "summary": "Proof of the third conclusion, by cases. If this were possible, it would be when God commands one to will not to merit, or when a neighbor's salvation moves one. Take the first. If someone in charity is commanded to will not to merit, either he obeys or he does not. If he does not, he sins and does not merit. If he obeys by efficaciously willing not to merit, he merits through obeying...",
+    "claims": [
+      "The relevant cases are a divine command not to merit and the motive of a neighbor's salvation.",
+      "Disobeying such a command is sin; obeying it raises the problem of meriting by obedience."
+    ],
+    "concepts": [
+      "divine command",
+      "case analysis",
+      "obedience and merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2130",
+        "aw98wa-xg0111-d1e2174"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2174": {
+    "summary": "Completion of the proof. One efficaciously willing not to merit, with full knowledge, will not knowingly cause an act he knows to be meritorious. If he did merit, he would know it and would voluntarily posit an act he would not posit if he willed not to merit. With a command not to merit until tomorrow, he either fulfills it, and does not merit, or wills not to merit while knowing he merits, and so transgresses and sins. The case of the neighbor's salvation fails similarly. The opposite of the conclusion includes a contradiction in every case.",
+    "claims": [
+      "Full knowledge plus efficacious will not to merit excludes knowingly performing a meritorious act.",
+      "Willing not to merit while knowingly meriting transgresses the command and is sin.",
+      "The opposite of the third conclusion is contradictory in every case."
+    ],
+    "concepts": [
+      "self-referential command",
+      "contradiction",
+      "knowledge and merit",
+      "efficacious volition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2143",
+        "aw98wa-xg0111-d1e2253"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2253": {
+    "summary": "Corollary. As long as God's ordained law stands, that everyone who fulfills God's precept in charity merits, God cannot command someone in charity not to merit from one instant to another. What cannot be fulfilled cannot rationally be commanded. Anyone in grace who fulfilled such a precept would thereby merit, and so would both fulfill and not fulfill it, which is impossible.",
+    "claims": [
+      "Under the ordained law, fulfilling a divine precept in charity is meritorious.",
+      "What cannot be fulfilled cannot rationally be commanded.",
+      "So God cannot, under the ordained law, command someone in charity not to merit."
+    ],
+    "concepts": [
+      "potentia ordinata",
+      "impossible precepts",
+      "self-defeating command",
+      "rationality of divine law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2174",
+        "aw98wa-xg0111-d1e1985"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2285": {
+    "summary": "Reply to the third principal doubt. Wodeham denies both antecedent and consequence. A good act continued when it can no longer fail to be continued is still meritorious, though not of a new reward. So too an execution may add no new reward beyond the volitions that necessarily produce it and still be meritorious. He denies the antecedent even granting that all merit lies in good volitions, for three reasons. First, studying can increase the preceding good volition. Second, studying leads to a subsequent good volition, of which study is a co-principle, as prudence co-principles good choices. Third, the more perfectly a good is known, the more fervently a well-disposed appetite loves it, and Scripture makes us know God's goodness and lovability more perfectly.",
+    "claims": [
+      "An act may be meritorious without meriting a new or additional reward.",
+      "Study can intensify the prior good volition.",
+      "Study is a co-principle of subsequent good volitions, as prudence is of good choices.",
+      "Better knowledge of God's goodness produces more fervent love of God."
+    ],
+    "concepts": [
+      "meritorious without new reward",
+      "continuation of acts",
+      "study as co-principle",
+      "prudence",
+      "knowledge and love"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e743",
+        "aw98wa-xg0111-d1e2348",
+        "aw98wa-xg0111-d1e2519"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2348": {
+    "summary": "Wodeham passes lightly over the supposition that all merit lies in the will. He adopts the common view and cites Hugh of St Victor (De sacramentis II.14.6): 'all merit is from the will; as much as you will, so much you merit.' Hugh asks why a work is needed if merit lies in the will alone. He answers that one who can act must act, and that the work is required because it increases the will, since the heart is inflamed by its own works. Where will is equal, merit cannot differ, even if one person acts and the other cannot.",
+    "claims": [
+      "All merit is in the will; as much as one wills, so much one merits (Hugh).",
+      "Exterior work is required because it increases the will.",
+      "Where the will is equal, merit is equal, whether or not the work is performed."
+    ],
+    "concepts": [
+      "merit in the will",
+      "role of the exterior work",
+      "intensification of will",
+      "Hugh of St Victor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2285",
+        "aw98wa-xg0111-d1e2432"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2432": {
+    "summary": "Continuation of Hugh. If all merit is in the will, is the work rewarded or only the will? Hugh answers that both can be said. The will is rewarded because merit consists in it, and the work because it contains the cause and occasion of meriting. But there is one retribution, not two. The will pleases through itself and the work through the will, and nothing is lacking in the will whether or not the work is done, except insofar as the work would increase the will.",
+    "claims": [
+      "Will and work are rewarded by a single retribution.",
+      "The will pleases per se; the work pleases on account of the will.",
+      "The work matters for merit only insofar as it increases the will."
+    ],
+    "concepts": [
+      "single retribution",
+      "will and work",
+      "Hugh of St Victor",
+      "intrinsic vs. derivative goodness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2348",
+        "aw98wa-xg0111-d1e2519"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2519": {
+    "summary": "Wodeham's concession. The whole quantity of merit consists in good volitions caused from charity, as the argument assumed, and no distinct reward corresponds to other good works. Still, the act of study is meritorious for a person in grace, as are exterior works, in a different sense: it increases and kindles the meritorious volitions in which merit primarily resides.",
+    "claims": [
+      "The whole quantity of merit lies in charitable volitions.",
+      "No distinct reward corresponds to external works or acts of study.",
+      "Study is meritorious in that it increases and kindles meritorious volitions."
+    ],
+    "concepts": [
+      "locus of merit",
+      "derivative merit",
+      "study as stimulus of will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2285",
+        "aw98wa-xg0111-d1e2348",
+        "aw98wa-xg0111-d1e2432"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2540": {
+    "summary": "Wodeham further concedes, against the third doubt's confirmation, that study contributes to merit in that way and also in another way proper to cognitions, more than exterior works do, as the earlier reply had said.",
+    "claims": [
+      "Study contributes to merit in a way proper to cognitions, more than exterior works."
+    ],
+    "concepts": [
+      "cognition and merit",
+      "study vs. exterior works"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e790",
+        "aw98wa-xg0111-d1e2519"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2549": {
+    "summary": "Wodeham concedes the long argument from Aristotle and the Commentator in its own case. Where an efficacious will is already present, the later volition found through study does not add merit beyond what is owed to the other good volitions.",
+    "claims": [
+      "Where an efficacious will already exists, a volition found by study adds no distinct merit."
+    ],
+    "concepts": [
+      "practical syllogism",
+      "necessitated volition",
+      "concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e810",
+        "aw98wa-xg0111-d1e2565"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2565": {
+    "summary": "But there are many other volitions that study of Scripture shows to be good and meritorious and to which the will is not necessitated. These are the counsels of perfection: perpetual continence, voluntary poverty, renunciation of the world and of one's own will, and countless others. Study reveals that they are profitable without showing them to be required, so they are freely chosen or at least revered.",
+    "claims": [
+      "Study reveals supererogatory goods that the will is not necessitated to will.",
+      "Volitions of counsels such as continence and poverty are free and meritorious beyond what is required."
+    ],
+    "concepts": [
+      "counsels of perfection",
+      "supererogation",
+      "freedom of the will",
+      "religious life"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2549",
+        "aw98wa-xg0111-d1e2591"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2591": {
+    "summary": "Second way study contributes. Through study a person sees how necessary it is to will what one ought and how dangerous it is not to. Unless excessive perversity or disordered passion stands in the way, knowing the dangers on one side and the eternal benefit on the other draws the will to will whatever ought to be done. In this way study brings one to the first root of living well: willing whatever is required by right reason.",
+    "claims": [
+      "Study reveals the necessity of willing rightly and the danger of not doing so.",
+      "Such knowledge draws the will toward the fundamental will to do whatever is required.",
+      "This general will to do what ought to be done is the first root of good living."
+    ],
+    "concepts": [
+      "root of moral life",
+      "motivation by knowledge",
+      "right reason",
+      "perversity",
+      "disordered passion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2565",
+        "aw98wa-xg0111-d1e2614"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2614": {
+    "summary": "Third way. Once someone is fixed in the will to do whatever is necessary for salvation, affirmative precepts still do not bind at every moment. Study shows the value of good acts that are not required at a given time, which would not otherwise come to mind. A well-disposed student will therefore often have very good and meritorious volitions he is not bound to have and would not otherwise have. So study contributes to merit in many ways, even though the whole of merit is owed to good volitions. The same holds for the exterior work, and the argument is solved.",
+    "claims": [
+      "Affirmative precepts do not bind at all times.",
+      "Study prompts optional but highly meritorious volitions that would otherwise not occur.",
+      "Study contributes to merit in many ways even if all merit resides in volitions."
+    ],
+    "concepts": [
+      "affirmative precepts",
+      "semper sed non ad semper",
+      "occasion of meritorious volition",
+      "study and merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2591",
+        "aw98wa-xg0111-d1e2519"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2646": {
+    "summary": "Objection. The exterior work is either merit or not. If it is, it is a merit other than the volition. Likewise, fornicating is either a sin or not, and if it is, it is a sin distinct from willing to fornicate.",
+    "claims": [
+      "If the exterior act is merit (or sin), it is a merit (or sin) distinct from the volition."
+    ],
+    "concepts": [
+      "exterior act",
+      "distinct merit",
+      "distinct sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2519",
+        "aw98wa-xg0111-d1e2657"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2657": {
+    "summary": "Reply. Wodeham concedes the point. Since the exterior act is meritorious or sinful from the same cause as the interior volition, no distinct reward or punishment is owed for it, except in the manner already explained.",
+    "claims": [
+      "The exterior act may be a distinct merit or sin.",
+      "No distinct reward or punishment is owed for it, since it derives its moral character from the same cause as the volition."
+    ],
+    "concepts": [
+      "exterior act",
+      "single retribution",
+      "moral cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2646",
+        "aw98wa-xg0111-d1e2668"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2668": {
+    "summary": "Supporting authority. Lombard (II d.42) asks whether the exterior and interior acts are two sins. He answers that they are two sins, to be punished by the same penalty and for the same malicious cause.",
+    "claims": [
+      "Interior and exterior acts are two sins punished by one penalty (Lombard)."
+    ],
+    "concepts": [
+      "interior and exterior sin",
+      "single punishment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2657"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2683": {
+    "summary": "Reply to the fourth doubt. Wodeham concedes that the study of Scripture can fall under precept, and that omitting the will to study, against a precept and without lawful cause, would be a moral fault. He then turns to the claim that such an omission would be as bad as the omitted volition would be good.",
+    "claims": [
+      "The study of Scripture can be commanded.",
+      "Omitting commanded study without just cause is a moral fault."
+    ],
+    "concepts": [
+      "precept",
+      "sin of omission",
+      "obligation to study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e875",
+        "aw98wa-xg0111-d1e2702"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2702": {
+    "summary": "Main reply on omission. If 'as much... as' (tantum... quantum) signifies equality, so that the omission displeases God exactly as much as the act would please him, the consequence is denied, as the opposing argument rightly showed. The magnitude of a culpable omission is chiefly measured by the good omitted, but it does not follow that its malice in the genus of fault equals the omitted good's meritorious goodness. It is enough that they are proportional: other things equal, omitting a greater due good is always worse than omitting a lesser.",
+    "claims": [
+      "The gravity of an omission is measured by the omitted good but is not equal to it.",
+      "Omission and omitted good are proportional, not equal.",
+      "Other things equal, omitting a greater due good is worse than omitting a lesser."
+    ],
+    "concepts": [
+      "proportionality vs. equality",
+      "sin of omission",
+      "measure of fault",
+      "tantum... quantum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2683",
+        "aw98wa-xg0111-d1e2735",
+        "aw98wa-xg0111-d1e875"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2735": {
+    "summary": "Illustration. The better an intellect is substantially, the more perfect the intellection it can cause about the same object, other things equal. We commonly measure causal powers by their maximal effects and vice versa, yet the intellection need not equal the intellect in perfection, nor any effect its cause. Proportional measurement does not imply equality.",
+    "claims": [
+      "Causes and effects can be measured by each other proportionally without being equal."
+    ],
+    "concepts": [
+      "proportional measurement",
+      "cause and effect",
+      "intellect and intellection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2702"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2755": {
+    "summary": "Further argument (fourth). Often a good volition or work is meritorious though omitting it would be no fault at all, as when someone is not then bound to it. Willing to leave the world for the love of God is an example: one merits greatly by willing it and does not demerit by not willing it. A fortiori, an omission can be slightly culpable while the omitted act would be highly meritorious.",
+    "claims": [
+      "Many meritorious acts can be omitted without any fault.",
+      "So an omission's culpability can be much less than the omitted act's merit."
+    ],
+    "concepts": [
+      "supererogation",
+      "asymmetry of merit and demerit",
+      "renunciation of the world"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2702",
+        "aw98wa-xg0111-d1e2565"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2777": {
+    "summary": "Reply to the example of sight and blindness. Wodeham denies the assumption. If sight had a contrary, that contrary would be worse than blindness, yet not worse than sight is good. If smelling sweet is a good natural condition, being deprived of the sweet odor is not as bad as the odor is good. The contrary condition, a stench, would be equally bad, other things equal.",
+    "claims": [
+      "A privation is not as bad as its opposed good is good.",
+      "A contrary may be as bad as its opposed good is good."
+    ],
+    "concepts": [
+      "privation vs. contrary",
+      "sight and blindness",
+      "sweet odor and stench"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e875",
+        "aw98wa-xg0111-d1e2702"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2797": {
+    "summary": "Objection. An omission of a due good is only a privation, and a privation is only the lack of so much good. So an omission is as great in its genus as the omitted good is in its own, and a culpable omission is as grave a fault as causing the omitted good would be meritorious.",
+    "claims": [
+      "An omission is merely the lack of a due good.",
+      "So the gravity of an omission matches the meritorious value of the good omitted."
+    ],
+    "concepts": [
+      "privation",
+      "omission as lack",
+      "magnitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2818"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2818": {
+    "summary": "Reply. Strictly, as the saints speak, a privation or omission is nothing at all, so it has no size. In a looser but sound way of speaking, one can grant that an omission is 'as great' as the good it omits, meaning that so much good ought to be done and none of it is. But it does not follow that the omission is as grave a fault as the omitted good would be meritorious. An omission's being so great and its being so grave or offensive a fault are different.",
+    "claims": [
+      "Strictly, a privation is nothing and has no magnitude.",
+      "An omission may be called 'as great as' the omitted good only in a derivative sense.",
+      "The magnitude of an omission is distinct from the gravity of the fault."
+    ],
+    "concepts": [
+      "privation as nothing",
+      "ways of speaking",
+      "gravity of fault",
+      "semantics of omission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2797"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2867": {
+    "summary": "Reply to the further proof. The fourth doubt had argued that unless an omission were as grave as the omitted good is meritorious, omitting a lesser due good would be as sinful as omitting a greater one. This does not follow. It is enough that, other things equal, omission is proportionally as bad as the omitted good would be good, so that 'tantum... quantum' signifies proportionality, not equality.",
+    "claims": [
+      "Proportionality between omission and omitted good suffices to rank omissions by gravity."
+    ],
+    "concepts": [
+      "proportionality",
+      "ranking of sins",
+      "tantum... quantum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e875",
+        "aw98wa-xg0111-d1e2702"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2889": {
+    "summary": "First, prima facie reply to Anselm. Anselm says a thing is always as good as, or better than, its corruption is bad. The argument relies not on this but on its converse, which does nothing for its purpose.",
+    "claims": [
+      "Anselm's principle concerns the goodness of a thing relative to its corruption, not the converse."
+    ],
+    "concepts": [
+      "Anselmian principle",
+      "converse inference"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e926",
+        "aw98wa-xg0111-d1e2909"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2909": {
+    "summary": "Wodeham rejects that reply as unfaithful to Anselm. In Cur Deus homo 2.15, Boso argues from the converse ('if killing Christ is as evil as his life is good') and Anselm approves it. So for Anselm 'tam... quam' signifies equality, not mere proportion, since otherwise the converse would not follow. This can be turned against what Wodeham has just said.",
+    "claims": [
+      "Anselm approves the converse of his principle in Cur Deus homo 2.15.",
+      "For Anselm, 'tam... quam' signifies equality, not mere proportion."
+    ],
+    "concepts": [
+      "Anselm's Cur Deus homo",
+      "equality vs. proportion",
+      "converse"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2889",
+        "aw98wa-xg0111-d1e2944"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2944": {
+    "summary": "Wodeham's resolution. Anselm's authority actually supports his position, because Anselm speaks of a good and its corruption, not of a good and its privation. Generation and corruption are contraries, not merely privative opposites. For contraries Wodeham has already conceded equality, other things equal: hating God is as bad as loving God is good, nilling to study as bad as willing to study is good, and willing Christ's death as demeritorious as willing his life is meritorious.",
+    "claims": [
+      "Anselm's principle concerns contraries, not privations.",
+      "For contraries, equality of badness and goodness holds, other things equal.",
+      "Hating God is as bad as loving God is good; willing Christ's death as bad as willing his life is good."
+    ],
+    "concepts": [
+      "contraries vs. privations",
+      "Anselmian principle",
+      "odium Dei",
+      "symmetry for contraries"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e2909",
+        "aw98wa-xg0111-d1e926",
+        "aw98wa-xg0111-d1e2777"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2981": {
+    "summary": "Transitional note. The three remaining doubts will be resolved in the following question. These are the fifth, sixth, and seventh: study imposed as penance, the possibility of the divine vision, and infinite beatific joy.",
+    "claims": [],
+    "concepts": [
+      "deferred resolution",
+      "structure of the commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e960",
+        "aw98wa-xg0111-d1e1030",
+        "aw98wa-xg0111-d1e1154"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e2987": {
+    "summary": "Reply to the principal argument. Wodeham grants that the immediate and proximate end of study is to know some things and believe others, and grants that this end is not believing alone. Even if belief were the end, study would be meritorious, since believed evils move us to avoid them meritoriously and believed rewards draw us to act meritoriously. He notes that some hold belief is not in our free power, which he will discuss and deny elsewhere. Even granting it, the consequence fails. Believing would then be no new and distinct merit, but it would still be meritorious, that is, apt to be merit. Even if he could not but believe God supremely lovable, he could freely love God above all or omit to.",
+    "claims": [
+      "The proximate end of theological study is to know some things and believe others.",
+      "Even if belief is not free, it enables free meritorious acts and so is meritorious in the aptitudinal sense.",
+      "Wodeham elsewhere rejects the thesis that belief is not in our free power."
+    ],
+    "concepts": [
+      "freedom of belief",
+      "aptitudinal merit",
+      "finis proximus studii",
+      "belief and love of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e110",
+        "aw98wa-xg0111-d1e159"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e3040": {
+    "summary": "Reply to the other half of the principal argument. Even if knowing is the proximate end of study, the study is still meritorious. It is ordered to a good end. It is a contemplative occupation. It frequently brings lovable and meritoriously desirable things to mind, as well as things to be avoided. And it preserves the mind from wandering among useless things. The objection that its end would be bad because knowledge puffs up is then addressed.",
+    "claims": [
+      "Study whose proximate end is knowledge can still be meritorious.",
+      "Study is contemplative, presents objects of meritorious love and avoidance, and guards against mental distraction."
+    ],
+    "concepts": [
+      "contemplation",
+      "custody of the mind",
+      "finis bonus",
+      "knowledge as end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e110",
+        "aw98wa-xg0111-d1e3069"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e3069": {
+    "summary": "Answer to 'knowledge puffs up.' Knowledge that charity incites one to seek and that charity governs once acquired does not puff up but builds up. The gloss on 1 Corinthians says that knowledge alone inflates but becomes useful with charity added. One can be proud of one's knowledge, as of one's virtues, but knowledge does not incline to pride per se, as a habit inclines to its act. It does so only as an object and occasionally, when charity does not restrain it.",
+    "claims": [
+      "Knowledge sought and governed by charity edifies rather than inflates.",
+      "Knowledge occasions pride only as an object, not as a per se inclination, like virtue."
+    ],
+    "concepts": [
+      "scientia inflat",
+      "caritas aedificat",
+      "pride",
+      "per se vs. per accidens inclination",
+      "habit and object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e3040",
+        "aw98wa-xg0111-d1e110",
+        "aw98wa-xg0111-d1e3103"
+      ]
+    }
+  },
+  "aw98wa-xg0111-d1e3103": {
+    "summary": "Final point. Even if this knowledge can puff up somewhat as a noble object, it acts much more directly toward humility. It shows how necessary humility is and how dangerous pride is, and it brings a person to know himself and his own misery. Human sciences, by contrast, tend toward pride through their mode and the vanity of their objects. The gloss and Augustine: it is better to know our infirmity than the courses of the stars and the foundations of the earth, and those who know themselves are better than those who know such things.",
+    "claims": [
+      "Theological knowledge, unlike human sciences, tends directly toward humility.",
+      "Knowing one's own infirmity is better than knowledge of natural things."
+    ],
+    "concepts": [
+      "humility",
+      "self-knowledge",
+      "theology vs. human sciences",
+      "vanity of curiosity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "aw98wa-xg0111-d1e3069"
+      ]
+    }
+  },
+  "aw98wa-xg0111": {
+    "summary": "Wodeham's first prologue question asks whether the study of sacred theology is meritorious of eternal life. It takes up the theme of his inaugural collatio and uses it to work out a theory of where merit is located. He holds that study undertaken from charity and for a due end is 'meritorious', meaning naturally apt to be or to produce merit. Whether a particular act actually is merit remains uncertain, since no one knows his own state of grace. A long chain of scriptural and patristic authorities supports the thesis: Jerome, Augustine, Gregory, Hugh of St Victor, Origen, and an argument from Henry of Ghent. On these authorities, study yields saving knowledge, nourishes the soul, reveals one's defects, guards against vice, and gladdens angels while tormenting demons. Wodeham then raises seven doubts and resolves four here. Against the worry that a finite soul would reach a maximal reward, after which further merit would be pointless, he rejects the 'maximal charity' solution, citing the Clementine Ad nostrum against the Beghards. He argues instead that the soul's capacity is finite but that God can always reward further by forms of a higher species, since there is no best species of grace, charity, vision, or fruition. In connection with this he treats Christ as a comprehensor who merited for us rather than for himself, and he asserts the unicity of the intellective soul. On whether one can merit unwillingly, or by willing not to merit, he distinguishes willing not to merit from not willing to merit. He admits inadvertent cases such as Paul's wish to be anathema and Moses' prayer. He denies that one with full knowledge can merit while efficaciously willing not to, and infers that under the ordained law God cannot command someone in charity not to merit. Against the claim that study adds nothing to merit, since all merit lies in volitions (Hugh's De sacramentis), he concedes the locus of merit. But he argues that study intensifies, co-principles, and occasions meritorious volitions, especially regarding counsels of perfection and optional goods beyond affirmative precepts. On whether a culpable omission must be as bad as the omitted good is good, he distinguishes proportionality from equality and privation from contrariety, which lets him reread Anselm's principle in Cur Deus homo. The three remaining doubts are deferred to question 2: study imposed as penance, the possibility of the divine vision, and infinite beatific joy. Finally he answers the opening argument. Belief, even if not free, enables free meritorious love. Knowledge governed by charity edifies rather than inflates, and theology, unlike the human sciences, tends directly toward humility.",
+    "claims": [
+      "The study of theology undertaken from charity and for a due end is meritorious of eternal life, in the sense of being apt to be merit.",
+      "Whether any particular act is actually merit is uncertain, because no one knows his own state of grace.",
+      "There is no maximal charity, grace, vision, or fruition receivable by a soul, because there is no best species of such forms; so merit can never outrun God's power to reward.",
+      "The soul's capacity is finite and identical with its substance, and the human being has only one soul, the intellective.",
+      "From his conception Christ was a comprehensor as to meriting for himself and merited thereafter only for others, as the saints in glory do.",
+      "Under the ordained law, someone with full knowledge cannot merit while efficaciously willing not to merit, and God cannot command someone in charity not to merit; through inadvertence, as with Paul and Moses, one may.",
+      "All merit lies in charitable volitions, but study is meritorious because it intensifies, co-principles, and occasions meritorious volitions, especially of supererogatory goods.",
+      "A culpable omission is proportional, not equal, to the omitted good; equality of badness and goodness holds only between contraries, which is how Anselm's principle should be read.",
+      "Knowledge governed by charity edifies rather than puffs up, and theological knowledge tends of itself toward humility."
+    ],
+    "concepts": [
+      "merit",
+      "meritum vs. meritorium",
+      "study of theology",
+      "caritas",
+      "locus of merit in the will",
+      "maximum charity",
+      "no best species",
+      "capacitas animae",
+      "potentia absoluta et ordinata",
+      "merit of Christ",
+      "merit by willing not to merit",
+      "sin of omission",
+      "proportionality vs. equality",
+      "privation vs. contrary",
+      "counsels of perfection",
+      "freedom of belief",
+      "scientia inflat",
+      "humility"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "aw98wa-xg0111-d1e103",
+        "aw98wa-xg0111-d1e110",
+        "aw98wa-xg0111-d1e138",
+        "aw98wa-xg0111-d1e159",
+        "aw98wa-xg0111-d1e179",
+        "aw98wa-xg0111-d1e189",
+        "aw98wa-xg0111-d1e220",
+        "aw98wa-xg0111-d1e231",
+        "aw98wa-xg0111-d1e241",
+        "aw98wa-xg0111-d1e255",
+        "aw98wa-xg0111-d1e280",
+        "aw98wa-xg0111-d1e321",
+        "aw98wa-xg0111-d1e380",
+        "aw98wa-xg0111-d1e401",
+        "aw98wa-xg0111-d1e424",
+        "aw98wa-xg0111-d1e443",
+        "aw98wa-xg0111-d1e470",
+        "aw98wa-xg0111-d1e490",
+        "aw98wa-xg0111-d1e518",
+        "aw98wa-xg0111-d1e538",
+        "aw98wa-xg0111-d1e556",
+        "aw98wa-xg0111-d1e581",
+        "aw98wa-xg0111-d1e619",
+        "aw98wa-xg0111-d1e630",
+        "aw98wa-xg0111-d1e658",
+        "aw98wa-xg0111-d1e676",
+        "aw98wa-xg0111-d1e708",
+        "aw98wa-xg0111-d1e743",
+        "aw98wa-xg0111-d1e772",
+        "aw98wa-xg0111-d1e790",
+        "aw98wa-xg0111-d1e810",
+        "aw98wa-xg0111-d1e875",
+        "aw98wa-xg0111-d1e926",
+        "aw98wa-xg0111-d1e960",
+        "aw98wa-xg0111-d1e1030",
+        "aw98wa-xg0111-d1e1057",
+        "aw98wa-xg0111-d1e1092",
+        "aw98wa-xg0111-d1e1147",
+        "aw98wa-xg0111-d1e1154",
+        "aw98wa-xg0111-d1e1203",
+        "aw98wa-xg0111-d1e1216",
+        "aw98wa-xg0111-d1e1339",
+        "aw98wa-xg0111-d1e1389",
+        "aw98wa-xg0111-d1e1411",
+        "aw98wa-xg0111-d1e1477",
+        "aw98wa-xg0111-d1e1551",
+        "aw98wa-xg0111-d1e1567",
+        "aw98wa-xg0111-d1e1581",
+        "aw98wa-xg0111-d1e1620",
+        "aw98wa-xg0111-d1e1662",
+        "aw98wa-xg0111-d1e1696",
+        "aw98wa-xg0111-d1e1728",
+        "aw98wa-xg0111-d1e1782",
+        "aw98wa-xg0111-d1e1793",
+        "aw98wa-xg0111-d1e1804",
+        "aw98wa-xg0111-d1e1838",
+        "aw98wa-xg0111-d1e1877",
+        "aw98wa-xg0111-d1e1900",
+        "aw98wa-xg0111-d1e1913",
+        "aw98wa-xg0111-d1e1929",
+        "aw98wa-xg0111-d1e1958",
+        "aw98wa-xg0111-d1e1985",
+        "aw98wa-xg0111-d1e2027",
+        "aw98wa-xg0111-d1e2075",
+        "aw98wa-xg0111-d1e2130",
+        "aw98wa-xg0111-d1e2143",
+        "aw98wa-xg0111-d1e2174",
+        "aw98wa-xg0111-d1e2253",
+        "aw98wa-xg0111-d1e2285",
+        "aw98wa-xg0111-d1e2348",
+        "aw98wa-xg0111-d1e2432",
+        "aw98wa-xg0111-d1e2519",
+        "aw98wa-xg0111-d1e2540",
+        "aw98wa-xg0111-d1e2549",
+        "aw98wa-xg0111-d1e2565",
+        "aw98wa-xg0111-d1e2591",
+        "aw98wa-xg0111-d1e2614",
+        "aw98wa-xg0111-d1e2646",
+        "aw98wa-xg0111-d1e2657",
+        "aw98wa-xg0111-d1e2668",
+        "aw98wa-xg0111-d1e2683",
+        "aw98wa-xg0111-d1e2702",
+        "aw98wa-xg0111-d1e2735",
+        "aw98wa-xg0111-d1e2755",
+        "aw98wa-xg0111-d1e2777",
+        "aw98wa-xg0111-d1e2797",
+        "aw98wa-xg0111-d1e2818",
+        "aw98wa-xg0111-d1e2867",
+        "aw98wa-xg0111-d1e2889",
+        "aw98wa-xg0111-d1e2909",
+        "aw98wa-xg0111-d1e2944",
+        "aw98wa-xg0111-d1e2981",
+        "aw98wa-xg0111-d1e2987",
+        "aw98wa-xg0111-d1e3040",
+        "aw98wa-xg0111-d1e3069",
+        "aw98wa-xg0111-d1e3103"
+      ]
+    }
+  }
+}
