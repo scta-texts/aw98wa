@@ -459,5 +459,139 @@
         "S": { "lemma": "personales", "tokenPosition": 132, "before": "poenas et confusiones", "after": "quae non sunt" }
       }
     }
+  ],
+  "aw98wa-xg4357-d1e238": [
+    {
+      "tokenPosition": 3,
+      "before": "videtur tamen",
+      "lemma": "quod",
+      "after": "augustinus et alii",
+      "decisionBasis": "S",
+      "note": "quod required by sense (videtur … quod … non dicunt verum); quod is prefer to M's quia",
+      "witnesses": {
+        "S": { "lemma": "quod", "tokenPosition": 3, "before": "videtur tamen", "after": "augustinus et alii" },
+        "M": { "lemma": "quia", "tokenPosition": 3, "before": "videtur tamen", "after": "augustinus et alii" }
+      }
+    },
+    {
+      "tokenPosition": 16,
+      "before": "poenas priorum non",
+      "lemma": "dicunt",
+      "after": "verum quia nullum",
+      "decisionBasis": "S",
+      "note": "indicative usual after videtur quod; M's subjunctive dicant confirmed in the image (maz 220v, l. 101)",
+      "witnesses": {
+        "S": { "lemma": "dicunt", "tokenPosition": 16, "before": "poenas priorum non", "after": "verum quia nullum" },
+        "M": { "lemma": "dicant", "tokenPosition": 16, "before": "poenas priorum non", "after": "verum quia nullum" }
+      }
+    },
+    {
+      "tokenPosition": 28,
+      "before": "omne peccatum est iniustum",
+      "lemma": "ergo",
+      "after": "nullum peccatum est",
+      "decisionBasis": "S",
+      "note": "synonyms; transcriptions checked against the images",
+      "witnesses": {
+        "S": { "lemma": "ergo", "tokenPosition": 28, "before": "omne peccatum est iniustum", "after": "nullum peccatum est" },
+        "M": { "lemma": "igitur", "tokenPosition": 28, "before": "omne peccatum est iniustum", "after": "nullum peccatum est" }
+      }
+    },
+    {
+      "tokenRange": "31-33",
+      "before": "ergo nullum peccatum",
+      "lemma": "est iustum et",
+      "after": "si non est",
+      "decisionBasis": "S",
+      "note": "demanded by sense: omne peccatum est iniustum, ergo nullum peccatum est iustum; M's nullum peccatum iniustum est contradicts the premise",
+      "witnesses": {
+        "S": { "lemma": "est iustum et", "tokenRange": "31-33", "before": "ergo nullum peccatum", "after": "si non est" },
+        "M": { "lemma": "iniustum est", "tokenRange": "31-32", "before": "igitur nullum peccatum", "after": "si non est" }
+      }
+    },
+    {
+      "tokenPosition": 42,
+      "before": "non est aliquod iustum",
+      "lemma": "ergo",
+      "after": "nec poena iusta",
+      "decisionBasis": "S",
+      "note": "synonyms; as at word 28",
+      "witnesses": {
+        "S": { "lemma": "ergo", "tokenPosition": 42, "before": "non est aliquod iustum", "after": "nec poena iusta" },
+        "M": { "lemma": "igitur", "tokenPosition": 41, "before": "non est aliquod iustum", "after": "nec poena iusta" }
+      }
+    },
+    {
+      "tokenPosition": 53,
+      "before": "hoc iustum demonstrando poenam",
+      "lemma": "istam",
+      "after": "et tamen non",
+      "decisionBasis": "S",
+      "note": "near demonstrative fits demonstrando poenam istam",
+      "witnesses": {
+        "S": { "lemma": "istam", "tokenPosition": 53, "before": "hoc iustum demonstrando poenam", "after": "et tamen non" },
+        "M": { "lemma": "illam", "tokenPosition": 52, "before": "hoc iustum demonstrando poenam", "after": "et tamen non" }
+      }
+    },
+    {
+      "tokenRange": "82-83",
+      "before": "idem argumentum Et",
+      "lemma": "ponit ibi",
+      "after": "auctoritates Augustini Gregorii",
+      "decisionBasis": "S",
+      "note": "transposition; Wodeham is the subject of ponit. M's ponutur corrected to ponuntur in maz_*.xml",
+      "witnesses": {
+        "S": { "lemma": "ponit ibi", "tokenRange": "82-83", "before": "idem argumentum Et", "after": "auctoritates augustini gregorii" },
+        "M": { "lemma": "ibi ponuntur", "tokenRange": "81-82", "before": "idem argumentum Et", "after": "auctoritates augustini gregorii" }
+      }
+    },
+    {
+      "tokenPosition": 91,
+      "before": "et apostoli ad hoc",
+      "lemma": "respondit",
+      "after": "secundum viam tenentium",
+      "decisionBasis": "S",
+      "note": "perfect tense, as in S's narration",
+      "witnesses": {
+        "S": { "lemma": "respondit", "tokenPosition": 91, "before": "et apostoli ad hoc", "after": "secundum viam tentium" },
+        "M": { "lemma": "et respondet", "tokenRange": "90-91", "before": "et apostoli ad hoc", "after": "secundum viam tenentium" }
+      }
+    },
+    {
+      "tokenPosition": 104,
+      "before": "aliquid esse a Deo",
+      "lemma": "quod",
+      "after": "peccatum non est",
+      "decisionBasis": "M",
+      "note": "quod gives the content of the response; supported by the abbreviatio (GHYaf3-d1e975-d1e158: quod peccatum non est iusta pena essentialiter)",
+      "witnesses": {
+        "S": { "lemma": "quia", "tokenPosition": 103, "before": "aliquid esse a deo", "after": "peccatum non est" },
+        "M": { "lemma": "quod", "tokenPosition": 103, "before": "aliquid esse a deo", "after": "peccatum non est" }
+      }
+    },
+    {
+      "tokenPosition": 122,
+      "before": "bonum naturae vel minuendo",
+      "lemma": "sicut",
+      "after": "alias expositum est",
+      "decisionBasis": "S",
+      "note": "usual formula sicut alias expositum est",
+      "witnesses": {
+        "S": { "lemma": "sicut", "tokenPosition": 121, "before": "bonum naturae vel minuendo", "after": "alias expositum est" },
+        "M": { "lemma": "modo", "tokenPosition": 121, "before": "bonum naturae vel minuendo", "after": "alias exposito" }
+      }
+    },
+    {
+      "tokenRange": "124-125",
+      "before": "vel minuendo sicut alias",
+      "lemma": "expositum est",
+      "after": null,
+      "decisionBasis": "S",
+      "note": "completes sicut alias expositum est (word 122)",
+      "witnesses": {
+        "S": { "lemma": "expositum est", "tokenRange": "123-124", "before": "vel minuendo sicut alias", "after": null },
+        "M": { "lemma": "exposito", "tokenPosition": 123, "before": "vel minuendo modo alias", "after": null }
+      }
+    }
   ]
 }
